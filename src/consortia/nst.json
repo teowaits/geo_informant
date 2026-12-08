@@ -1,0 +1,234 @@
+{
+  "id": "nst",
+  "displayName": "NST (National Research Council of Science and Technology)",
+  "countryHint": "KR",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Electronics and Telecommunications Research Institute",
+      "openalexId": "I142401562",
+      "ror": "https://ror.org/03ysstz10",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Aerospace Research Institute",
+      "openalexId": "I2800747041",
+      "ror": "https://ror.org/037pqnq23",
+      "countryCode": "KR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Astronomy and Space Science Institute",
+      "openalexId": "I2800676788",
+      "ror": "https://ror.org/04g2pxh42",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Atomic Energy Research Institute",
+      "openalexId": "I155671955",
+      "ror": "https://ror.org/01xb4fs50",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Basic Science Institute",
+      "openalexId": "I4210139925",
+      "ror": "https://ror.org/0417sdw47",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Electrotechnology Research Institute",
+      "openalexId": "I196471810",
+      "ror": "https://ror.org/03ctacd45",
+      "countryCode": "KR",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Food Research Institute",
+      "openalexId": "I4210114577",
+      "ror": "https://ror.org/028jp5z02",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Civil Engineering and Building Technology",
+      "openalexId": "I3019177047",
+      "ror": "https://ror.org/035enhp47",
+      "countryCode": "KR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Energy Research",
+      "openalexId": "I4210127102",
+      "ror": "https://ror.org/0298pes53",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Fusion Energy",
+      "openalexId": "I4210098950",
+      "ror": "https://ror.org/013yz9b19",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Geoscience and Mineral Resources",
+      "openalexId": "I4210142421",
+      "ror": "https://ror.org/044k0pw44",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Industrial Technology",
+      "openalexId": "I89004649",
+      "ror": "https://ror.org/04qfph657",
+      "countryCode": "KR",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Institute of Machinery and Materials",
+      "openalexId": "I4210111434",
+      "ror": "https://ror.org/01qcq9d74",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Institute of Materials Science",
+      "openalexId": "I4210108341",
+      "ror": "https://ror.org/01rwkhb30",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Oriental Medicine",
+      "openalexId": "I4210087584",
+      "ror": "https://ror.org/005rpmt10",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Science and Technology",
+      "openalexId": "I58716616",
+      "ror": "https://ror.org/05kzfa883",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Science and Technology Information",
+      "openalexId": "I878022262",
+      "ror": "https://ror.org/01k4yrm29",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Institute of Toxicology",
+      "openalexId": "I4210100168",
+      "ror": "https://ror.org/0159w2913",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Railroad Research Institute",
+      "openalexId": "I4210161173",
+      "ror": "https://ror.org/04gzcxt97",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Korea Research Institute of Bioscience & Biotechnology",
+      "openalexId": "I73616290",
+      "ror": "https://ror.org/03ep23f07",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Korea Research Institute of Chemical Technology",
+      "openalexId": "I4210151417",
+      "ror": "https://ror.org/043k4kk20",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Research Institute of Standards and Science",
+      "openalexId": "I2799611809",
+      "ror": "https://ror.org/01az7b475",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "National Institute of Green Technology",
+      "openalexId": "I4210132214",
+      "ror": "https://ror.org/03g03dn68",
+      "countryCode": "KR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National Security Research Institute",
+      "openalexId": "I4387156240",
+      "ror": "https://ror.org/01rg5mm74",
+      "countryCode": "KR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "World Institute of Kimchi",
+      "openalexId": "I4387154978",
+      "ror": "https://ror.org/01dcefd69",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

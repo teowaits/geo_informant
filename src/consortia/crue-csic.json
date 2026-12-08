@@ -1,0 +1,630 @@
+{
+  "id": "crue-csic",
+  "displayName": "CRUE-CSIC-CERCA (Spain)",
+  "countryHint": "ES",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Centres de Recerca de Catalunya (CERCA)",
+      "openalexId": "I4387153040",
+      "ror": "https://ror.org/01bkbaq61",
+      "countryCode": "ES",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "Consejo Superior de Investigaciones Científicas (CSIC)",
+      "openalexId": "I134820265",
+      "ror": "https://ror.org/02gfc7t72",
+      "countryCode": "ES",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "Fundacion Universitaria San Pablo CEU",
+      "openalexId": "I2801318690",
+      "ror": "https://ror.org/04a0dbe36",
+      "countryCode": "ES",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "IE University",
+      "openalexId": "I125068653",
+      "ror": "https://ror.org/02jjdwm75",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Alfonso X El Sabio",
+      "openalexId": "I4210147442",
+      "ror": "https://ror.org/054ewwr15",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Antonio de Nebrija",
+      "openalexId": "I3020445194",
+      "ror": "https://ror.org/03tzyrt94",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Autonoma de Madrid",
+      "openalexId": "I63634437",
+      "ror": "https://ror.org/01cby8j38",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Carlos III de Madrid",
+      "openalexId": "I50357001",
+      "ror": "https://ror.org/03ths8210",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Catolica de Avila",
+      "openalexId": "I185020484",
+      "ror": "https://ror.org/05wa62164",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad CEU San Pablo",
+      "openalexId": "I118091203",
+      "ror": "https://ror.org/00tvate34",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Alcalá",
+      "openalexId": "I189268942",
+      "ror": "https://ror.org/04pmn0e78",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Almería",
+      "openalexId": "I52354020",
+      "ror": "https://ror.org/003d3xx08",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Burgos",
+      "openalexId": "I46176106",
+      "ror": "https://ror.org/049da5t36",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Cádiz",
+      "openalexId": "I39147953",
+      "ror": "https://ror.org/04mxxkb11",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Cantabria",
+      "openalexId": "I13134134",
+      "ror": "https://ror.org/046ffzj20",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Castilla - La Mancha",
+      "openalexId": "I79189158",
+      "ror": "https://ror.org/05r78ng12",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of Castilla-La Mancha\""
+    },
+    {
+      "displayName": "Universidad de Córdoba",
+      "openalexId": "I324290372",
+      "ror": "https://ror.org/04nmbd607",
+      "countryCode": "CO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Deusto",
+      "openalexId": "I136040515",
+      "ror": "https://ror.org/00ne6sr39",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Extremadura",
+      "openalexId": "I80606768",
+      "ror": "https://ror.org/0174shg90",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Granada",
+      "openalexId": "I173304897",
+      "ror": "https://ror.org/04njjy449",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Huelva",
+      "openalexId": "I78880903",
+      "ror": "https://ror.org/03a1kt624",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Jaén",
+      "openalexId": "I191420491",
+      "ror": "https://ror.org/0122p5f64",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de La Laguna",
+      "openalexId": "I158438070",
+      "ror": "https://ror.org/01r9z8p25",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de la Rioja",
+      "openalexId": "I168974976",
+      "ror": "https://ror.org/0553yr311",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Las Palmas de Gran Canaria",
+      "openalexId": "I119635470",
+      "ror": "https://ror.org/01teme464",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Leon",
+      "openalexId": "I8833935",
+      "ror": "https://ror.org/02tzt0b78",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Málaga",
+      "openalexId": "I82767444",
+      "ror": "https://ror.org/036b2ww28",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Murcia",
+      "openalexId": "I80180929",
+      "ror": "https://ror.org/03p3aeb86",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Navarra",
+      "openalexId": "I88155538",
+      "ror": "https://ror.org/02rxc7m23",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Oviedo",
+      "openalexId": "I165339363",
+      "ror": "https://ror.org/006gksa02",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Salamanca",
+      "openalexId": "I184999862",
+      "ror": "https://ror.org/02f40zc51",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Sevilla",
+      "openalexId": "I79238269",
+      "ror": "https://ror.org/03yxnpp24",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Valladolid",
+      "openalexId": "I108103353",
+      "ror": "https://ror.org/01fvbaw18",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad de Zaragoza",
+      "openalexId": "I255234318",
+      "ror": "https://ror.org/012a91z28",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad del País Vasco",
+      "openalexId": "I169108374",
+      "ror": "https://ror.org/000xsnr85",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Europea de Madrid",
+      "openalexId": "I904013037",
+      "ror": "https://ror.org/04dp46240",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Francisco de Vitoria",
+      "openalexId": "I232005693",
+      "ror": "https://ror.org/03ha64j07",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Internacional de Andalucía",
+      "openalexId": "I4210161715",
+      "ror": "https://ror.org/058nh3n50",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Internacional de La Rioja",
+      "openalexId": "I4210116615",
+      "ror": "https://ror.org/029gnnp81",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Miguel Hernández",
+      "openalexId": "I111262870",
+      "ror": "https://ror.org/01azzms13",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Nacional de Educacion a Distancia",
+      "openalexId": "I178450904",
+      "ror": "https://ror.org/02msb5n36",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"National University of Distance Education\""
+    },
+    {
+      "displayName": "Universidad Pablo de Olavide",
+      "openalexId": "I95013407",
+      "ror": "https://ror.org/02z749649",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Politecnica de Cartagena",
+      "openalexId": "I3123212020",
+      "ror": "https://ror.org/02k5kx966",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Politecnica de Madrid",
+      "openalexId": "I88060688",
+      "ror": "https://ror.org/03n6nwv02",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Pontificia de Salamanca",
+      "openalexId": "I41382782",
+      "ror": "https://ror.org/02jj93564",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Pontificia Comillas",
+      "openalexId": "I96580804",
+      "ror": "https://ror.org/017mdc710",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Publica de Navarra",
+      "openalexId": "I175051016",
+      "ror": "https://ror.org/02z0cah89",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad Rey Juan Carlos",
+      "openalexId": "I182083151",
+      "ror": "https://ror.org/01v5cv687",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidad San Jorge",
+      "openalexId": "I4210121238",
+      "ror": "https://ror.org/01wbg2c90",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidade da Coruna",
+      "openalexId": "I11019714",
+      "ror": "https://ror.org/01qckj285",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of A Coruña\""
+    },
+    {
+      "displayName": "Universidade de Santiago de Compostela",
+      "openalexId": "I200284239",
+      "ror": "https://ror.org/030eybx10",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universidade de Vigo",
+      "openalexId": "I6289922",
+      "ror": "https://ror.org/05rdf8595",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Autonoma de Barcelona",
+      "openalexId": "I123044942",
+      "ror": "https://ror.org/052g8jq94",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat d'Alacant",
+      "openalexId": "I130194489",
+      "ror": "https://ror.org/05t8bcz72",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat de Barcelona",
+      "openalexId": "I71999127",
+      "ror": "https://ror.org/021018s57",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat de Girona",
+      "openalexId": "I251424209",
+      "ror": "https://ror.org/01xdxns91",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat de les Illes Balears",
+      "openalexId": "I50441567",
+      "ror": "https://ror.org/03e10x626",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat de Lleida",
+      "openalexId": "I15766328",
+      "ror": "https://ror.org/050c3cw24",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat de València",
+      "openalexId": "I16097986",
+      "ror": "https://ror.org/043nxc105",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat de Vic - Universitat Central de Catalunya",
+      "openalexId": "I115304662",
+      "ror": "https://ror.org/006zjws59",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of Vic\""
+    },
+    {
+      "displayName": "Universitat Internacional de Catalunya",
+      "openalexId": "I3123915005",
+      "ror": "https://ror.org/00tse2b39",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Jaume I",
+      "openalexId": "I10902133",
+      "ror": "https://ror.org/02ws1xc11",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Oberta de Catalunya",
+      "openalexId": "I138847295",
+      "ror": "https://ror.org/01f5wp925",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Politecnica de Catalunya",
+      "openalexId": "I9617848",
+      "ror": "https://ror.org/03mb6wj31",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Politecnica de Valencia",
+      "openalexId": "I60053951",
+      "ror": "https://ror.org/01460j859",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Pompeu Fabra",
+      "openalexId": "I170486558",
+      "ror": "https://ror.org/04n0g0b29",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Ramon Llull",
+      "openalexId": "I5593406",
+      "ror": "https://ror.org/04p9k2z50",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universitat Rovira i Virgili",
+      "openalexId": "I55952717",
+      "ror": "https://ror.org/00g5sqv46",
+      "countryCode": "ES",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Instituto de Salud Carlos III",
+      "openalexId": "I2801357902",
+      "ror": "https://ror.org/00ca2c886",
+      "countryCode": "ES",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    }
+  ]
+}

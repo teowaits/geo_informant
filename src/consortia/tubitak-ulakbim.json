@@ -1,0 +1,2070 @@
+{
+  "id": "tubitak-ulakbim",
+  "displayName": "TÜBİTAK ULAKBİM",
+  "countryHint": "TR",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Abdullah Gul University",
+      "openalexId": "I95293974",
+      "ror": "https://ror.org/00zdyy359",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Acıbadem Mehmet Ali Aydınlar University"
+    },
+    {
+      "displayName": "Ada Kent University",
+      "openalexId": "I4387155621",
+      "ror": "https://ror.org/059qx7e64",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Adana Alparslan Turkes Bilim ve Teknoloji University"
+    },
+    {
+      "displayName": "Adiyaman University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Afyon Kocatepe University",
+      "openalexId": "I204585392",
+      "ror": "https://ror.org/05es91y67",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Afyonkarahisar Saglik Bilimleri University",
+      "openalexId": "I4387154071",
+      "ror": "https://ror.org/00sfg6g55",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 65)"
+    },
+    {
+      "displayName": "Agri Ibrahim Cecen University",
+      "openalexId": "I307617284",
+      "ror": "https://ror.org/054y2mb78",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Akdeniz Karpaz University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Akdeniz University",
+      "openalexId": "I197907453",
+      "ror": "https://ror.org/01m59r132",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Aksaray University",
+      "openalexId": "I121596126",
+      "ror": "https://ror.org/026db3d50",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Alanya Alaaddin Keykubat University",
+      "openalexId": "I4387154021",
+      "ror": "https://ror.org/01zxaph45",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Alanya Hamdullah Emin Pasa University",
+      "openalexId": "I4210116999",
+      "ror": "https://ror.org/02sbnnp08",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Altinbas University",
+      "openalexId": "I42317466",
+      "ror": "https://ror.org/0145w8333",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Amasya University",
+      "openalexId": "I70387731",
+      "ror": "https://ror.org/00sbx0y13",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Anadolu University",
+      "openalexId": "I204585392",
+      "ror": "https://ror.org/05es91y67",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ankara Bilim University",
+      "openalexId": "I4387152199",
+      "ror": "https://ror.org/041vwqc20",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ankara Haci Bayram Veli University",
+      "openalexId": "I3129222432",
+      "ror": "https://ror.org/05mskc574",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ankara Medipol University",
+      "openalexId": "I4387152971",
+      "ror": "https://ror.org/01c9cnw16",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ankara Muzik ve Guzel Sanatlar University",
+      "openalexId": "I4387154215",
+      "ror": "https://ror.org/03470g923",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ankara Sosyal Bilimler University",
+      "openalexId": "I2801662971",
+      "ror": "https://ror.org/025y36b60",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 65)"
+    },
+    {
+      "displayName": "Ankara University",
+      "openalexId": "I149218525",
+      "ror": "https://ror.org/01wntqw50",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ankara Yildirim Beyazit University",
+      "openalexId": "I4210150808",
+      "ror": "https://ror.org/05ryemn72",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Antalya Belek University",
+      "openalexId": "I4387154678",
+      "ror": "https://ror.org/02260en58",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Antalya Bilim University",
+      "openalexId": "I4210098488",
+      "ror": "https://ror.org/00yeyhb94",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ardahan University",
+      "openalexId": "I133229071",
+      "ror": "https://ror.org/042ejbk14",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Arkın Yaratıcı Sanatlar ve Tasarım University",
+      "openalexId": "I4387152888",
+      "ror": "https://ror.org/05atsxx57",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Artvin Coruh University",
+      "openalexId": "I140106629",
+      "ror": "https://ror.org/02wcpmn42",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ataturk University",
+      "openalexId": "I64134780",
+      "ror": "https://ror.org/03je5c526",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Atılım University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Avrasya University",
+      "openalexId": "I1329879541",
+      "ror": "https://ror.org/00pv8s374",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aydin Adnan Menderes University",
+      "openalexId": "I76806599",
+      "ror": "https://ror.org/03n7yzv56",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Bahcesehir Kibris University",
+      "openalexId": "I163151358",
+      "ror": "https://ror.org/05qt8tf94",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Bahcesehir University",
+      "openalexId": "I128277893",
+      "ror": "https://ror.org/00yze4d93",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Balikesir University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Bandırma Onyedi Eylul University",
+      "openalexId": "I3133171086",
+      "ror": "https://ror.org/02mtr7g38",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Bartin University",
+      "openalexId": "I254571519",
+      "ror": "https://ror.org/03te4vd35",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Baskent University",
+      "openalexId": "I188740104",
+      "ror": "https://ror.org/02v9bqx10",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Batman University",
+      "openalexId": "I32481161",
+      "ror": "https://ror.org/051tsqh55",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Bayburt University",
+      "openalexId": "I140940799",
+      "ror": "https://ror.org/050ed7z50",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Beykent University",
+      "openalexId": "I8666313",
+      "ror": "https://ror.org/03dcvf827",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bezm-i Alem Vakıf University"
+    },
+    {
+      "displayName": "Bilecik Seyh Edebali University",
+      "openalexId": "I169255954",
+      "ror": "https://ror.org/00dzfx204",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bingol University",
+      "openalexId": "I147699246",
+      "ror": "https://ror.org/03hx84x94",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Biruni University",
+      "openalexId": "I4210104933",
+      "ror": "https://ror.org/01nkhmn89",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bitlis Eren University",
+      "openalexId": "I41055640",
+      "ror": "https://ror.org/00mm4ys28",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Bogazici University",
+      "openalexId": "I4405392",
+      "ror": "https://ror.org/03z9tma90",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bolu Abant Izzet Baysal University",
+      "openalexId": "I76973811",
+      "ror": "https://ror.org/01x1kqx83",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Burdur Mehmet Akif Ersoy University",
+      "openalexId": "I54515432",
+      "ror": "https://ror.org/04xk0dc21",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Bursa Teknik University",
+      "openalexId": "I31151848",
+      "ror": "https://ror.org/052prhs50",
+      "countryCode": "BG",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Cag University",
+      "openalexId": "I32172342",
+      "ror": "https://ror.org/00nt6ka44",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Canakkale Onsekiz Mart University",
+      "openalexId": "I115953327",
+      "ror": "https://ror.org/05rsv8p09",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Cankaya University",
+      "openalexId": "I106245021",
+      "ror": "https://ror.org/056wqre19",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Cankiri Karatekin University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Cukurova University",
+      "openalexId": "I55931168",
+      "ror": "https://ror.org/05wxkj555",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Cyprus West University",
+      "openalexId": "I4396570487",
+      "ror": "https://ror.org/02p65sy36",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Demiroglu Bilim University",
+      "openalexId": "I167138147",
+      "ror": "https://ror.org/023m35461",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 62)"
+    },
+    {
+      "displayName": "Dicle University",
+      "openalexId": "I123466251",
+      "ror": "https://ror.org/0257dtg16",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dogu Akdeniz University",
+      "openalexId": "I197907453",
+      "ror": "https://ror.org/01m59r132",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Dogus University",
+      "openalexId": "I129994210",
+      "ror": "https://ror.org/0272rjm42",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Dokuz Eylul University",
+      "openalexId": "I193615760",
+      "ror": "https://ror.org/00dbd8b73",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Duzce University",
+      "openalexId": "I54001450",
+      "ror": "https://ror.org/04175wc52",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ege University",
+      "openalexId": "I41641357",
+      "ror": "https://ror.org/02eaafc18",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Erciyes University",
+      "openalexId": "I87673952",
+      "ror": "https://ror.org/047g8vk19",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Erzincan Binali Yildirim University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Erzurum Teknik University",
+      "openalexId": "I31151848",
+      "ror": "https://ror.org/052prhs50",
+      "countryCode": "BG",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Eskisehir Osmangazi University",
+      "openalexId": "I51209816",
+      "ror": "https://ror.org/01dzjez04",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Eskisehir Teknik University",
+      "openalexId": "I4210091955",
+      "ror": "https://ror.org/00gcgqv39",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fatih Sultan Mehmet Vakıf University",
+      "openalexId": "I142024983",
+      "ror": "https://ror.org/053mqrf26",
+      "countryCode": "SA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Fenerbahce University",
+      "openalexId": "I3132756774",
+      "ror": "https://ror.org/00xf89h18",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Firat University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Galatasaray University",
+      "openalexId": "I94294566",
+      "ror": "https://ror.org/00btgsb62",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Gazi University",
+      "openalexId": "I95634034",
+      "ror": "https://ror.org/054xkpr46",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Gaziantep Islam, Bilim ve Teknoloji University",
+      "openalexId": "I4387152122",
+      "ror": "https://ror.org/04nvpy675",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Gaziantep University",
+      "openalexId": "I59738393",
+      "ror": "https://ror.org/020vvc407",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gebze Teknik University",
+      "openalexId": "I31151848",
+      "ror": "https://ror.org/052prhs50",
+      "countryCode": "BG",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "General Directorate of Mineral Research and Exploration",
+      "openalexId": "I4387152793",
+      "ror": "https://ror.org/04g197z90",
+      "countryCode": "TR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Giresun University",
+      "openalexId": "I148202161",
+      "ror": "https://ror.org/05szaq822",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Girne Amerikan University",
+      "openalexId": "I73621328",
+      "ror": "https://ror.org/026b8w395",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Girne University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Gumushane University",
+      "openalexId": "I143914637",
+      "ror": "https://ror.org/00r9t7n55",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hacettepe University",
+      "openalexId": "I66514158",
+      "ror": "https://ror.org/04kwvgz42",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hakkari University",
+      "openalexId": "I160534799",
+      "ror": "https://ror.org/00nddb461",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Haliç University",
+      "openalexId": "I25010766",
+      "ror": "https://ror.org/022xhck05",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Harran University",
+      "openalexId": "I80538482",
+      "ror": "https://ror.org/057qfs197",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hasan Kalyoncu University",
+      "openalexId": "I4210154391",
+      "ror": "https://ror.org/054g2pw49",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hatay Mustafa Kemal University"
+    },
+    {
+      "displayName": "Hitit University",
+      "openalexId": "I2799360972",
+      "ror": "https://ror.org/01x8m3269",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ibn Haldun University",
+      "openalexId": "I4210123170",
+      "ror": "https://ror.org/02y5xdw18",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Igdir University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Ihsan Dogramaci Bilkent University",
+      "openalexId": "I168864056",
+      "ror": "https://ror.org/02vh8a032",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Inonu University",
+      "openalexId": "I20126385",
+      "ror": "https://ror.org/04asck240",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Isik University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Iskenderun Teknik University",
+      "openalexId": "I31151848",
+      "ror": "https://ror.org/052prhs50",
+      "countryCode": "BG",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Isparta Uygulamalı Bilimler University",
+      "openalexId": "I4210118295",
+      "ror": "https://ror.org/02hmy9x20",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 65)"
+    },
+    {
+      "displayName": "Istanbul 29 Mayıs University",
+      "openalexId": "I4210104389",
+      "ror": "https://ror.org/014bh1q35",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Arel University",
+      "openalexId": "I50627504",
+      "ror": "https://ror.org/03natay60",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Istanbul Atlas University",
+      "openalexId": "I4387153143",
+      "ror": "https://ror.org/02jqzm779",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Aydin University",
+      "openalexId": "I179948855",
+      "ror": "https://ror.org/00qsyw664",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Beykoz University"
+    },
+    {
+      "displayName": "Istanbul Bilgi University",
+      "openalexId": "I118036225",
+      "ror": "https://ror.org/04pm4x478",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Esenyurt University",
+      "openalexId": "I4387153443",
+      "ror": "https://ror.org/03q8sby79",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Galata University",
+      "openalexId": "I4387152615",
+      "ror": "https://ror.org/01khqgw87",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Gedik University"
+    },
+    {
+      "displayName": "Istanbul Gelisim University",
+      "openalexId": "I4210091267",
+      "ror": "https://ror.org/0188hvh39",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Kent University",
+      "openalexId": "I4210109286",
+      "ror": "https://ror.org/01w9wgg77",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Kultur University",
+      "openalexId": "I197185219",
+      "ror": "https://ror.org/05jvrwv37",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Istanbul Medeniyet University",
+      "openalexId": "I57913696",
+      "ror": "https://ror.org/05j1qpr59",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Istanbul Medipol University",
+      "openalexId": "I3125470973",
+      "ror": "https://ror.org/037jwzz50",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Nisantasi University",
+      "openalexId": "I282159120",
+      "ror": "https://ror.org/04tah3159",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Okan University",
+      "openalexId": "I96268669",
+      "ror": "https://ror.org/054d5vq03",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Istanbul Rumeli Üuniversity"
+    },
+    {
+      "displayName": "Istanbul Sabahattin Zaim University",
+      "openalexId": "I123758333",
+      "ror": "https://ror.org/00xvwpq40",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Istanbul Saglik ve Teknoloji University",
+      "openalexId": "I4387153344",
+      "ror": "https://ror.org/008rwr521",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Technical University",
+      "openalexId": "I48912391",
+      "ror": "https://ror.org/059636586",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Istanbul Ticaret University",
+      "openalexId": "I53210213",
+      "ror": "https://ror.org/02v3kkq53",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Topkapi University",
+      "openalexId": "I2802529618",
+      "ror": "https://ror.org/00g241p78",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Istanbul University",
+      "openalexId": "I67581229",
+      "ror": "https://ror.org/03a5qrr21",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Istanbul University- Cerrahpaşa",
+      "openalexId": "I4210112471",
+      "ror": "https://ror.org/01dzn5f42",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istanbul Yeni Yüzyıl University",
+      "openalexId": "I311431067",
+      "ror": "https://ror.org/04z33a802",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Istinye University",
+      "openalexId": "I4210121333",
+      "ror": "https://ror.org/03081nz23",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Izmir Bakircay University",
+      "openalexId": "I4387152504",
+      "ror": "https://ror.org/017v96566",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 62)"
+    },
+    {
+      "displayName": "İzmir Biomedicine and Genome Center",
+      "openalexId": "I4405261022",
+      "ror": "https://ror.org/04n6j6456",
+      "countryCode": "TR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Izmir Demokrasi University",
+      "openalexId": "I4387154896",
+      "ror": "https://ror.org/04c152q53",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Izmir Ekonomi University",
+      "openalexId": "I15059493",
+      "ror": "https://ror.org/04hjr4202",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 62)"
+    },
+    {
+      "displayName": "Izmir Katip Celebi University",
+      "openalexId": "I250383648",
+      "ror": "https://ror.org/024nx4843",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Izmir Tinaztepe University",
+      "openalexId": "I4387152873",
+      "ror": "https://ror.org/04a7vn235",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Izmir Yuksek Teknoloji Enstitusu",
+      "openalexId": "I120217413",
+      "ror": "https://ror.org/03stptj97",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Jandarma ve Sahil Güvenlik Akademisi",
+      "openalexId": "I4387156134",
+      "ror": "https://ror.org/04tbgt398",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kadir Has University",
+      "openalexId": "I132286405",
+      "ror": "https://ror.org/03zzckc47",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kafkas University",
+      "openalexId": "I135987583",
+      "ror": "https://ror.org/04v302n28",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kahramanmaras Istiklal University",
+      "openalexId": "I4387156072",
+      "ror": "https://ror.org/022ge7714",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kahramanmaras Sutcu Imam University",
+      "openalexId": "I46017",
+      "ror": "https://ror.org/03gn5cg19",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kapadokya University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Karabük University",
+      "openalexId": "I173761726",
+      "ror": "https://ror.org/04wy7gp54",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Karadeniz Technical University",
+      "openalexId": "I162720556",
+      "ror": "https://ror.org/03z8fyr40",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Karamanoglu Mehmet Bey University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Kastamonu University",
+      "openalexId": "I98905743",
+      "ror": "https://ror.org/015scty35",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kayseri University",
+      "openalexId": "I4387154747",
+      "ror": "https://ror.org/005zfy155",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kibris Amerikan University",
+      "openalexId": "I4387153555",
+      "ror": "https://ror.org/01pk67a30",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kibris Aydin University",
+      "openalexId": "I163151358",
+      "ror": "https://ror.org/05qt8tf94",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Kibris Saglık ve Toplum Bilimleri University",
+      "openalexId": "I4387153358",
+      "ror": "https://ror.org/05cv8rb65",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kilis 7 Aralık University",
+      "openalexId": "I4210151619",
+      "ror": "https://ror.org/048b6qs33",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kirikkale University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Kirklareli University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Kirsehir Ahi Evran University",
+      "openalexId": "I204483917",
+      "ror": "https://ror.org/05rrfpt58",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Koc University",
+      "openalexId": "I1351752",
+      "ror": "https://ror.org/00jzwgz36",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kocaeli Sağlık ve Teknoloji Üniversitesi",
+      "openalexId": "I4387155008",
+      "ror": "https://ror.org/016dcc221",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kocaeli University",
+      "openalexId": "I51826884",
+      "ror": "https://ror.org/0411seq30",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Konya Gida ve Tarim University",
+      "openalexId": "I3129293551",
+      "ror": "https://ror.org/05202v862",
+      "countryCode": "CN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Konya Teknik University",
+      "openalexId": "I4210117254",
+      "ror": "https://ror.org/02s82rs08",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "KTO Karatay University",
+      "openalexId": "I4210153056",
+      "ror": "https://ror.org/054341q84",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kutahya Dumlupınar University",
+      "openalexId": "I3018710136",
+      "ror": "https://ror.org/03jtrja12",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kutahya Saglik Bilimleri University",
+      "openalexId": "I4387156457",
+      "ror": "https://ror.org/01fxqs415",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Lefke Avrupa University",
+      "openalexId": "I182202855",
+      "ror": "https://ror.org/00m04y575",
+      "countryCode": "MK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Lokman Hekim University",
+      "openalexId": "I4210139404",
+      "ror": "https://ror.org/04v8ap992",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Malatya Turgut Ozal University",
+      "openalexId": "I6573832",
+      "ror": "https://ror.org/03r7b1f79",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Maltepe University",
+      "openalexId": "I44457188",
+      "ror": "https://ror.org/004dg2369",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Manisa Celal Bayar University",
+      "openalexId": "I16748637",
+      "ror": "https://ror.org/053f2w588",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Mardin Artuklu University",
+      "openalexId": "I217764696",
+      "ror": "https://ror.org/0396cd675",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Marmara University",
+      "openalexId": "I74897591",
+      "ror": "https://ror.org/02kswqa67",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "MEF University",
+      "openalexId": "I1301968116",
+      "ror": "https://ror.org/05jz51y94",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mersin University",
+      "openalexId": "I51780484",
+      "ror": "https://ror.org/04nqdwb39",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Middle East Technical University",
+      "openalexId": "I201799495",
+      "ror": "https://ror.org/014weej12",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Milli Savunma University",
+      "openalexId": "I4210098942",
+      "ror": "https://ror.org/010t24d82",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mimar Sinan Guzel Sanatlar University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Mudanya University",
+      "openalexId": "I4387154996",
+      "ror": "https://ror.org/05khk0h97",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mugla Sitki Kocman University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Munzur University",
+      "openalexId": "I64925351",
+      "ror": "https://ror.org/05v0p1f11",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mus Alparslan University",
+      "openalexId": "I140912994",
+      "ror": "https://ror.org/009axq942",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National Intelligence Academy",
+      "openalexId": "I3133363741",
+      "ror": "https://ror.org/03y3an855",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Necmettin Erbakan University",
+      "openalexId": "I4210107659",
+      "ror": "https://ror.org/013s3zh21",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nevsehir Haci Bektas Veli University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Nigde Omer Halisdemir University",
+      "openalexId": "I198265615",
+      "ror": "https://ror.org/03ejnre35",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Nuh Naci Yazgan University",
+      "openalexId": "I2801336597",
+      "ror": "https://ror.org/030xrqd09",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ondokuz Mayis University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Ordu University",
+      "openalexId": "I64957398",
+      "ror": "https://ror.org/04r0hn449",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Osmaniye Korkut Ata University",
+      "openalexId": "I137265801",
+      "ror": "https://ror.org/03h8sa373",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ostim Teknik University",
+      "openalexId": "I31151848",
+      "ror": "https://ror.org/052prhs50",
+      "countryCode": "BG",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Ozyegin University",
+      "openalexId": "I44925452",
+      "ror": "https://ror.org/01jjhfr75",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Pamukkale University",
+      "openalexId": "I48843708",
+      "ror": "https://ror.org/01etz1309",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Piri Reis University",
+      "openalexId": "I101840525",
+      "ror": "https://ror.org/02eq60031",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Polis Akademisi",
+      "openalexId": "I181033969",
+      "ror": "https://ror.org/03p6h3k49",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Presidency For Turks Abroad And Related Communities",
+      "openalexId": "I4387152459",
+      "ror": "https://ror.org/04axc5d15",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Presidency of Strategy and Budget of the Presidency of Republic of Turkey"
+    },
+    {
+      "displayName": "Presidency of the Republic of Turkey",
+      "openalexId": "I4387155649",
+      "ror": "https://ror.org/04d8na614",
+      "countryCode": "TR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Presidency of The Republic of Turkey Presidency of Defence Industries"
+    },
+    {
+      "displayName": "Rauf Denktas University",
+      "openalexId": "I4387155656",
+      "ror": "https://ror.org/02r21n227",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Recep Tayyip Erdogan University",
+      "openalexId": "I161597582",
+      "ror": "https://ror.org/0468j1635",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Republic of Turkey Ministry of Industry and Technology",
+      "openalexId": "I890469752",
+      "ror": "https://ror.org/0385nmy68",
+      "countryCode": "CN",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 60)"
+    },
+    {
+      "displayName": "Sabanci University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Sağlık Bilimleri University",
+      "openalexId": "I4210128276",
+      "ror": "https://ror.org/03k7bde87",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sakarya University",
+      "openalexId": "I103703290",
+      "ror": "https://ror.org/04ttnw109",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sakarya Uygulamalı Bilimler University",
+      "openalexId": "I4387154643",
+      "ror": "https://ror.org/01shwhq58",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Samsun University",
+      "openalexId": "I4210115931",
+      "ror": "https://ror.org/02brte405",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "SANKO University",
+      "openalexId": "I4210135744",
+      "ror": "https://ror.org/04a94ee43",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Selcuk University",
+      "openalexId": "I137996928",
+      "ror": "https://ror.org/045hgzm75",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Siirt University",
+      "openalexId": "I149717392",
+      "ror": "https://ror.org/05ptwtz25",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sinop University",
+      "openalexId": "I76257594",
+      "ror": "https://ror.org/004ah3r71",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sirnak University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Sivas Bilim ve Teknoloji University",
+      "openalexId": "I4387154028",
+      "ror": "https://ror.org/05s32j989",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sivas Cumhuriyet University",
+      "openalexId": "I12700597",
+      "ror": "https://ror.org/04f81fm77",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Suleyman Demirel University",
+      "openalexId": "I4210092720",
+      "ror": "https://ror.org/00dpzx715",
+      "countryCode": "TR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "TAGEM (General Directorate of Agricultural Research and Policies)",
+      "openalexId": "I4210105427",
+      "ror": "https://ror.org/0174skq71",
+      "countryCode": "TR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"TAGEM\""
+    },
+    {
+      "displayName": "Tarsus University",
+      "openalexId": "I4210132115",
+      "ror": "https://ror.org/0397szj42",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "TED University",
+      "openalexId": "I4210115299",
+      "ror": "https://ror.org/0285rh439",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tekirdag Namik Kemal University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "TENMAK (Turkish Energy Nuclear and Mining Research Institute)",
+      "openalexId": "I4387155176",
+      "ror": "https://ror.org/02ws49r51",
+      "countryCode": "TR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"TENMAK\""
+    },
+    {
+      "displayName": "TOBB University of Economics and Technology",
+      "openalexId": "I13236232",
+      "ror": "https://ror.org/03ewx7v96",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tokat Gaziosmanpasa University",
+      "openalexId": "I238144855",
+      "ror": "https://ror.org/01rpe9k96",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Toros University",
+      "openalexId": "I12685407",
+      "ror": "https://ror.org/040zce739",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "TR Ministry of Treasury and Finance",
+      "openalexId": "I4387155009",
+      "ror": "https://ror.org/01zx3qf22",
+      "countryCode": "TR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Trabzon University",
+      "openalexId": "I4387152860",
+      "ror": "https://ror.org/04mmwq306",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Trakya University",
+      "openalexId": "I12387023",
+      "ror": "https://ror.org/00xa0xn82",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "TÜBA (Turkish Academy of Sciences)",
+      "openalexId": "I376670",
+      "ror": "https://ror.org/00aqt9352",
+      "countryCode": "TR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Turkish Academy of Sciences\""
+    },
+    {
+      "displayName": "TUBITAK ULAKBIM"
+    },
+    {
+      "displayName": "Turk Alman University",
+      "openalexId": "I4210101260",
+      "ror": "https://ror.org/017bbc354",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Turk Hava Kurumu University",
+      "openalexId": "I4210145505",
+      "ror": "https://ror.org/055p14r26",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Türk Hızlandırıcı ve Işınım Laboratuvarı-TARLA"
+    },
+    {
+      "displayName": "Turkish Presidency Directorate of Communications"
+    },
+    {
+      "displayName": "Turkish-Japanese Science and Technology University",
+      "openalexId": "I4405289034",
+      "ror": "https://ror.org/01bbg2335",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "TÜSEB (Health Institutes of Turkey)",
+      "openalexId": "I4387155778",
+      "ror": "https://ror.org/01d6ka036",
+      "countryCode": "TR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"TÜSEB\""
+    },
+    {
+      "displayName": "Ufuk University",
+      "openalexId": "I165891364",
+      "ror": "https://ror.org/04dj8ng22",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Uludag University",
+      "openalexId": "I131835042",
+      "ror": "https://ror.org/03tg3eb07",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Uluslararasi Final University",
+      "openalexId": "I4210149650",
+      "ror": "https://ror.org/051j6j225",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Uluslararası Kibris University",
+      "openalexId": "I16197041",
+      "ror": "https://ror.org/04mk5mk38",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Usak University",
+      "openalexId": "I204585392",
+      "ror": "https://ror.org/05es91y67",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Uskudar University",
+      "openalexId": "I1281256770",
+      "ror": "https://ror.org/02dzjmc73",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Van Yuzuncu Yil University",
+      "openalexId": "I118567650",
+      "ror": "https://ror.org/041jyzp61",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Yakin Dogu University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Yalova University",
+      "openalexId": "I40790370",
+      "ror": "https://ror.org/01x18ax09",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Yasar University",
+      "openalexId": "I59944920",
+      "ror": "https://ror.org/00dz1eb96",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Yeditepe University",
+      "openalexId": "I100072489",
+      "ror": "https://ror.org/025mx2575",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Yildiz Technical University",
+      "openalexId": "I4101805",
+      "ror": "https://ror.org/0547yzj13",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Yozgat Bozok University",
+      "openalexId": "I2799303410",
+      "ror": "https://ror.org/04qvdf239",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Yuksek Ihtisas University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Zonguldak Bulent Ecevit University",
+      "openalexId": "I75340821",
+      "ror": "https://ror.org/01dvabv26",
+      "countryCode": "TR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

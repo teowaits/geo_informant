@@ -1,0 +1,129 @@
+{
+  "id": "concert",
+  "displayName": "CONCERT (Consortium on Core Electronic Resources in Taiwan)",
+  "countryHint": "TW",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Chang Gung University of Science and Technology",
+      "openalexId": "I141243467",
+      "ror": "https://ror.org/009knm296",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Chung Shan Medical University",
+      "openalexId": "I91279580",
+      "ror": "https://ror.org/059ryjv25",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Chung Yuan Christian University",
+      "openalexId": "I151221077",
+      "ror": "https://ror.org/02w8ws377",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Fu Jen Catholic University",
+      "openalexId": "I114150738",
+      "ror": "https://ror.org/04je98850",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kaohsiung Medical University",
+      "openalexId": "I152743029",
+      "ror": "https://ror.org/03gk81f96",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Chengchi University",
+      "openalexId": "I87354575",
+      "ror": "https://ror.org/03rqk8h36",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Chung Hsing University",
+      "openalexId": "I162838928",
+      "ror": "https://ror.org/05vn3ca78",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Defense Medical University"
+    },
+    {
+      "displayName": "National Dong Hwa University",
+      "openalexId": "I33096239",
+      "ror": "https://ror.org/00mng9617",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Sun Yat-sen University",
+      "openalexId": "I142974352",
+      "ror": "https://ror.org/00mjawt10",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Taipei University of Technology",
+      "openalexId": "I118292597",
+      "ror": "https://ror.org/00cn92c09",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Taiwan University of Science and Technology",
+      "openalexId": "I154864474",
+      "ror": "https://ror.org/00q09pe49",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Yang Ming Chiao Tung University (NYCU)",
+      "openalexId": "I148366613",
+      "ror": "https://ror.org/00se2k293",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Taipei Medical University",
+      "openalexId": "I47519274",
+      "ror": "https://ror.org/05031qk94",
+      "countryCode": "TW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

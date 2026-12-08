@@ -1,0 +1,450 @@
+{
+  "id": "czechelib",
+  "displayName": "CzechELib",
+  "countryHint": "CZ",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Akademie ved Ceske republiky Knihovna",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Biofyzikalni ustav Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Biologicke centrum Akademie ved Ceske republiky",
+      "openalexId": "I4210143603",
+      "ror": "https://ror.org/0436nxt45",
+      "countryCode": "CZ",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Biotechnologicky ustav Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Botanicky ustav Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Centrum dopravniho vyzkumu v v i"
+    },
+    {
+      "displayName": "Ceska Geologicka Sluzba",
+      "openalexId": "I4210127297",
+      "ror": "https://ror.org/02xz6bf62",
+      "countryCode": "CZ",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ceska Zemedelska Univerzita v Praze",
+      "openalexId": "I205984670",
+      "ror": "https://ror.org/0415vcw02",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ceske vysoke uceni technicke v Praze",
+      "openalexId": "I44504214",
+      "ror": "https://ror.org/03kqpb082",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "ELI Beamlines"
+    },
+    {
+      "displayName": "Fakultni nemocnice Brno",
+      "openalexId": "I4210102302",
+      "ror": "https://ror.org/00qq1fp34",
+      "countryCode": "CZ",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fakultni nemocnice Ostrava",
+      "openalexId": "I4210088935",
+      "ror": "https://ror.org/00a6yph09",
+      "countryCode": "CZ",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fakultni nemocnice u sv Anny v Brne"
+    },
+    {
+      "displayName": "Fyzikalni ustav Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Fyziologicky ustav Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Hydrologicky ustav Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Jihoceska Univerzita v Ceskych Budejovicich",
+      "openalexId": "I3124161356",
+      "ror": "https://ror.org/033n3pw66",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Masarykova univerzita",
+      "openalexId": "I21449261",
+      "ror": "https://ror.org/02j46qs45",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Matematicky ustav Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Mendelova univerzita v Brne",
+      "openalexId": "I56081889",
+      "ror": "https://ror.org/058aeep47",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Narodni centrum zemedelskeho a potravinarskeho vyzkumu vvi",
+      "openalexId": "I144280042",
+      "ror": "https://ror.org/0436mv865",
+      "countryCode": "CZ",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Narodni technicka knihovna",
+      "openalexId": "I4210118915",
+      "ror": "https://ror.org/028txef36",
+      "countryCode": "CZ",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ostravska univerzita",
+      "openalexId": "I187293425",
+      "ror": "https://ror.org/00pyqav47",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Statni Zdravotni Ustav",
+      "openalexId": "I4210136939",
+      "ror": "https://ror.org/04ftj7e51",
+      "countryCode": "CZ",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technicka univerzita v Liberci",
+      "openalexId": "I147009085",
+      "ror": "https://ror.org/02jtk7k02",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Univerzita Hradec Králové",
+      "openalexId": "I75092371",
+      "ror": "https://ror.org/05k238v14",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Univerzita Jana Evangelisty Purkyne v Usti nad Labem",
+      "openalexId": "I3122934890",
+      "ror": "https://ror.org/04vjwcp92",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Univerzita Karlova",
+      "openalexId": "I21250087",
+      "ror": "https://ror.org/024d6js02",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Univerzita Palackeho v Olomouci",
+      "openalexId": "I70703428",
+      "ror": "https://ror.org/04qxnmv42",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Univerzita Pardubice",
+      "openalexId": "I140744787",
+      "ror": "https://ror.org/01chzd453",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Univerzita Tomase Bati ve Zline",
+      "openalexId": "I165737746",
+      "ror": "https://ror.org/04nayfw11",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ustav analyticke chemie Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav anorganicke chemie Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav biologie obratlovcu Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav experimentalni botaniky Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav fyzikalni chemie J Heyrovskeho Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav geoniky Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav hematologie a krevni transfuze",
+      "openalexId": "I4210096318",
+      "ror": "https://ror.org/00n6rde07",
+      "countryCode": "CZ",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ustav informatiky Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav makromolekularni chemie Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav organicke chemie a biochemie Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav pristrojove techniky Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav teorie informace a automatizace Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav vyzkumu globalni zmeny Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ustav zivocisne fyziologie a genetiky Akademie ved Ceske republiky",
+      "openalexId": "I202391551",
+      "ror": "https://ror.org/053avzc18",
+      "countryCode": "CZ",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Veterinarni univerzita Brno",
+      "openalexId": "I113254221",
+      "ror": "https://ror.org/04rk6w354",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Vysoka skola banska-Technicka univerzita Ostrava",
+      "openalexId": "I142208455",
+      "ror": "https://ror.org/05x8mcb75",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Vysoka skola chemicko-technologicka v Praze",
+      "openalexId": "I9073902",
+      "ror": "https://ror.org/05ggn0a85",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Vysoke uceni technicke v Brne",
+      "openalexId": "I60587646",
+      "ror": "https://ror.org/03613d656",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Vyzkumny Ustav Veterinarniho Lekarstvi",
+      "openalexId": "I4210118976",
+      "ror": "https://ror.org/02zyjt610",
+      "countryCode": "CZ",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Zapadoceska univerzita v Plzni",
+      "openalexId": "I92715842",
+      "ror": "https://ror.org/040t43x18",
+      "countryCode": "CZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

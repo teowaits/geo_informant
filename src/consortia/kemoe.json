@@ -1,0 +1,252 @@
+{
+  "id": "kemoe",
+  "displayName": "KEMÖ (Austrian Academic Library Consortium)",
+  "countryHint": "AT",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "AIT Austrian Institute of Technology",
+      "openalexId": "I132118926",
+      "ror": "https://ror.org/04knbh022",
+      "countryCode": "AT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Alpen-Adria-Universität Klagenfurt (University of Klagenfurt)",
+      "openalexId": "I4210166741",
+      "ror": "https://ror.org/05q9m0937",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Central European University",
+      "openalexId": "I198945027",
+      "ror": "https://ror.org/02zx40v98",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Danube Private University",
+      "openalexId": "I1292235266",
+      "ror": "https://ror.org/054ebrh70",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Oberösterreich (University of Applied Sciences Upper Austria)",
+      "openalexId": "I4210136249",
+      "ror": "https://ror.org/03jqp6d56",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Forschungsinstitut für Molekulare Pathologie GmbH (Research Institute of Molecular Pathology)",
+      "openalexId": "I195525897",
+      "ror": "https://ror.org/02c5jsm26",
+      "countryCode": "AT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Research Institute of Molecular Pathology\""
+    },
+    {
+      "displayName": "Gregor Mendel Institute of Molecular Plant Biology GmbH",
+      "openalexId": "I137696358",
+      "ror": "https://ror.org/05twjp994",
+      "countryCode": "AT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Institut für Molekulare Biotechnologie GmbH (Institute of Molecular Biotechnology)",
+      "openalexId": "I125523173",
+      "ror": "https://ror.org/01zqrxf85",
+      "countryCode": "AT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institute of Molecular Biotechnology\""
+    },
+    {
+      "displayName": "Institute of Science and Technology Austria",
+      "openalexId": "I157556583",
+      "ror": "https://ror.org/03gnh5541",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Johannes Kepler Universität Linz (Johannes Kepler University Linz)",
+      "openalexId": "I121883995",
+      "ror": "https://ror.org/052r2xn60",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Karl Landsteiner Privatuniversität für Gesundheitswissenschaften",
+      "openalexId": "I4210149039",
+      "ror": "https://ror.org/04t79ze18",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Karl-Franzens-Universität Graz (University of Graz)",
+      "openalexId": "I15766117",
+      "ror": "https://ror.org/01faaaf77",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Medizinische Universität Graz (Medical University of Graz)",
+      "openalexId": "I202276237",
+      "ror": "https://ror.org/02n0bts35",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Medizinische Universität Innsbruck (Medical University of Innsbruck)",
+      "openalexId": "I143397708",
+      "ror": "https://ror.org/03pt86f80",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Medizinische Universität Innsbruck\""
+    },
+    {
+      "displayName": "Medizinische Universität Wien (Medical University of Vienna)",
+      "openalexId": "I76134821",
+      "ror": "https://ror.org/05n3x4p02",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Montanuniversität Leoben",
+      "openalexId": "I182712176",
+      "ror": "https://ror.org/02fhfw393",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Osterreichische Akademie der Wissenschaften",
+      "openalexId": "I138211613",
+      "ror": "https://ror.org/03anc3s24",
+      "countryCode": "AT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Paracelsus Medizinische Privatuniversität (Paracelsus Medical Private University)",
+      "openalexId": "I4210116085",
+      "ror": "https://ror.org/022zhm372",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Paracelsus Medizinische Privatuniversität\""
+    },
+    {
+      "displayName": "Technische Universität Graz (Graz University of Technology)",
+      "openalexId": "I4092182",
+      "ror": "https://ror.org/00d7xrm67",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Universität Wien (Vienna University of Technology)",
+      "openalexId": "I145847075",
+      "ror": "https://ror.org/04d836q62",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität fur Bodenkultur Wien (University of Natural Resources and Life Sciences, Vienna)",
+      "openalexId": "I92869138",
+      "ror": "https://ror.org/057ff4y42",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität für Weiterbildung Krems (University for Continuing Education Krems)",
+      "openalexId": "I132976966",
+      "ror": "https://ror.org/03ef4a036",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Innsbruck (University of Innsbruck)",
+      "openalexId": "I190249584",
+      "ror": "https://ror.org/054pv6659",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Salzburg (Paris Lodron University of Salzburg)",
+      "openalexId": "I182212641",
+      "ror": "https://ror.org/05gs8cd61",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Wien (University of Vienna)",
+      "openalexId": "I129774422",
+      "ror": "https://ror.org/03prydq77",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Veterinärmedizinische Universität Wien (University of Veterinary Medicine Vienna)",
+      "openalexId": "I150540706",
+      "ror": "https://ror.org/01w6qp003",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Wirtschaftsuniversität Wien (Vienna University of Economics and Business)",
+      "openalexId": "I102248843",
+      "ror": "https://ror.org/03yn8s215",
+      "countryCode": "AT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "id": "crui-care",
+  "displayName": "CRUI-CARE (Italy)",
+  "countryHint": "IT",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Consiglio Nazionale delle Ricerche",
+      "openalexId": "I4210155236",
+      "ror": "https://ror.org/04zaypm56",
+      "countryCode": "IT",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "Elettra Sincrotrone Trieste SCpA",
+      "openalexId": "I2802561039",
+      "ror": "https://ror.org/01c3rrh15",
+      "countryCode": "IT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "ENEA Agenzia Nazionale per Le Nuove Tecnologie l'Energia e lo Sviluppo Economico Sostenibile",
+      "openalexId": "I110120368",
+      "ror": "https://ror.org/02an8es95",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "European University Institute",
+      "openalexId": "I874792244",
+      "ror": "https://ror.org/0031wrj91",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Fondazione Edmund Mach Istituto Agrario di San Michele all'Adige",
+      "openalexId": "I103225651",
+      "ror": "https://ror.org/0381bab64",
+      "countryCode": "IT",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "searched as \"Fondazione Edmund Mach\""
+    },
+    {
+      "displayName": "Gran Sasso Science Institute",
+      "openalexId": "I4210150763",
+      "ror": "https://ror.org/043qcb444",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "International Centre for Genetic Engineering and Biotechnology, Trieste Italy",
+      "openalexId": "I91080651",
+      "ror": "https://ror.org/043bgf219",
+      "countryCode": "IT",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "searched as \"International Centre for Genetic Engineering and Biotechnology\""
+    },
+    {
+      "displayName": "Istituto Italiano di Tecnologia",
+      "openalexId": "I30771326",
+      "ror": "https://ror.org/042t93s57",
+      "countryCode": "IT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Istituto nazionale di astrofisica",
+      "openalexId": "I875825670",
+      "ror": "https://ror.org/02gh4kt33",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Istituto Nazionale di Geofisica e Vulcanologia",
+      "openalexId": "I29078338",
+      "ror": "https://ror.org/00qps9a02",
+      "countryCode": "IT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Istituto Nazionale di Oceanografia e Geofisica Sperimentale",
+      "openalexId": "I4210164369",
+      "ror": "https://ror.org/04y4t7k95",
+      "countryCode": "IT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Istituto Nazionale di Ricerca Metrologica",
+      "openalexId": "I4210136559",
+      "ror": "https://ror.org/03vn1bh77",
+      "countryCode": "IT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Libera Universita di Bolzano",
+      "openalexId": "I171543936",
+      "ror": "https://ror.org/012ajp527",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Free University of Bozen-Bolzano\""
+    },
+    {
+      "displayName": "Libera Universita Internazionale degli Studi Sociali Guido Carli",
+      "openalexId": "I56441308",
+      "ror": "https://ror.org/01q8b6q23",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Libera Università Internazionale degli Studi Sociali Guido Carli\""
+    },
+    {
+      "displayName": "Libera Universita Maria Santissima Assunta",
+      "openalexId": "I128649747",
+      "ror": "https://ror.org/02d8v0v24",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Politecnico di Bari",
+      "openalexId": "I68618741",
+      "ror": "https://ror.org/03c44v465",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Politecnico di Milano",
+      "openalexId": "I93860229",
+      "ror": "https://ror.org/01nffqt88",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Politecnico di Torino",
+      "openalexId": "I177477856",
+      "ror": "https://ror.org/00bgk9508",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Scuola Internazionale Superiore di Studi Avanzati",
+      "openalexId": "I138549579",
+      "ror": "https://ror.org/004fze387",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Scuola Normale Superiore",
+      "openalexId": "I157210198",
+      "ror": "https://ror.org/03aydme10",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Scuola Superiore Meridionale",
+      "openalexId": "I4210149489",
+      "ror": "https://ror.org/04swxte59",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Scuola Superiore Sant'Anna",
+      "openalexId": "I162290304",
+      "ror": "https://ror.org/025602r80",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita Bocconi",
+      "openalexId": "I71209653",
+      "ror": "https://ror.org/05crjpb27",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bocconi University\""
+    },
+    {
+      "displayName": "Universita Ca' Foscari",
+      "openalexId": "I149461666",
+      "ror": "https://ror.org/04yzxz566",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Ca' Foscari University of Venice\""
+    },
+    {
+      "displayName": "Universita Campus Bio-Medico di Roma",
+      "openalexId": "I155125353",
+      "ror": "https://ror.org/04gqx4x78",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "Universita Cattolica del Sacro Cuore",
+      "openalexId": "I103320735",
+      "ror": "https://ror.org/03h7r5v07",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi del Piemonte Orientale Amedeo Avogadro",
+      "openalexId": "I123338534",
+      "ror": "https://ror.org/04387x656",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi del Sannio",
+      "openalexId": "I16337185",
+      "ror": "https://ror.org/04vc81p87",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi della Basilicata",
+      "openalexId": "I20272500",
+      "ror": "https://ror.org/03tc05689",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi della Campania Luigi Vanvitelli",
+      "openalexId": "I197809005",
+      "ror": "https://ror.org/02kqnpp86",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi della Tuscia",
+      "openalexId": "I138938424",
+      "ror": "https://ror.org/03svwq685",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi dell'Aquila",
+      "openalexId": "I26415053",
+      "ror": "https://ror.org/01j9p1r26",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi dell'Insubria",
+      "openalexId": "I115752224",
+      "ror": "https://ror.org/00s409261",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Bari Aldo Moro",
+      "openalexId": "I5561750",
+      "ror": "https://ror.org/027ynra39",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Bergamo",
+      "openalexId": "I11039511",
+      "ror": "https://ror.org/02mbd5571",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Brescia",
+      "openalexId": "I79940851",
+      "ror": "https://ror.org/02q2d2610",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Cagliari",
+      "openalexId": "I172446870",
+      "ror": "https://ror.org/003109y17",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Camerino",
+      "openalexId": "I112859197",
+      "ror": "https://ror.org/0005w8d69",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Catania",
+      "openalexId": "I39063666",
+      "ror": "https://ror.org/03a64bh57",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Ferrara",
+      "openalexId": "I201324441",
+      "ror": "https://ror.org/041zkgm14",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Firenze",
+      "openalexId": "I45084792",
+      "ror": "https://ror.org/04jr1s763",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Foggia",
+      "openalexId": "I106296451",
+      "ror": "https://ror.org/01xtv3204",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Genova",
+      "openalexId": "I83816512",
+      "ror": "https://ror.org/0107c5v14",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Macerata",
+      "openalexId": "I55133342",
+      "ror": "https://ror.org/0001fmy77",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Messina",
+      "openalexId": "I112862951",
+      "ror": "https://ror.org/05ctdxz19",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Milano",
+      "openalexId": "I189158943",
+      "ror": "https://ror.org/00wjc7c48",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Milano-Bicocca",
+      "openalexId": "I66752286",
+      "ror": "https://ror.org/01ynf4891",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Modena e Reggio Emilia",
+      "openalexId": "I122346577",
+      "ror": "https://ror.org/02d4c4y02",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Napoli Federico II",
+      "openalexId": "I71267560",
+      "ror": "https://ror.org/05290cv24",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Napoli Parthenope",
+      "openalexId": "I183638586",
+      "ror": "https://ror.org/05pcv4v03",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Padova",
+      "openalexId": "I138689650",
+      "ror": "https://ror.org/00240q980",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Palermo",
+      "openalexId": "I900890020",
+      "ror": "https://ror.org/044k9ta02",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Parma",
+      "openalexId": "I124601658",
+      "ror": "https://ror.org/02k7wn190",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Pavia",
+      "openalexId": "I25217355",
+      "ror": "https://ror.org/00s6t1f81",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Perugia",
+      "openalexId": "I27483092",
+      "ror": "https://ror.org/00x27da85",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Pisa",
+      "openalexId": "I108290504",
+      "ror": "https://ror.org/03ad39j10",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "manual override by OpenAlex ID"
+    },
+    {
+      "displayName": "Universita degli Studi di Roma La Sapienza",
+      "openalexId": "I861853513",
+      "ror": "https://ror.org/02be6w209",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Sapienza University of Rome\""
+    },
+    {
+      "displayName": "Universita degli Studi di Salerno",
+      "openalexId": "I131729948",
+      "ror": "https://ror.org/0192m2k53",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Sassari",
+      "openalexId": "I159650629",
+      "ror": "https://ror.org/01bnjbv91",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Torino",
+      "openalexId": "I55143463",
+      "ror": "https://ror.org/048tbm396",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Trento",
+      "openalexId": "I193223587",
+      "ror": "https://ror.org/05trd4x28",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Trieste",
+      "openalexId": "I142444530",
+      "ror": "https://ror.org/02n742c10",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Udine",
+      "openalexId": "I129043915",
+      "ror": "https://ror.org/05ht0mh31",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Urbino Carlo Bo",
+      "openalexId": "I190397597",
+      "ror": "https://ror.org/04q4kt073",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi di Verona",
+      "openalexId": "I119439378",
+      "ror": "https://ror.org/039bp8j42",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita degli Studi Gabriele d'Annunzio Chieti Pescara",
+      "openalexId": "I39387349",
+      "ror": "https://ror.org/00qjgza05",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Gabriele d'Annunzio University\""
+    },
+    {
+      "displayName": "Universita degli Studi Mediterranea di Reggio Calabria",
+      "openalexId": "I59725666",
+      "ror": "https://ror.org/041sz8d87",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita del Salento",
+      "openalexId": "I142910587",
+      "ror": "https://ror.org/03fc1k060",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita della Calabria",
+      "openalexId": "I45204951",
+      "ror": "https://ror.org/02rc97e94",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita di Bologna",
+      "openalexId": "I9360294",
+      "ror": "https://ror.org/01111rn36",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    },
+    {
+      "displayName": "Universita di Catanzaro",
+      "openalexId": "I36443711",
+      "ror": "https://ror.org/0530bdk91",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Magna Graecia University\""
+    },
+    {
+      "displayName": "Universita Politecnica delle Marche",
+      "openalexId": "I122534668",
+      "ror": "https://ror.org/00x69rs40",
+      "countryCode": "IT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "merged from prior CRUI/CRUE resolve"
+    }
+  ]
+}

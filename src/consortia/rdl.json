@@ -1,0 +1,234 @@
+{
+  "id": "rdl",
+  "displayName": "RDL (Royal Danish Library)",
+  "countryHint": "DK",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Aalborg Universitet og Universitetshospital",
+      "openalexId": "I891191580",
+      "ror": "https://ror.org/04m5j1k67",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Aalborg Universitet\""
+    },
+    {
+      "displayName": "Aarhus Universitet og Universitetshospital",
+      "openalexId": "I204337017",
+      "ror": "https://ror.org/01aj84f44",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Aarhus Universitet\""
+    },
+    {
+      "displayName": "Copenhagen Business School",
+      "openalexId": "I180519160",
+      "ror": "https://ror.org/04sppb023",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Danmarks Tekniske Universitet",
+      "openalexId": "I96673099",
+      "ror": "https://ror.org/04qtj9h94",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "De Nationale Geologiske Undersøgelser for Danmark og Grønland",
+      "openalexId": "I2801979204",
+      "ror": "https://ror.org/01b40r146",
+      "countryCode": "DK",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Det Nationale Forskningscenter for Arbejdsmiljø",
+      "openalexId": "I4210134815",
+      "ror": "https://ror.org/03f61zm76",
+      "countryCode": "DK",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "DIIS - Dansk Institut for Internationale Studier",
+      "openalexId": "I183542713",
+      "ror": "https://ror.org/02asy9212",
+      "countryCode": "DK",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "European Environment Agency. Det Europæiske Miljøagentur",
+      "openalexId": "I84560040",
+      "ror": "https://ror.org/02k4b9v70",
+      "countryCode": "DK",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Københavns Professionshøjskole",
+      "openalexId": "I4210088332",
+      "ror": "https://ror.org/004r9h172",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Københavns Universitet og Universitetshospital",
+      "openalexId": "I124055696",
+      "ror": "https://ror.org/035b05819",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Københavns Universitet\""
+    },
+    {
+      "displayName": "Københavns Universitetshospital",
+      "openalexId": "I2802567020",
+      "ror": "https://ror.org/05bpbnx46",
+      "countryCode": "DK",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Lægemiddelstyrelsen",
+      "openalexId": "I2800747190",
+      "ror": "https://ror.org/00q5xgh71",
+      "countryCode": "DK",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Landsbókasavnið",
+      "openalexId": "I4387154027",
+      "ror": "https://ror.org/03k6sff92",
+      "countryCode": "FO",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Medicinrådet",
+      "openalexId": "I4387155556",
+      "ror": "https://ror.org/03az8b907",
+      "countryCode": "DK",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Pinngortitaleriffik/Grønlands Naturinstitut",
+      "openalexId": "I4210136404",
+      "ror": "https://ror.org/0342y5q78",
+      "countryCode": "GL",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Professionshøjskolen Absalon"
+    },
+    {
+      "displayName": "Professionshøjskolen University College Nordjylland",
+      "openalexId": "I315070680",
+      "ror": "https://ror.org/056c4z730",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Professionshøjskolen VIA University College"
+    },
+    {
+      "displayName": "Region Midtjylland",
+      "openalexId": "I4210115617",
+      "ror": "https://ror.org/0247ay475",
+      "countryCode": "DK",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Region Nordjylland",
+      "openalexId": "I4210087738",
+      "ror": "https://ror.org/003gkfx86",
+      "countryCode": "DK",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Region Sjælland",
+      "openalexId": "I2799668677",
+      "ror": "https://ror.org/01dtyv127",
+      "countryCode": "DK",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Roskilde Universitet",
+      "openalexId": "I107707843",
+      "ror": "https://ror.org/014axpa37",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Statens Serum Institut",
+      "openalexId": "I101527212",
+      "ror": "https://ror.org/0417ye583",
+      "countryCode": "DK",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Syddansk Universitet og Universitetshospital",
+      "openalexId": "I177969490",
+      "ror": "https://ror.org/03yrrjy16",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Syddansk Universitet\""
+    },
+    {
+      "displayName": "UCL Erhvervsakademi Og Professionshøjskole"
+    },
+    {
+      "displayName": "University College Syddanmark",
+      "openalexId": "I2801328042",
+      "ror": "https://ror.org/058q57q63",
+      "countryCode": "DK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "VIVE - Det Nationale Forsknings- og Analysecenter for Velfærd",
+      "openalexId": "I4210146600",
+      "ror": "https://ror.org/0523ssa79",
+      "countryCode": "DK",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

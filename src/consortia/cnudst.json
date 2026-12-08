@@ -1,0 +1,249 @@
+{
+  "id": "cnudst",
+  "displayName": "CNUDST (Tunisian National Committee for Scientific and Technical Documentation)",
+  "countryHint": "TN",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Académie Navale",
+      "openalexId": "I4396570593",
+      "ror": "https://ror.org/053a0ya32",
+      "countryCode": "TN",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre de Biotechnologie de Borj Cedria (CBBC)",
+      "openalexId": "I4210106716",
+      "ror": "https://ror.org/0197vzs73",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre de Biotechnologie de Borj Cedria\""
+    },
+    {
+      "displayName": "Centre de Biotechnologie de Sfax (CBS)",
+      "openalexId": "I142899784",
+      "ror": "https://ror.org/04d4sd432",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Centre de Recherche en Microélectronique et Nanotechnologie de Sousse (CRMN)"
+    },
+    {
+      "displayName": "Centre de Recherche en Numérique de Sfax (CRNS)",
+      "openalexId": "I4210119561",
+      "ror": "https://ror.org/02s48dm85",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre de Recherche en Numérique de Sfax\""
+    },
+    {
+      "displayName": "CEREDICREC",
+      "openalexId": "I4396570558",
+      "ror": "https://ror.org/00z7nht44",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre de Recherches et des Technologies de l'Energie (CRTEn)",
+      "openalexId": "I4210091866",
+      "ror": "https://ror.org/00dyead60",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"CRTEn\""
+    },
+    {
+      "displayName": "Centre de Recherches et des Technologies des Eaux (CERTE)",
+      "openalexId": "I4210160537",
+      "ror": "https://ror.org/05v1dya15",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre de Recherches et des Technologies des Eaux\""
+    },
+    {
+      "displayName": "Centre des Etudes et Recherches Economiques et Sociales (CERES)"
+    },
+    {
+      "displayName": "Centre National de la Cartographie et de la Télédétection (CNCT)",
+      "openalexId": "I4396570568",
+      "ror": "https://ror.org/03gxv7f86",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre National de la Cartographie et de la Télédétection\""
+    },
+    {
+      "displayName": "Centre National de la Médecine et des Sciences du Sport (CNMSS)"
+    },
+    {
+      "displayName": "Centre National de Recherches en Sciences des Matériaux (CNRSM)",
+      "openalexId": "I4396570660",
+      "ror": "https://ror.org/026y9xj42",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre National de Recherches en Sciences des Matériaux\""
+    },
+    {
+      "displayName": "Centre National des Sciences et Technologies Nucléaires (CNSTN)",
+      "openalexId": "I4210121777",
+      "ror": "https://ror.org/02tvj3q58",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre National des Sciences et Technologies Nucléaires\""
+    },
+    {
+      "displayName": "Institut de Santé et Sécurité au Travail (ISST)",
+      "openalexId": "I4210099766",
+      "ror": "https://ror.org/00wkwdc38",
+      "countryCode": "TN",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut de Santé et Sécurité au Travail\""
+    },
+    {
+      "displayName": "Institut National de Recherche et d'Analyses Physico-Chimique (INRAP)"
+    },
+    {
+      "displayName": "Institution de la Recherche et de l'Enseignement Supérieur Agricoles (IRESA)",
+      "openalexId": "I4210159243",
+      "ror": "https://ror.org/04yy66p73",
+      "countryCode": "TN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institution de la Recherche et de l'Enseignement Supérieur Agricoles\""
+    },
+    {
+      "displayName": "Instituts supérieurs des études technologiques (ISET)"
+    },
+    {
+      "displayName": "Université de Carthage",
+      "openalexId": "I179097149",
+      "ror": "https://ror.org/057x6za15",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Gabes",
+      "openalexId": "I68916915",
+      "ror": "https://ror.org/022efad20",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Université de Gafsa",
+      "openalexId": "I35845393",
+      "ror": "https://ror.org/01kzjzn40",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Jendouba",
+      "openalexId": "I54316950",
+      "ror": "https://ror.org/000g0zm60",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Université de Kairouan",
+      "openalexId": "I55167344",
+      "ror": "https://ror.org/024mpte60",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Université de La Manouba",
+      "openalexId": "I83259278",
+      "ror": "https://ror.org/0503ejf32",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Université de Monastir",
+      "openalexId": "I166928557",
+      "ror": "https://ror.org/00nhtcg76",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Université de Sfax",
+      "openalexId": "I142899784",
+      "ror": "https://ror.org/04d4sd432",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Université de Sousse",
+      "openalexId": "I8636806",
+      "ror": "https://ror.org/00dmpgj58",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Université de Tunis",
+      "openalexId": "I4210131235",
+      "ror": "https://ror.org/02j07fr50",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Tunis El Manar",
+      "openalexId": "I63596082",
+      "ror": "https://ror.org/029cgt552",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Ez-Zitouna",
+      "openalexId": "I3131082147",
+      "ror": "https://ror.org/00hhe7195",
+      "countryCode": "TN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Virtuelle",
+      "openalexId": "I4388446411",
+      "ror": "https://ror.org/012cw1a31",
+      "countryCode": "CI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

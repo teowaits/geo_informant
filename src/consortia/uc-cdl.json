@@ -1,0 +1,98 @@
+{
+  "id": "uc-cdl",
+  "displayName": "University of California (UC) / California Digital Library",
+  "countryHint": "US",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "E O Lawrence Berkeley National Laboratory",
+      "openalexId": "I148283060",
+      "ror": "https://ror.org/02jbv0t02",
+      "countryCode": "US",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "University of California Berkeley",
+      "openalexId": "I95457486",
+      "ror": "https://ror.org/01an7q238",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of California Davis",
+      "openalexId": "I84218800",
+      "ror": "https://ror.org/05rrcem69",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of California Irvine",
+      "ror": "https://ror.org/04gyf1771",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of California Los Angeles",
+      "ror": "https://ror.org/046rm7j60",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of California Merced",
+      "ror": "https://ror.org/00d9ah105",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of California Riverside",
+      "ror": "https://ror.org/03nawhv43",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of California San Diego",
+      "openalexId": "I36258959",
+      "ror": "https://ror.org/0168r3w48",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of California San Francisco",
+      "openalexId": "I180670191",
+      "ror": "https://ror.org/043mz5j54",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of California Santa Barbara",
+      "ror": "https://ror.org/02t274463",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of California Santa Cruz",
+      "openalexId": "I185103710",
+      "ror": "https://ror.org/03s65by71",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

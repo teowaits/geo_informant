@@ -1,0 +1,252 @@
+{
+  "id": "finelib",
+  "displayName": "FinELib",
+  "countryHint": "FI",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Aalto-yliopisto",
+      "openalexId": "I9927081",
+      "ror": "https://ror.org/020hwjq30",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Abo Akademi",
+      "openalexId": "I130217899",
+      "ror": "https://ror.org/029pk6x14",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Euroopan kemikaalivirasto",
+      "openalexId": "I4387152251",
+      "ror": "https://ror.org/01ayrdf49",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Geologian tutkimuskeskus",
+      "openalexId": "I1333622710",
+      "ror": "https://ror.org/03vjnqy43",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hameen ammattikorkeakoulu",
+      "openalexId": "I4210105644",
+      "ror": "https://ror.org/01eg9n443",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hanken Svenska Handelshogskolan",
+      "openalexId": "I5085271",
+      "ror": "https://ror.org/026086s92",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Helsingin Yliopisto",
+      "openalexId": "I133731052",
+      "ror": "https://ror.org/040af2s02",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ilmatieteen Laitos",
+      "openalexId": "I1285790362",
+      "ror": "https://ror.org/05hppb561",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ita-Suomen yliopisto",
+      "openalexId": "I175532246",
+      "ror": "https://ror.org/00cyydd11",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Jyvaskylan Yliopisto",
+      "openalexId": "I94722563",
+      "ror": "https://ror.org/05n3dz165",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kela",
+      "openalexId": "I2799521863",
+      "ror": "https://ror.org/057yw0190",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Laakealan turvallisuus- ja kehittamiskeskus Fimea"
+    },
+    {
+      "displayName": "Lapin Yliopisto",
+      "openalexId": "I95220073",
+      "ror": "https://ror.org/05jzt8766",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Laurea - Ammattikorkeakoulu",
+      "openalexId": "I5188418",
+      "ror": "https://ror.org/05h664633",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Luonnonvarakeskus",
+      "openalexId": "I3017910207",
+      "ror": "https://ror.org/02hb7bm88",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "LUT-yliopisto",
+      "openalexId": "I63548447",
+      "ror": "https://ror.org/0208vgz68",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Maanmittauslaitos",
+      "openalexId": "I4387155278",
+      "ror": "https://ror.org/05tkycb73",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Metropolia Ammattikorkeakoulu",
+      "openalexId": "I121486552",
+      "ror": "https://ror.org/03hdaef25",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Oulun Yliopisto",
+      "openalexId": "I98381234",
+      "ror": "https://ror.org/03yj89h83",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Pantentti- ja rekisterihallitus"
+    },
+    {
+      "displayName": "Puolustusvoimien tutkimuslaitos",
+      "openalexId": "I4387155790",
+      "ror": "https://ror.org/02kpw7e71",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Suomen ymparistokeskus",
+      "openalexId": "I2800424308",
+      "ror": "https://ror.org/013nat269",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tampereen ammattikorkeakoulu",
+      "openalexId": "I150589677",
+      "ror": "https://ror.org/00bwtjf83",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tampereen yliopisto",
+      "openalexId": "I166825849",
+      "ror": "https://ror.org/033003e23",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Teknologian tutkimuskeskus VTT Oy"
+    },
+    {
+      "displayName": "Terveyden ja hyvinvoinnin laitos",
+      "openalexId": "I39624965",
+      "ror": "https://ror.org/03tf0c761",
+      "countryCode": "FI",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Turun Yliopisto",
+      "openalexId": "I155660961",
+      "ror": "https://ror.org/05vghhr25",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tyoterveyslaitos",
+      "openalexId": "I2801770344",
+      "ror": "https://ror.org/030wyr187",
+      "countryCode": "FI",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Vaasan Yliopisto",
+      "openalexId": "I79765343",
+      "ror": "https://ror.org/03769b225",
+      "countryCode": "FI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

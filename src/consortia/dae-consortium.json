@@ -1,0 +1,390 @@
+{
+  "id": "dae-consortium",
+  "displayName": "DAE Consortium (Department of Atomic Energy)",
+  "countryHint": "IN",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "India Department of Atomic Energy",
+      "openalexId": "I3149292468",
+      "ror": "https://ror.org/02m388s04",
+      "countryCode": "IN",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Atomic Energy Education Society"
+    },
+    {
+      "displayName": "Atomic Energy Regulatory Board",
+      "openalexId": "I1283797469",
+      "ror": "https://ror.org/05xsgtz43",
+      "countryCode": "IN",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Atomic Minerals Directorate for Exploration and Research",
+      "openalexId": "I1327905553",
+      "ror": "https://ror.org/01w6rxw55",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Bhabha Atomic Research Centre",
+      "openalexId": "I1329621470",
+      "ror": "https://ror.org/05w6wfp17",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Bhabha Atomic Research Centre - Auto Nagar",
+      "openalexId": "I57827967",
+      "ror": "https://ror.org/01axfdj86",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Bhabha Atomic Research Centre Medical Division",
+      "openalexId": "I57827967",
+      "ror": "https://ror.org/01axfdj86",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Bhabha Atomic Research Centre Rare Material Project",
+      "openalexId": "I57827967",
+      "ror": "https://ror.org/01axfdj86",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Bhabha Atomic Research Centre Electron Beam Centre",
+      "openalexId": "I57827967",
+      "ror": "https://ror.org/01axfdj86",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "National Centre for Compositional Characterisation of Materials",
+      "openalexId": "I4210100447",
+      "ror": "https://ror.org/012q68n89",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bharatiya Nabhikiya Vidyut Nigam Limited"
+    },
+    {
+      "displayName": "Board of Radiation and Isotope Technology"
+    },
+    {
+      "displayName": "Board of Research in Nuclear Sciences"
+    },
+    {
+      "displayName": "Centre for Excellence in Basic Science"
+    },
+    {
+      "displayName": "Electronics Corp of India Ltd",
+      "openalexId": "I114602248",
+      "ror": "https://ror.org/00edfym28",
+      "countryCode": "IN",
+      "type": "company",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Global Centre for Nuclear Energy Partnership"
+    },
+    {
+      "displayName": "Harish-Chandra Research Institute",
+      "openalexId": "I35409948",
+      "ror": "https://ror.org/0165d9303",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Heavy Water Board"
+    },
+    {
+      "displayName": "Homi Bhabha National Institute",
+      "openalexId": "I200207707",
+      "ror": "https://ror.org/02bv3zr67",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Indira Gandhi Centre for Atomic Research",
+      "openalexId": "I2802630050",
+      "ror": "https://ror.org/05tkzma19",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Institute for Plasma Research",
+      "openalexId": "I4210106276",
+      "ror": "https://ror.org/01hznc410",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute for Plasma Research Centre of Plasma Physics",
+      "openalexId": "I4210118770",
+      "ror": "https://ror.org/02qmw3e81",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "ITER-India"
+    },
+    {
+      "displayName": "The Institute of Mathematical Sciences",
+      "openalexId": "I59611059",
+      "ror": "https://ror.org/05078rg59",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Institute of Physics Bhubaneswar"
+    },
+    {
+      "displayName": "IREL India Ltd"
+    },
+    {
+      "displayName": "National Board for Higher Mathematics"
+    },
+    {
+      "displayName": "National Institute of Science Education and Research",
+      "openalexId": "I163389970",
+      "ror": "https://ror.org/02r2k1c68",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Nuclear Fuel Complex"
+    },
+    {
+      "displayName": "Nuclear Fuel Complex - Kota"
+    },
+    {
+      "displayName": "Nuclear Fuel Complex Zirconium Complex"
+    },
+    {
+      "displayName": "Nuclear Power Corporation of India Limited"
+    },
+    {
+      "displayName": "Raja Ramanna Centre for Advanced Technology",
+      "openalexId": "I1289303365",
+      "ror": "https://ror.org/02378jc90",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Saha Institute of Nuclear Physics",
+      "openalexId": "I16019930",
+      "ror": "https://ror.org/0491yz035",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research",
+      "openalexId": "I11947397",
+      "ror": "https://ror.org/03ht1xw27",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Cosmic Ray Laboratory"
+    },
+    {
+      "displayName": "Homi Bhabha Centre for Science Education",
+      "openalexId": "I57827967",
+      "ror": "https://ror.org/01axfdj86",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research Centre For Applicable Mathematics"
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research Centre for Interdisciplinary Sciences",
+      "openalexId": "I4210112849",
+      "ror": "https://ror.org/01dagn361",
+      "countryCode": "IN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research Hyderabad"
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research International Centre for Theoretical Sciences"
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research National Centre for Biological Sciences"
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research National Centre for Radio Astrophysics"
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research Radio Astronomy Centre"
+    },
+    {
+      "displayName": "Tata Institute of Fundamental Research Pachmarhi Field Station"
+    },
+    {
+      "displayName": "TIFR National Balloon Facility"
+    },
+    {
+      "displayName": "Tata Memorial Centre",
+      "openalexId": "I2800098698",
+      "ror": "https://ror.org/010842375",
+      "countryCode": "IN",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Advanced Centre for Treatment Research and Education in Cancer",
+      "openalexId": "I4210157422",
+      "ror": "https://ror.org/05b9pgt88",
+      "countryCode": "IN",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Center for Cancer Epidemiology",
+      "openalexId": "I4210151625",
+      "ror": "https://ror.org/05v0e5774",
+      "countryCode": "IT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dr Bhubaneswar Borooah Cancer Institute",
+      "openalexId": "I2800073537",
+      "ror": "https://ror.org/018dzn802",
+      "countryCode": "IN",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Homi Bhabha Cancer Hospital",
+      "openalexId": "I200207707",
+      "ror": "https://ror.org/02bv3zr67",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Homi Bhabha Cancer Hospital and Research Centre",
+      "openalexId": "I200207707",
+      "ror": "https://ror.org/02bv3zr67",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Homi Bhabha Cancer Hospital and Research Centre Mullanpur",
+      "openalexId": "I200207707",
+      "ror": "https://ror.org/02bv3zr67",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Homi Bhabha Cancer Hospital and Research Center Muzaffarpur",
+      "openalexId": "I200207707",
+      "ror": "https://ror.org/02bv3zr67",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Homi Bhabha Cancer Hospital - TMC Sangrur",
+      "openalexId": "I200207707",
+      "ror": "https://ror.org/02bv3zr67",
+      "countryCode": "IN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Mahamana Pandit Madan Mohan Malaviya Cancer Centre",
+      "openalexId": "I4405260747",
+      "ror": "https://ror.org/0473r3056",
+      "countryCode": "IN",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tata Memorial Hospital",
+      "openalexId": "I2800098698",
+      "ror": "https://ror.org/010842375",
+      "countryCode": "IN",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Uranium Corp of India Ltd"
+    },
+    {
+      "displayName": "Variable Energy Cyclotron Centre",
+      "openalexId": "I1279672703",
+      "ror": "https://ror.org/01v4s0f07",
+      "countryCode": "IN",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

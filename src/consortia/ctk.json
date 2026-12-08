@@ -1,0 +1,117 @@
+{
+  "id": "ctk",
+  "displayName": "CTK (Slovenian Academic Consortium)",
+  "countryHint": "SI",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Fakulteta za zdravstvo Angele Boskin",
+      "openalexId": "I4210132310",
+      "ror": "https://ror.org/046wccx89",
+      "countryCode": "SI",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Geološki zavod Slovenije",
+      "openalexId": "I1306099058",
+      "ror": "https://ror.org/05aw7p057",
+      "countryCode": "SI",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Gozdarski Institut Slovenije",
+      "openalexId": "I4210112013",
+      "ror": "https://ror.org/0232eqz57",
+      "countryCode": "SI",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut Jozef Stefan",
+      "openalexId": "I3006985408",
+      "ror": "https://ror.org/05060sz93",
+      "countryCode": "SI",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kemijski institut",
+      "openalexId": "I4210152560",
+      "ror": "https://ror.org/050mac570",
+      "countryCode": "SI",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nacionalni laboratorij za zdravje okolje in hrano",
+      "openalexId": "I4210132666",
+      "ror": "https://ror.org/03m7rw736",
+      "countryCode": "SI",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Onkoloski Institut Ljubljana",
+      "openalexId": "I3019592416",
+      "ror": "https://ror.org/00y5zsg21",
+      "countryCode": "SI",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Univerza na Primorskem",
+      "openalexId": "I118905719",
+      "ror": "https://ror.org/05xefg082",
+      "countryCode": "SI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Univerza v Ljubljani",
+      "openalexId": "I153976015",
+      "ror": "https://ror.org/05njb9z20",
+      "countryCode": "SI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Univerza v Mariboru",
+      "openalexId": "I37696226",
+      "ror": "https://ror.org/01d5jce07",
+      "countryCode": "SI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Univerzitetni Klinicni Center Maribor",
+      "openalexId": "I2801323708",
+      "ror": "https://ror.org/01nr6fy72",
+      "countryCode": "SI",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 55)"
+    },
+    {
+      "displayName": "Znanstvenoraziskovalni center Slovenske akademije znanosti in umetnosti",
+      "openalexId": "I4387154574",
+      "ror": "https://ror.org/04zvj8c18",
+      "countryCode": "SI",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

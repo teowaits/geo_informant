@@ -1,0 +1,464 @@
+{
+  "id": "viva",
+  "displayName": "VIVA (The Virtual Library of Virginia)",
+  "countryHint": "US",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Blue Ridge Community College",
+      "openalexId": "I902853741",
+      "ror": "https://ror.org/02rw6sa19",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Bridgewater College",
+      "openalexId": "I36194888",
+      "ror": "https://ror.org/016119s16",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Brightpoint Community College",
+      "openalexId": "I138747737",
+      "ror": "https://ror.org/03ehdx160",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Central Virginia Community College",
+      "openalexId": "I76440524",
+      "ror": "https://ror.org/00ehy3369",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Christendom College",
+      "ror": "https://ror.org/03d3pnq21",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Christopher Newport University",
+      "openalexId": "I177308816",
+      "ror": "https://ror.org/00m4rwq02",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "William & Mary",
+      "openalexId": "I16285277",
+      "ror": "https://ror.org/03hsf0573",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Danville Community College",
+      "ror": "https://ror.org/04xbyac61",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Divine Mercy University",
+      "ror": "https://ror.org/0308crw96",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Eastern Mennonite University",
+      "openalexId": "I201426678",
+      "ror": "https://ror.org/059xmmg10",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Eastern Shore Community College",
+      "ror": "https://ror.org/05tg3y165",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Eastern Virginia Medical School",
+      "ror": "https://ror.org/056hr4255",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Ferrum College",
+      "openalexId": "I152372855",
+      "ror": "https://ror.org/0128ckf82",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "George Mason University",
+      "ror": "https://ror.org/02jqj7156",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Germanna Community College",
+      "openalexId": "I7079364",
+      "ror": "https://ror.org/03dgxrg98",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hampton University",
+      "ror": "https://ror.org/05fde5z47",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "J Sargeant Reynolds Community College",
+      "ror": "https://ror.org/02pbwqv79",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "James Madison University",
+      "openalexId": "I11883440",
+      "ror": "https://ror.org/028pmsz77",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Liberty University",
+      "ror": "https://ror.org/00w4qrc49",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Longwood University",
+      "openalexId": "I141448028",
+      "ror": "https://ror.org/01awv9175",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Lord Fairfax Community College",
+      "ror": "https://ror.org/01wh99039",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Mountain Empire Community College",
+      "ror": "https://ror.org/04tf8qk07",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Mountain Gateway Community College",
+      "ror": "https://ror.org/05b2g5r95",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "New River Community College",
+      "openalexId": "I2800249764",
+      "ror": "https://ror.org/05eqkxh55",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Norfolk State University",
+      "ror": "https://ror.org/030pydv62",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Northern Virginia Community College",
+      "ror": "https://ror.org/04wzh0d51",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Old Dominion University",
+      "openalexId": "I81365321",
+      "ror": "https://ror.org/04zjtrb98",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Patrick Henry Community College",
+      "openalexId": "I102219622",
+      "ror": "https://ror.org/02sf8e546",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Paul D Camp Community College",
+      "openalexId": "I2800666634",
+      "ror": "https://ror.org/002kf8b88",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Piedmont Virginia Community College",
+      "openalexId": "I140472050",
+      "ror": "https://ror.org/02tw58061",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Radford University",
+      "openalexId": "I53559539",
+      "ror": "https://ror.org/04647g470",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Randolph-Macon College",
+      "ror": "https://ror.org/03zstcc67",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Rappahannock Community College",
+      "openalexId": "I2800477232",
+      "ror": "https://ror.org/030jhgm36",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Regent University",
+      "openalexId": "I153338809",
+      "ror": "https://ror.org/00jhyq802",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Richard Bland College of William & Mary",
+      "openalexId": "I2802629350",
+      "ror": "https://ror.org/01v4enb76",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Shenandoah University",
+      "ror": "https://ror.org/05w0p9h92",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Southern Virginia University",
+      "ror": "https://ror.org/03a7v0208",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Southside Virginia Community College",
+      "openalexId": "I2800823236",
+      "ror": "https://ror.org/05v556078",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Southwest Virginia Community College",
+      "openalexId": "I171343974",
+      "ror": "https://ror.org/00qd4hy53",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sweet Briar College",
+      "openalexId": "I2125089",
+      "ror": "https://ror.org/05e3rkh95",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tidewater Community College",
+      "ror": "https://ror.org/04x2ven38",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of Lynchburg",
+      "openalexId": "I21978226",
+      "ror": "https://ror.org/03grk0f38",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Mary Washington",
+      "openalexId": "I191484440",
+      "ror": "https://ror.org/03b48gv34",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Richmond",
+      "openalexId": "I158012942",
+      "ror": "https://ror.org/03y71xh61",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Virginia",
+      "openalexId": "I51556381",
+      "ror": "https://ror.org/0153tk833",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Virginia College at Wise",
+      "openalexId": "I51556381",
+      "ror": "https://ror.org/0153tk833",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Virginia Commonwealth University",
+      "openalexId": "I184840846",
+      "ror": "https://ror.org/02nkdxk79",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Virginia Highlands Community College",
+      "openalexId": "I2800122815",
+      "ror": "https://ror.org/05wf9ss90",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Virginia Military Institute",
+      "ror": "https://ror.org/01ngnm118",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Virginia Peninsula Community College",
+      "openalexId": "I76440524",
+      "ror": "https://ror.org/00ehy3369",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 65)"
+    },
+    {
+      "displayName": "Virginia Polytechnic Institute and State University",
+      "openalexId": "I859038795",
+      "ror": "https://ror.org/02smfhw86",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Virginia State University",
+      "ror": "https://ror.org/04esvpn06",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Virginia Wesleyan University",
+      "openalexId": "I14303183",
+      "ror": "https://ror.org/03ken7w58",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Virginia Western Community College",
+      "openalexId": "I113949470",
+      "ror": "https://ror.org/0018h5d52",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Wytheville Community College",
+      "openalexId": "I2801288253",
+      "ror": "https://ror.org/01e2apd69",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

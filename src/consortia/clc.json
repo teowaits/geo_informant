@@ -1,0 +1,63 @@
+{
+  "id": "clc",
+  "displayName": "CLC (Cyprus Libraries Consortium)",
+  "countryHint": "CY",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Anoikto Panepistemio Kyprou"
+    },
+    {
+      "displayName": "European University Cyprus",
+      "openalexId": "I201118511",
+      "ror": "https://ror.org/04xp48827",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Frederick University",
+      "openalexId": "I38552033",
+      "ror": "https://ror.org/05d8tf882",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Neapolis University",
+      "openalexId": "I4210122463",
+      "ror": "https://ror.org/02kjms144",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Paidagogiko Institouto Kiprou"
+    },
+    {
+      "displayName": "Panepistemio Kyprou"
+    },
+    {
+      "displayName": "Technologiko Panepistemio Kyprou",
+      "openalexId": "I51955386",
+      "ror": "https://ror.org/04056ja87",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "University of Nicosia",
+      "openalexId": "I17389662",
+      "ror": "https://ror.org/04v18t651",
+      "countryCode": "CY",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

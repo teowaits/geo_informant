@@ -1,0 +1,350 @@
+{
+  "id": "carolina-consortium",
+  "displayName": "Carolina Consortium",
+  "countryHint": "US",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Appalachian State University",
+      "openalexId": "I430192",
+      "ror": "https://ror.org/051m4vc48",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Belmont Abbey College",
+      "ror": "https://ror.org/00aj75s74",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Campbell University",
+      "openalexId": "I132446568",
+      "ror": "https://ror.org/00dv9q566",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Catawba College",
+      "openalexId": "I35711545",
+      "ror": "https://ror.org/01hrt5088",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Charleston Southern University",
+      "ror": "https://ror.org/03mwnnn55",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Clemson University",
+      "openalexId": "I8078737",
+      "ror": "https://ror.org/037s24f05",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Coastal Carolina University",
+      "openalexId": "I208081647",
+      "ror": "https://ror.org/01621q256",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "College of Charleston",
+      "openalexId": "I204593131",
+      "ror": "https://ror.org/00390t168",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Davidson College",
+      "openalexId": "I141720752",
+      "ror": "https://ror.org/02f7k4z58",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "East Carolina University",
+      "openalexId": "I186335123",
+      "ror": "https://ror.org/01vx35703",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Elizabeth City State University",
+      "ror": "https://ror.org/02n5cs023",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Elon University",
+      "ror": "https://ror.org/01szgyb91",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Fayetteville State University",
+      "ror": "https://ror.org/03rj92e31",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Furman University",
+      "ror": "https://ror.org/04ytb9n23",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Gardner Webb University",
+      "ror": "https://ror.org/02gj0v433",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "High Point University",
+      "openalexId": "I101240087",
+      "ror": "https://ror.org/029qx3s09",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Lenoir-Rhyne University",
+      "ror": "https://ror.org/05bggyp09",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Levine Cancer Institute Concord",
+      "ror": "https://ror.org/0174nh398",
+      "countryCode": "US",
+      "type": "healthcare",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Meredith College",
+      "ror": "https://ror.org/02g0yj703",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "North Carolina Agricultural and Technical State University",
+      "ror": "https://ror.org/02aze4h65",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "North Carolina Central University",
+      "openalexId": "I123127086",
+      "ror": "https://ror.org/051r3tx83",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "NC State University",
+      "openalexId": "I2801313472",
+      "ror": "https://ror.org/04b6b6f76",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "North Carolina Wesleyan College",
+      "ror": "https://ror.org/05x8hy709",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Presbyterian College",
+      "ror": "https://ror.org/01s9sxm36",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Sanger Heart and Vascular Center"
+    },
+    {
+      "displayName": "The Citadel Military College of South Carolina",
+      "openalexId": "I91036609",
+      "ror": "https://ror.org/01vwr6t80",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of North Carolina Asheville",
+      "ror": "https://ror.org/017c6at71",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "UNC Charlotte",
+      "ror": "https://ror.org/016bysn57",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "UNC Greensboro",
+      "ror": "https://ror.org/04fnxsj42",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "UNC Pembroke",
+      "ror": "https://ror.org/016bysn57",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of North Carolina Wilmington",
+      "ror": "https://ror.org/02t0qr014",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of South Carolina Aiken",
+      "openalexId": "I8645926",
+      "ror": "https://ror.org/02d9k9g58",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of South Carolina Beaufort",
+      "openalexId": "I90274647",
+      "ror": "https://ror.org/05ked8481",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of South Carolina Columbia",
+      "openalexId": "I155781252",
+      "ror": "https://ror.org/02b6qw903",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of South Carolina Lancaster",
+      "openalexId": "I9146737",
+      "ror": "https://ror.org/0289me815",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of South Carolina Salkehatchie",
+      "ror": "https://ror.org/04m6dqx50",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of South Carolina Sumter",
+      "openalexId": "I32870303",
+      "ror": "https://ror.org/04nk82x68",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of South Carolina Union",
+      "openalexId": "I2801809184",
+      "ror": "https://ror.org/04p549618",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Wake Forest University",
+      "openalexId": "I47251452",
+      "ror": "https://ror.org/0207ad724",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Warren Wilson College",
+      "openalexId": "I108559397",
+      "ror": "https://ror.org/04vt0z780",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Western Carolina University",
+      "ror": "https://ror.org/010h78f45",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Wingate University",
+      "openalexId": "I148244530",
+      "ror": "https://ror.org/01yyxv878",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Winston-Salem State University",
+      "openalexId": "I188405335",
+      "ror": "https://ror.org/049yc0897",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "csal",
+  "displayName": "CSAL (Consortium of Swiss Academic Libraries)",
+  "countryHint": "CH",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Agroscope",
+      "openalexId": "I4210139035",
+      "ror": "https://ror.org/04d8ztx87",
+      "countryCode": "CH",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Berner Fachhochschule",
+      "openalexId": "I130692619",
+      "ror": "https://ror.org/02bnkt322",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ecole Polytechnique Federale de Lausanne",
+      "openalexId": "I5124864",
+      "ror": "https://ror.org/02s376052",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Eidgenossische Hochschule fur Berufsbildung EHB",
+      "openalexId": "I4210097053",
+      "ror": "https://ror.org/00zg4za48",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Eidgenossische Technische Hochschule Zurich",
+      "openalexId": "I35440088",
+      "ror": "https://ror.org/05a28rw58",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Fachhochschule Graubunden",
+      "openalexId": "I4210120439",
+      "ror": "https://ror.org/032ymzc07",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Nordwestschweiz",
+      "openalexId": "I2972652528",
+      "ror": "https://ror.org/04mq2g308",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "FernUni Schweiz",
+      "openalexId": "I4210134521",
+      "ror": "https://ror.org/03exthx58",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Forschungsinstitut fur biologischen Landbau",
+      "openalexId": "I4210142250",
+      "ror": "https://ror.org/039t93g49",
+      "countryCode": "CH",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Haute Ecole Pedagogique Berne-Jura-Neuchatel Suisse"
+    },
+    {
+      "displayName": "Haute Ecole Pedagogique Fribourgeoise"
+    },
+    {
+      "displayName": "Haute Ecole Pedagogique Vaud",
+      "openalexId": "I4210106586",
+      "ror": "https://ror.org/01bvm0h13",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Haute Ecole Specialisee de la Suisse Occidentale",
+      "openalexId": "I173439891",
+      "ror": "https://ror.org/01xkakk17",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 69)"
+    },
+    {
+      "displayName": "Hochschule fur Wirtschaft Zurich",
+      "openalexId": "I197141962",
+      "ror": "https://ror.org/02ejkey04",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Luzern",
+      "openalexId": "I81007117",
+      "ror": "https://ror.org/04nd0xd48",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut de Hautes Etudes Internationales et du Developpement",
+      "openalexId": "I951315",
+      "ror": "https://ror.org/007ygn379",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Interkantonale Hochschule fur Heilpadagogik",
+      "openalexId": "I4210086400",
+      "ror": "https://ror.org/00w9q2c06",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kalaidos Fachhochschule Schweiz",
+      "openalexId": "I3132934759",
+      "ror": "https://ror.org/049c2kr37",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Lib4RI - Library for the Research Institutes within the ETH Domain",
+      "openalexId": "I35440088",
+      "ror": "https://ror.org/05a28rw58",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Eawag - Swiss Federal Institute of Aquatic Science and Technology"
+    },
+    {
+      "displayName": "Empa - Swiss Federal Laboratories for Materials Science and Technology",
+      "openalexId": "I71824836",
+      "ror": "https://ror.org/02x681a42",
+      "countryCode": "CH",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "PSI - Paul Scherrer Institute"
+    },
+    {
+      "displayName": "WSL - Swiss Federal Institute for Forest, Snow and Landscape Research",
+      "openalexId": "I2800262456",
+      "ror": "https://ror.org/04bs5yc70",
+      "countryCode": "CH",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Medicines for Malaria Venture",
+      "openalexId": "I54695851",
+      "ror": "https://ror.org/00p9jf779",
+      "countryCode": "CH",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NMS Bern",
+      "openalexId": "I4405257009",
+      "ror": "https://ror.org/04shhzf53",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "OST-Ostschweizer Fachhochschule",
+      "openalexId": "I4210129390",
+      "ror": "https://ror.org/038mj2660",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Padagogische Hochschule Bern",
+      "openalexId": "I4210160491",
+      "ror": "https://ror.org/05jf1ma54",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Padagogische Hochschule Graubunden",
+      "openalexId": "I4210117930",
+      "ror": "https://ror.org/02fjgft97",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Padagogische Hochschule Luzern",
+      "openalexId": "I4210112078",
+      "ror": "https://ror.org/0235ynq74",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Padagogische Hochschule Schaffhausen",
+      "openalexId": "I4210139224",
+      "ror": "https://ror.org/03fs41j10",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Padagogische Hochschule Schwyz",
+      "openalexId": "I4210095907",
+      "ror": "https://ror.org/00rqdn375",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Padagogische Hochschule St Gallen"
+    },
+    {
+      "displayName": "Padagogische Hochschule Thurgau",
+      "openalexId": "I4210138261",
+      "ror": "https://ror.org/04bf6dq94",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Haute Ecole Pedagogique du Valais - Brig"
+    },
+    {
+      "displayName": "Padagogische Hochschule Zug",
+      "openalexId": "I4210146564",
+      "ror": "https://ror.org/05ghhx264",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Padagogische Hochschule Zurich",
+      "openalexId": "I4210111868",
+      "ror": "https://ror.org/01awgk221",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Schweizerische Vogelwarte",
+      "openalexId": "I2799513111",
+      "ror": "https://ror.org/03mcsbr76",
+      "countryCode": "CH",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Scuola Universitaria Professionale della Svizzera Italiana",
+      "openalexId": "I15196421",
+      "ror": "https://ror.org/05ep8g269",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universita della Svizzera Italiana",
+      "openalexId": "I57201433",
+      "ror": "https://ror.org/03c4atk17",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universitat Basel",
+      "openalexId": "I4405267636",
+      "ror": "https://ror.org/03pec1b52",
+      "countryCode": "CH",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitat Bern",
+      "openalexId": "I118564535",
+      "ror": "https://ror.org/02k7v4d05",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitat Liechtenstein",
+      "openalexId": "I184656255",
+      "ror": "https://ror.org/01qjrx392",
+      "countryCode": "LI",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 110)"
+    },
+    {
+      "displayName": "Universitat Luzern",
+      "openalexId": "I161941770",
+      "ror": "https://ror.org/00kgrkn83",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universitat St Gallen",
+      "openalexId": "I116953780",
+      "ror": "https://ror.org/03rc6as71",
+      "countryCode": "CN",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Universitat Zurich",
+      "openalexId": "I202697423",
+      "ror": "https://ror.org/02crff812",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universite de Fribourg",
+      "openalexId": "I154338468",
+      "ror": "https://ror.org/022fs9h90",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite de Geneve",
+      "openalexId": "I114457229",
+      "ror": "https://ror.org/01swzsf04",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universite de Lausanne",
+      "openalexId": "I97565354",
+      "ror": "https://ror.org/019whta54",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite de Neuchatel",
+      "openalexId": "I57825437",
+      "ror": "https://ror.org/00vasag41",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Zurcher Hochschule der Kunste",
+      "openalexId": "I64152125",
+      "ror": "https://ror.org/05r0ap620",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Zurcher Hochschule fur Angewandte Wissenschaften",
+      "openalexId": "I858936495",
+      "ror": "https://ror.org/05pmsvm27",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

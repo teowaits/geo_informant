@@ -1,0 +1,81 @@
+{
+  "id": "julac",
+  "displayName": "JULAC (Joint University Librarians Advisory Committee)",
+  "countryHint": "HK",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "City University of Hong Kong",
+      "openalexId": "I168719708",
+      "ror": "https://ror.org/03q8dnn23",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Education University of Hong Kong",
+      "openalexId": "I4210086892",
+      "ror": "https://ror.org/000t0f062",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hong Kong Baptist University",
+      "openalexId": "I141568987",
+      "ror": "https://ror.org/0145fw131",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hong Kong Polytechnic University",
+      "openalexId": "I14243506",
+      "ror": "https://ror.org/0030zas98",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hong Kong University of Science and Technology",
+      "openalexId": "I200769079",
+      "ror": "https://ror.org/00q4vv597",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Lingnan University",
+      "openalexId": "I165488957",
+      "ror": "https://ror.org/0563pg902",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The Chinese University of Hong Kong",
+      "openalexId": "I177725633",
+      "ror": "https://ror.org/00t33hh48",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "The University of Hong Kong",
+      "openalexId": "I889458895",
+      "ror": "https://ror.org/02zhqgq86",
+      "countryCode": "HK",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "example-consortium": {
+    "id": "example-consortium",
+    "displayName": "Example Consortium (Country)",
+    "countryHint": "US",
+    "taType": "hybrid",
+    "capped": "no",
+    "members": [
+      "Example University",
+      "Example Research Institute",
+      "City Teaching Hospital"
+    ]
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "id": "anelis-plus",
+  "displayName": "Anelis Plus",
+  "countryHint": "RO",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Alexadru Ioan Cuza University Of Iasi"
+    },
+    {
+      "displayName": "Anelis Plus",
+      "openalexId": "I4396570657",
+      "ror": "https://ror.org/01r8vp990",
+      "countryCode": "RO",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Babes-Bolyai University Cluj-Napoca"
+    },
+    {
+      "displayName": "Bucharest University of Economic Studies",
+      "openalexId": "I88491126",
+      "ror": "https://ror.org/04yvncj21",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Carol Davila University of Medicine and Pharmacy Bucharest",
+      "openalexId": "I162051807",
+      "ror": "https://ror.org/04fm87419",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "GE Palade University of Medicine, Pharmacy, Science and Technology of Tirgu Mureș"
+    },
+    {
+      "displayName": "Gheorghe Asachi Technical University of Iasi",
+      "openalexId": "I4210108695",
+      "ror": "https://ror.org/014zxnz40",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Grigore T. Popa Medicine and Pharmacy University Iasi",
+      "openalexId": "I304011483",
+      "ror": "https://ror.org/03hd30t45",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 75)"
+    },
+    {
+      "displayName": "Horia Hulubei NRI in Fhysics and Nuclear Engineering - IFIN-HH Magurele"
+    },
+    {
+      "displayName": "Institute of Space Science",
+      "openalexId": "I4210142834",
+      "ror": "https://ror.org/054a6wv56",
+      "countryCode": "RO",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institutul Cantacuzino",
+      "openalexId": "I4210110620",
+      "ror": "https://ror.org/02qbhr955",
+      "countryCode": "RO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Iuliu Hatieganu University of Medicine and Pharmacy Cluj-Napoca",
+      "openalexId": "I208470662",
+      "ror": "https://ror.org/051h0cw83",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Lucian Blaga University of Sibiu",
+      "openalexId": "I124121301",
+      "ror": "https://ror.org/026gdz537",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Defense University Carol I Bucharest",
+      "openalexId": "I4210103396",
+      "ror": "https://ror.org/01nmtfv20",
+      "countryCode": "KH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "National School of Political Studies and Public Administration - SNSPA Bucharest",
+      "openalexId": "I135790613",
+      "ror": "https://ror.org/05750v978",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "NRI for Cryogenics and Isotopic Technologies - ICSI Ramnicu Valcea"
+    },
+    {
+      "displayName": "NRI for Earth Physics - INCDFP Magurele"
+    },
+    {
+      "displayName": "NRI for Food Bioresources - IBA Bucharest",
+      "openalexId": "I4210109653",
+      "ror": "https://ror.org/01q2zc414",
+      "countryCode": "RO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "NRI for Laser, Plasma & Radiation Physics - INFLPR Magurele",
+      "openalexId": "I4210098735",
+      "ror": "https://ror.org/01468by48",
+      "countryCode": "RO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "NRI for Marine Geology and Geoecology - GeoEcoMar Bucharest"
+    },
+    {
+      "displayName": "NRI for Materials Physics - INCDFM Magurele"
+    },
+    {
+      "displayName": "NRI for Optoelectronics – INOE 2000 Magurele"
+    },
+    {
+      "displayName": "NRI for Soil Science Agrochemistry and Environment Protection - ICPA Bucharest"
+    },
+    {
+      "displayName": "NRI in Chemistry and Petrochemistry - ICECHIM Bucharest"
+    },
+    {
+      "displayName": "NRI in Forestry “Marin Dracea - ICAS Bucharest",
+      "openalexId": "I4210102030",
+      "ror": "https://ror.org/016mz1226",
+      "countryCode": "RO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "NRI in Microtechnologies - IMT Bucharest"
+    },
+    {
+      "displayName": "NRI in the Pathology Domain and Biomedical Sciences Victor Babes"
+    },
+    {
+      "displayName": "Petroleum-Gas University of Ploiesti",
+      "openalexId": "I4210090220",
+      "ror": "https://ror.org/00abdnc40",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Petru Poni Institute of Macromolecular Chemistry Iasi"
+    },
+    {
+      "displayName": "Romanian Academy Bucharest",
+      "openalexId": "I58077936",
+      "ror": "https://ror.org/0561n6946",
+      "countryCode": "RO",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Sapientia University",
+      "openalexId": "I43886",
+      "ror": "https://ror.org/04ahh4d11",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Technical University of Cluj-Napoca",
+      "openalexId": "I158333966",
+      "ror": "https://ror.org/03r8nwp71",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Transilvania University from Brasov"
+    },
+    {
+      "displayName": "University of Agricultural Sciences and Veterinary Medicine Cluj-Napoca",
+      "openalexId": "I208626154",
+      "ror": "https://ror.org/05hak1h47",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "University of Bucharest",
+      "openalexId": "I141595442",
+      "ror": "https://ror.org/02x2v6p15",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "University Politehnica of Bucharest",
+      "openalexId": "I61641377",
+      "ror": "https://ror.org/0558j5q12",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University Stefan cel Mare of Suceava",
+      "openalexId": "I12012874",
+      "ror": "https://ror.org/035pkj773",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Vasile Goldis Western University of Arad",
+      "openalexId": "I4210106141",
+      "ror": "https://ror.org/01e0stw12",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Victor Babes Medicine and Pharmacy University from Timisoara",
+      "openalexId": "I4210088791",
+      "ror": "https://ror.org/00afdp487",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "West University of Timisoara",
+      "openalexId": "I3121153395",
+      "ror": "https://ror.org/0583a0t97",
+      "countryCode": "RO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    }
+  ]
+}

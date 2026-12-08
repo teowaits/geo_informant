@@ -1,0 +1,171 @@
+{
+  "id": "irel",
+  "displayName": "IReL (Irish Research eLibrary)",
+  "countryHint": "IE",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Atlantic Technological University",
+      "openalexId": "I4387152698",
+      "ror": "https://ror.org/0458dap48",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Dublin City University",
+      "openalexId": "I42934936",
+      "ror": "https://ror.org/04a1a1e81",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Dublin Institute for Advanced Studies",
+      "openalexId": "I1306486109",
+      "ror": "https://ror.org/051sx6d27",
+      "countryCode": "IE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Dundalk Institute of Technology",
+      "openalexId": "I94876832",
+      "ror": "https://ror.org/01800zd49",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Art Design and Technology",
+      "openalexId": "I4210121656",
+      "ror": "https://ror.org/02dk7c653",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mary Immaculate College",
+      "openalexId": "I4387155487",
+      "ror": "https://ror.org/009q3yg92",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Munster Technological University",
+      "openalexId": "I4210100923",
+      "ror": "https://ror.org/013xpqh61",
+      "countryCode": "IE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National University of Ireland Galway",
+      "openalexId": "I188760350",
+      "ror": "https://ror.org/03bea9k73",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National University of Ireland Maynooth",
+      "openalexId": "I157286207",
+      "ror": "https://ror.org/048nfjm95",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Royal College of Surgeons in Ireland",
+      "openalexId": "I142762351",
+      "ror": "https://ror.org/01hxy9878",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "South East Technological University",
+      "openalexId": "I4387156359",
+      "ror": "https://ror.org/03fgx6868",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Teagasc - Irish Agriculture and Food Development Authority",
+      "openalexId": "I141766778",
+      "ror": "https://ror.org/03sx84n71",
+      "countryCode": "IE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Technological University Dublin",
+      "openalexId": "I4210144925",
+      "ror": "https://ror.org/04t0qbt32",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technological University of the Shannon: Midlands Midwest",
+      "openalexId": "I4387152804",
+      "ror": "https://ror.org/04efm0253",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University College Cork",
+      "openalexId": "I27577105",
+      "ror": "https://ror.org/03265fv13",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University College Dublin",
+      "openalexId": "I100930933",
+      "ror": "https://ror.org/05m7pjf47",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "The University of Dublin Trinity College",
+      "openalexId": "I205274468",
+      "ror": "https://ror.org/02tyrky19",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Limerick",
+      "openalexId": "I230495080",
+      "ror": "https://ror.org/00a0n9e72",
+      "countryCode": "IE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

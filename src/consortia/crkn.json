@@ -1,0 +1,675 @@
+{
+  "id": "crkn",
+  "displayName": "CRKN (Canadian Research Knowledge Network)",
+  "countryHint": "CA",
+  "taType": "hybrid",
+  "capped": "no",
+  "members": [
+    {
+      "displayName": "Acadia University",
+      "openalexId": "I92688161",
+      "ror": "https://ror.org/00839we02",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Algoma University",
+      "openalexId": "I86519414",
+      "ror": "https://ror.org/0131d6623",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Athabasca University",
+      "openalexId": "I86897205",
+      "ror": "https://ror.org/01y3xgc52",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Brandon University",
+      "openalexId": "I48890080",
+      "ror": "https://ror.org/02qp25a50",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Brock University",
+      "openalexId": "I186803428",
+      "ror": "https://ror.org/056am2717",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Cape Breton University",
+      "openalexId": "I10213569",
+      "ror": "https://ror.org/052y05165",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Carleton University",
+      "openalexId": "I67031392",
+      "ror": "https://ror.org/02qtvee93",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Concordia University",
+      "openalexId": "I60158472",
+      "ror": "https://ror.org/0420zvk78",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Concordia University of Edmonton",
+      "openalexId": "I131564278",
+      "ror": "https://ror.org/04013rx15",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dalhousie University",
+      "openalexId": "I129902397",
+      "ror": "https://ror.org/01e6qks80",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ecole de technologie superieure",
+      "openalexId": "I9736820",
+      "ror": "https://ror.org/0020snb74",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ecole nationale d'administration publique",
+      "openalexId": "I31571312",
+      "ror": "https://ror.org/05wwfbb42",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "HEC Montreal",
+      "openalexId": "I108192572",
+      "ror": "https://ror.org/05ww3wq27",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut de recherche et de développement en agroenvironnement",
+      "openalexId": "I4210136451",
+      "ror": "https://ror.org/03snehy11",
+      "countryCode": "CA",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut national de la recherche scientifique",
+      "openalexId": "I39481719",
+      "ror": "https://ror.org/04td37d32",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kwantlen Polytechnic University",
+      "openalexId": "I30108710",
+      "ror": "https://ror.org/04raxj885",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Lakehead University",
+      "openalexId": "I72541430",
+      "ror": "https://ror.org/023p7mg82",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Laurentian University",
+      "openalexId": "I52353378",
+      "ror": "https://ror.org/03rcwtr18",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "MacEwan University",
+      "openalexId": "I924318406",
+      "ror": "https://ror.org/003s89n44",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "McGill University",
+      "openalexId": "I5023651",
+      "ror": "https://ror.org/01pxwe438",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "McMaster University",
+      "openalexId": "I98251732",
+      "ror": "https://ror.org/02fa3aq29",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mount Allison University",
+      "openalexId": "I163902620",
+      "ror": "https://ror.org/03grc6f14",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mount Royal University",
+      "openalexId": "I870124129",
+      "ror": "https://ror.org/04evsam41",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mount Saint Vincent University",
+      "openalexId": "I179301192",
+      "ror": "https://ror.org/03g3p3b82",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nipissing University",
+      "openalexId": "I138900291",
+      "ror": "https://ror.org/05k14ba46",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Northern Ontario School of Medicine",
+      "openalexId": "I7899908",
+      "ror": "https://ror.org/05yb43k62",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NOSM University",
+      "openalexId": "I7899908",
+      "ror": "https://ror.org/05yb43k62",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "OCAD University",
+      "openalexId": "I74753095",
+      "ror": "https://ror.org/059ncap70",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Polytechnique Montreal",
+      "openalexId": "I45683168",
+      "ror": "https://ror.org/05f8d4e86",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Queen's University",
+      "openalexId": "I204722609",
+      "ror": "https://ror.org/02y72wh86",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Royal Military College of Canada",
+      "openalexId": "I51768193",
+      "ror": "https://ror.org/04yr71909",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Royal Roads University",
+      "openalexId": "I65595360",
+      "ror": "https://ror.org/05w4ste42",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Saint Mary’s University",
+      "openalexId": "I66890659",
+      "ror": "https://ror.org/010zh7098",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Simon Fraser University",
+      "openalexId": "I18014758",
+      "ror": "https://ror.org/0213rcc28",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "St Francis Xavier University",
+      "openalexId": "I197191942",
+      "ror": "https://ror.org/01wcaxs37",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of British Columbia",
+      "openalexId": "I4405278669",
+      "ror": "https://ror.org/00c6e8371",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of Winnipeg",
+      "openalexId": "I872945872",
+      "ror": "https://ror.org/02gdzyx04",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Thompson Rivers University",
+      "openalexId": "I160262251",
+      "ror": "https://ror.org/01v9wj339",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Toronto Metropolitan University",
+      "openalexId": "I530967",
+      "ror": "https://ror.org/05g13zd79",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Trent University",
+      "openalexId": "I662221",
+      "ror": "https://ror.org/03ygmq230",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Trinity Western University",
+      "openalexId": "I24370400",
+      "ror": "https://ror.org/01j2kd606",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite de Moncton",
+      "openalexId": "I154799132",
+      "ror": "https://ror.org/029tnqt29",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite de Montreal",
+      "openalexId": "I70931966",
+      "ror": "https://ror.org/0161xgx34",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite de Sherbrooke",
+      "openalexId": "I135117807",
+      "ror": "https://ror.org/00kybxq39",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite du Quebec",
+      "openalexId": "I49663120",
+      "ror": "https://ror.org/010gxg263",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite du Quebec a Chicoutimi",
+      "openalexId": "I104914703",
+      "ror": "https://ror.org/00y3hzd62",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite du Quebec a Montreal",
+      "openalexId": "I159129438",
+      "ror": "https://ror.org/002rjbv21",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite du Quebec a Rimouski",
+      "openalexId": "I182451676",
+      "ror": "https://ror.org/049jtt335",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite du Quebec a Trois-Rivieres",
+      "openalexId": "I63341726",
+      "ror": "https://ror.org/02xrw9r68",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite du Quebec en Abitibi Temiscamingue",
+      "openalexId": "I190270569",
+      "ror": "https://ror.org/02mqrrm75",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite du Quebec en Outaouais",
+      "openalexId": "I33217400",
+      "ror": "https://ror.org/011pqxa69",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite Sainte-Anne",
+      "openalexId": "I107566223",
+      "ror": "https://ror.org/034msqq35",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universite TELUQ",
+      "openalexId": "I200745827",
+      "ror": "https://ror.org/007y6q934",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Alberta",
+      "openalexId": "I154425047",
+      "ror": "https://ror.org/0160cpw27",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Calgary",
+      "openalexId": "I168635309",
+      "ror": "https://ror.org/03yjb2x39",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Guelph",
+      "openalexId": "I79817857",
+      "ror": "https://ror.org/01r7awg59",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Lethbridge",
+      "openalexId": "I107949126",
+      "ror": "https://ror.org/044j76961",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Manitoba",
+      "openalexId": "I46247651",
+      "ror": "https://ror.org/02gfys938",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of New Brunswick",
+      "openalexId": "I106938459",
+      "ror": "https://ror.org/05nkf0n29",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Northern British Columbia",
+      "openalexId": "I151934421",
+      "ror": "https://ror.org/025wzwv46",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Ontario Institute of Technology",
+      "openalexId": "I39470171",
+      "ror": "https://ror.org/016zre027",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Ottawa",
+      "openalexId": "I153718931",
+      "ror": "https://ror.org/03c4mmv16",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Prince Edward Island",
+      "openalexId": "I22188714",
+      "ror": "https://ror.org/02xh9x144",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Regina",
+      "openalexId": "I194028371",
+      "ror": "https://ror.org/03dzc0485",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Saskatchewan",
+      "openalexId": "I32625721",
+      "ror": "https://ror.org/010x8gc63",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of the Fraser Valley",
+      "openalexId": "I170606269",
+      "ror": "https://ror.org/04h6w7946",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Toronto",
+      "openalexId": "I185261750",
+      "ror": "https://ror.org/03dbr7087",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Victoria",
+      "openalexId": "I212119943",
+      "ror": "https://ror.org/04s5mat29",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Waterloo",
+      "openalexId": "I151746483",
+      "ror": "https://ror.org/01aff2v68",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Windsor",
+      "openalexId": "I74413500",
+      "ror": "https://ror.org/01gw3d370",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Vancouver Island University",
+      "openalexId": "I28638086",
+      "ror": "https://ror.org/033wcvv61",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Western University",
+      "openalexId": "I125749732",
+      "ror": "https://ror.org/02grkyz14",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Wilfrid Laurier University",
+      "openalexId": "I75381157",
+      "ror": "https://ror.org/00fn7gb05",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "York University",
+      "openalexId": "I192455969",
+      "ror": "https://ror.org/05fq50484",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

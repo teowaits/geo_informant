@@ -1,0 +1,468 @@
+{
+  "id": "caul",
+  "displayName": "CAUL (Council of Australian University Librarians)",
+  "countryHint": "AU",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Adelaide University",
+      "openalexId": "I4405259444",
+      "ror": "https://ror.org/028g18b61",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Auckland University of Technology",
+      "openalexId": "I39854758",
+      "ror": "https://ror.org/01zvqw119",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Australian Catholic University",
+      "openalexId": "I86695891",
+      "ror": "https://ror.org/04cxm4j25",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Australian National University",
+      "openalexId": "I118347636",
+      "ror": "https://ror.org/019wvm592",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Australian Nuclear Science and Technology Organisation",
+      "openalexId": "I1334950195",
+      "ror": "https://ror.org/05j7fep28",
+      "countryCode": "AU",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bioeconomy Science Institute",
+      "openalexId": "I4405260297",
+      "ror": "https://ror.org/03j13xx78",
+      "countryCode": "NZ",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bond University",
+      "openalexId": "I120125038",
+      "ror": "https://ror.org/006jxzx88",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Central Queensland University",
+      "openalexId": "I74899385",
+      "ror": "https://ror.org/023q4bk22",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Charles Darwin University",
+      "openalexId": "I29894533",
+      "ror": "https://ror.org/048zcaj52",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Charles Sturt University",
+      "openalexId": "I153230381",
+      "ror": "https://ror.org/00wfvh315",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Curtin University",
+      "openalexId": "I205640436",
+      "ror": "https://ror.org/02n415q13",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deakin University",
+      "openalexId": "I149704539",
+      "ror": "https://ror.org/02czsnj07",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Earth Sciences New Zealand",
+      "openalexId": "I4405259964",
+      "ror": "https://ror.org/02zww1c82",
+      "countryCode": "NZ",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Edith Cowan University",
+      "openalexId": "I12079687",
+      "ror": "https://ror.org/05jhnwe22",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Federation University Australia",
+      "openalexId": "I149672521",
+      "ror": "https://ror.org/05qbzwv83",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "manual override"
+    },
+    {
+      "displayName": "Flinders University",
+      "openalexId": "I169541294",
+      "ror": "https://ror.org/01kpzv902",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Griffith University",
+      "openalexId": "I11701301",
+      "ror": "https://ror.org/02sc3r913",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "James Cook University",
+      "openalexId": "I86467917",
+      "ror": "https://ror.org/04gsp2c11",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "La Trobe University",
+      "openalexId": "I196829312",
+      "ror": "https://ror.org/01rxfrp27",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Lincoln University",
+      "openalexId": "I184746854",
+      "ror": "https://ror.org/04ps1r162",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Macquarie University",
+      "openalexId": "I99043593",
+      "ror": "https://ror.org/01sf06y89",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Massey University",
+      "openalexId": "I51158804",
+      "ror": "https://ror.org/052czxv31",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Monash University",
+      "openalexId": "I56590836",
+      "ror": "https://ror.org/02bfwt286",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Murdoch University",
+      "openalexId": "I176790772",
+      "ror": "https://ror.org/00r4sry34",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "New South Wales Department of Planning Housing and Infrastructure",
+      "openalexId": "I4392021206",
+      "ror": "https://ror.org/00a7xgz80",
+      "countryCode": "AU",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Queensland Department of Primary Industries",
+      "openalexId": "I4210164589",
+      "ror": "https://ror.org/05s5aag36",
+      "countryCode": "AU",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Queensland University of Technology",
+      "openalexId": "I160993911",
+      "ror": "https://ror.org/03pnv4752",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "RMIT University",
+      "openalexId": "I82951845",
+      "ror": "https://ror.org/04ttjf776",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Southern Cross University",
+      "openalexId": "I66809481",
+      "ror": "https://ror.org/001xkv632",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Swinburne University of Technology",
+      "openalexId": "I57093077",
+      "ror": "https://ror.org/031rekg67",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of Auckland",
+      "openalexId": "I154130895",
+      "ror": "https://ror.org/03b94tp07",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "manual override"
+    },
+    {
+      "displayName": "The University of Melbourne",
+      "openalexId": "I165779595",
+      "ror": "https://ror.org/01ej9dk98",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of Newcastle",
+      "openalexId": "I4405263413",
+      "ror": "https://ror.org/00n3g8q42",
+      "countryCode": "AU",
+      "type": "company",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of Notre Dame Australia",
+      "openalexId": "I93396115",
+      "ror": "https://ror.org/02stey378",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of Queensland",
+      "openalexId": "I165143802",
+      "ror": "https://ror.org/00rqy9422",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of Sydney",
+      "openalexId": "I129604602",
+      "ror": "https://ror.org/0384j8v12",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The University of Waikato",
+      "openalexId": "I52179390",
+      "ror": "https://ror.org/013fsnh78",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "manual override"
+    },
+    {
+      "displayName": "The University of Western Australia",
+      "openalexId": "I177877127",
+      "ror": "https://ror.org/047272k79",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Canberra",
+      "openalexId": "I188329596",
+      "ror": "https://ror.org/04s1nv328",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Canterbury",
+      "openalexId": "I185492890",
+      "ror": "https://ror.org/03y7q9t39",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of New England",
+      "openalexId": "I90745801",
+      "ror": "https://ror.org/04r659a56",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of New South Wales",
+      "openalexId": "I4405289742",
+      "ror": "https://ror.org/023qfmd13",
+      "countryCode": "AU",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Otago",
+      "openalexId": "I80281795",
+      "ror": "https://ror.org/01jmxt844",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Southern Queensland",
+      "openalexId": "I185523456",
+      "ror": "https://ror.org/04sjbnx57",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Tasmania",
+      "openalexId": "I129801699",
+      "ror": "https://ror.org/01nfmeh72",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Technology Sydney",
+      "openalexId": "I114017466",
+      "ror": "https://ror.org/03f0f6041",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of the Sunshine Coast",
+      "openalexId": "I174025329",
+      "ror": "https://ror.org/016gb9e15",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Wollongong",
+      "openalexId": "I204824540",
+      "ror": "https://ror.org/00jtmb277",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Victoria University of Wellington",
+      "openalexId": "I41156924",
+      "ror": "https://ror.org/0040r6f76",
+      "countryCode": "NZ",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Victoria University",
+      "openalexId": "I71270174",
+      "ror": "https://ror.org/04j757h98",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Western Sydney University",
+      "openalexId": "I63525965",
+      "ror": "https://ror.org/03t52dk35",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

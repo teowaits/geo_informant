@@ -1,0 +1,234 @@
+{
+  "id": "sbbl",
+  "displayName": "SBBL (Sistema Bibliotecario Biomedico Lombardo)",
+  "countryHint": "IT",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Agenzia Regionale Emergenza Urgenza",
+      "openalexId": "I4210142538",
+      "ror": "https://ror.org/049fn9772",
+      "countryCode": "IT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Regionale per la protezione dell'ambiente Lombardia",
+      "openalexId": "I4396570631",
+      "ror": "https://ror.org/05f0azc76",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale Bergamo Est",
+      "openalexId": "I4396570645",
+      "ror": "https://ror.org/03k306330",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia",
+      "openalexId": "I4210103289",
+      "ror": "https://ror.org/015rhss58",
+      "countryCode": "IT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale del Garda",
+      "openalexId": "I4396570588",
+      "ror": "https://ror.org/01fp9aw72",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale della Brianza"
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale della Franciacorta",
+      "openalexId": "I4396570673",
+      "ror": "https://ror.org/03sqrfm79",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale della Valle Olona",
+      "openalexId": "I4396570469",
+      "ror": "https://ror.org/023h2da51",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale della Valtellina e Alto Lario",
+      "openalexId": "I4210153955",
+      "ror": "https://ror.org/04x51y514",
+      "countryCode": "IT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale di Bergamo Ovest",
+      "openalexId": "I4396570529",
+      "ror": "https://ror.org/05ybzbs43",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale di Cremona",
+      "openalexId": "I4396570609",
+      "ror": "https://ror.org/02h6t3w06",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale di Mantova"
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale di Pavia",
+      "openalexId": "I4396570512",
+      "ror": "https://ror.org/05rjxqp98",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale Gaetano Pini"
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
+      "openalexId": "I4210094195",
+      "ror": "https://ror.org/00htrxv69",
+      "countryCode": "IT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale Lariana",
+      "openalexId": "I4210127645",
+      "ror": "https://ror.org/03bp6t645",
+      "countryCode": "IT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Azienda Socio Sanitaria Territoriale Santi Paolo e Carlo",
+      "openalexId": "I4396570669",
+      "ror": "https://ror.org/03dpchx26",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitaria Territoriale Rhodense",
+      "openalexId": "I4396570534",
+      "ror": "https://ror.org/03gs06p51",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale dei Sette Laghi",
+      "openalexId": "I4396570597",
+      "ror": "https://ror.org/00xanm517",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale della Valcamonica",
+      "openalexId": "I4396570607",
+      "ror": "https://ror.org/0170ecg02",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale di Crema",
+      "openalexId": "I4396570560",
+      "ror": "https://ror.org/01jcmjd77",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale Fatebenefratelli Sacco"
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale Lodi",
+      "openalexId": "I4396570471",
+      "ror": "https://ror.org/054x2er76",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale Melegnano e della Martesana"
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale Nord Milano",
+      "openalexId": "I4396570463",
+      "ror": "https://ror.org/02bj1fd19",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale Ovest Milanese",
+      "openalexId": "I4396570473",
+      "ror": "https://ror.org/027de0q95",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriale Papa Giovanni XXIII"
+    },
+    {
+      "displayName": "Aziende Socio Sanitarie Territoriali di Lecco",
+      "openalexId": "I4396570589",
+      "ror": "https://ror.org/04bmr7q61",
+      "countryCode": "IT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fondazione Poliambulanza Istituto Ospedaliero",
+      "openalexId": "I4210148231",
+      "ror": "https://ror.org/03kt3v622",
+      "countryCode": "IT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

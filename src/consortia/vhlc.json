@@ -1,0 +1,156 @@
+{
+  "id": "vhlc",
+  "displayName": "VHLC (Victorian Health Libraries Consortium)",
+  "countryHint": "AU",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Alcohol And Drug Foundation",
+      "openalexId": "I2802490183",
+      "ror": "https://ror.org/04n9w1739",
+      "countryCode": "AU",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Alfred Health",
+      "openalexId": "I4210163178",
+      "ror": "https://ror.org/04scfb908",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Austin Health",
+      "openalexId": "I4210163497",
+      "ror": "https://ror.org/05dbj6g52",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Australian and New Zealand College Of Anaesthetists",
+      "openalexId": "I2799334686",
+      "ror": "https://ror.org/0265m3333",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Barwon Health",
+      "openalexId": "I132157203",
+      "ror": "https://ror.org/00my0hg66",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bolton Clarke Support Centre"
+    },
+    {
+      "displayName": "Eastern Health",
+      "openalexId": "I4210098920",
+      "ror": "https://ror.org/00vyyx863",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Epworth Medical Foundation",
+      "openalexId": "I4405290232",
+      "ror": "https://ror.org/02m6k7107",
+      "countryCode": "AU",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Grampians Health",
+      "openalexId": "I4388446407",
+      "ror": "https://ror.org/04kd26r92",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Latrobe Regional Hospital",
+      "openalexId": "I4210098407",
+      "ror": "https://ror.org/00ztyx381",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Monash Health",
+      "openalexId": "I4210121067",
+      "ror": "https://ror.org/02t1bej08",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Northern Health",
+      "openalexId": "I189966903",
+      "ror": "https://ror.org/009k7c907",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Royal Australasian College Of Surgeons",
+      "openalexId": "I46813540",
+      "ror": "https://ror.org/02ef40e75",
+      "countryCode": "AU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The Royal Melbourne Hospital",
+      "openalexId": "I1320473756",
+      "ror": "https://ror.org/005bvs909",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "South West Healthcare"
+    },
+    {
+      "displayName": "St Vincent's Health Australia Ltd"
+    },
+    {
+      "displayName": "The Royal Children's Hospital Melbourne",
+      "openalexId": "I1321649718",
+      "ror": "https://ror.org/02rktxt32",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "The Royal Women's Hospital"
+    },
+    {
+      "displayName": "Western Health",
+      "openalexId": "I4210116486",
+      "ror": "https://ror.org/02p4mwa83",
+      "countryCode": "AU",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

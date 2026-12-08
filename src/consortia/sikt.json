@@ -1,0 +1,309 @@
+{
+  "id": "sikt",
+  "displayName": "Sikt (Norwegian Agency for Shared Services in Education and Research)",
+  "countryHint": "NO",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Barne-, ungdoms- og familiedirektoratet",
+      "openalexId": "I4387155930",
+      "ror": "https://ror.org/04yqs7e37",
+      "countryCode": "NO",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bergen Global, Chr. Michelsens Institutt"
+    },
+    {
+      "displayName": "Diakonhjemmet Sykehus. Medisinsk Bibliotek"
+    },
+    {
+      "displayName": "Dronning Mauds Minne Høgskole For Barnehagelærerutdanning",
+      "openalexId": "I4210148483",
+      "ror": "https://ror.org/043zemc40",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Forskningsstiftelsen Fafo",
+      "openalexId": "I915464482",
+      "ror": "https://ror.org/00ee9xb13",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Forsvarets forskningsinstitutt",
+      "openalexId": "I163244428",
+      "ror": "https://ror.org/0098gnz32",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Handelshøyskolen BI",
+      "openalexId": "I181046868",
+      "ror": "https://ror.org/03ez40v33",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Havforskningsinstituttet",
+      "openalexId": "I2802153510",
+      "ror": "https://ror.org/05vg74d16",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Høgskolen i Molde - Vitenskapelig høgskole i logistikk",
+      "openalexId": "I182204967",
+      "ror": "https://ror.org/00kxjcd28",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Høgskolen i Østfold",
+      "openalexId": "I19923696",
+      "ror": "https://ror.org/04gf7fp41",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Høgskulen i Volda",
+      "openalexId": "I191297138",
+      "ror": "https://ror.org/01eeqzy24",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Høgskulen På Vestlandet",
+      "openalexId": "I179863766",
+      "ror": "https://ror.org/05phns765",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institutt For Fredsforskning",
+      "openalexId": "I60419261",
+      "ror": "https://ror.org/04dx54y73",
+      "countryCode": "NO",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Institutt For Samfunnsforskning",
+      "openalexId": "I4210165619",
+      "ror": "https://ror.org/05swz5441",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Lovisenberg Diakonale Høgskole",
+      "openalexId": "I4210103290",
+      "ror": "https://ror.org/015rzvz05",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NIBIO",
+      "openalexId": "I4210143403",
+      "ror": "https://ror.org/04aah1z61",
+      "countryCode": "NO",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NILU",
+      "openalexId": "I67061984",
+      "ror": "https://ror.org/00q7d9z06",
+      "countryCode": "NO",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NKVTS-Nasjonalt kunnskapssenter om vold og traumatisk stress"
+    },
+    {
+      "displayName": "Nofima",
+      "openalexId": "I4210121781",
+      "ror": "https://ror.org/02v1rsx93",
+      "countryCode": "NO",
+      "type": "company",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NORCE Research AS",
+      "openalexId": "I4210107808",
+      "ror": "https://ror.org/02gagpf75",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nord Universitet"
+    },
+    {
+      "displayName": "Norges Geotekniske Institutt",
+      "openalexId": "I125968788",
+      "ror": "https://ror.org/032ksge37",
+      "countryCode": "NO",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Norsk institutt for naturforskning",
+      "openalexId": "I4210153706",
+      "ror": "https://ror.org/04aha0598",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Norsk Institutt For Vannforskning",
+      "openalexId": "I2802939387",
+      "ror": "https://ror.org/03hrf8236",
+      "countryCode": "NO",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Norsk Polarinstitutt",
+      "openalexId": "I87302398",
+      "ror": "https://ror.org/03avf6522",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NUBU - Nasjonalt utviklingssenter for barn og unge"
+    },
+    {
+      "displayName": "Oslo Nye Høyskole",
+      "openalexId": "I4210128481",
+      "ror": "https://ror.org/030xrgd02",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "OsloMet - Storbyuniversitetet",
+      "openalexId": "I184531372",
+      "ror": "https://ror.org/04q12yn84",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ruralis - Institutt for rural- og regionalforskning"
+    },
+    {
+      "displayName": "SINTEF AS",
+      "openalexId": "I173888879",
+      "ror": "https://ror.org/01f677e56",
+      "countryCode": "NO",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Sørlandet Sykehus HF",
+      "openalexId": "I4210096999",
+      "ror": "https://ror.org/00pk1yr39",
+      "countryCode": "NO",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Statistisk Sentralbyrå",
+      "openalexId": "I1321605679",
+      "ror": "https://ror.org/02e50va28",
+      "countryCode": "NO",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Sykehuset i Vestfold",
+      "openalexId": "I2802281627",
+      "ror": "https://ror.org/04a0aep16",
+      "countryCode": "NO",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sykehuset Telemark HF"
+    },
+    {
+      "displayName": "Universitetssenteret på Svalbard",
+      "openalexId": "I2800174090",
+      "ror": "https://ror.org/0562sdw81",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Utdanningsdirektoratet",
+      "openalexId": "I1299084156",
+      "ror": "https://ror.org/0120sbw19",
+      "countryCode": "NO",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Vestre Viken HF",
+      "openalexId": "I2800481633",
+      "ror": "https://ror.org/03wgsrq67",
+      "countryCode": "NO",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "VID Vitenskapelige Høgskole",
+      "openalexId": "I4210103682",
+      "ror": "https://ror.org/0191b3351",
+      "countryCode": "NO",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

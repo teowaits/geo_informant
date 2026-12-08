@@ -1,0 +1,279 @@
+{
+  "id": "sanlic",
+  "displayName": "SANLiC (South African National Library and Information Consortium)",
+  "countryHint": "ZA",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "University of Botswana",
+      "openalexId": "I157273133",
+      "ror": "https://ror.org/01encsj80",
+      "countryCode": "BW",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 110)"
+    },
+    {
+      "displayName": "University of Namibia",
+      "openalexId": "I217085601",
+      "ror": "https://ror.org/016xje988",
+      "countryCode": "NA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 110)"
+    },
+    {
+      "displayName": "Agricultural Research Council",
+      "openalexId": "I4210151505",
+      "ror": "https://ror.org/04r1s2546",
+      "countryCode": "ZA",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Cape Peninsula University of Technology",
+      "openalexId": "I159253421",
+      "ror": "https://ror.org/056e9h402",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Central University of Technology Free State",
+      "openalexId": "I110603874",
+      "ror": "https://ror.org/033z08192",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Council for Scientific and Industrial Research",
+      "openalexId": "I21360634",
+      "ror": "https://ror.org/05j00sr48",
+      "countryCode": "ZA",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Durban University of Technology",
+      "openalexId": "I177181097",
+      "ror": "https://ror.org/0303y7a51",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Mangosuthu University of Technology",
+      "openalexId": "I160825796",
+      "ror": "https://ror.org/054r97095",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nelson Mandela University",
+      "openalexId": "I99712911",
+      "ror": "https://ror.org/03r1jm528",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "North-West University",
+      "openalexId": "I27765905",
+      "ror": "https://ror.org/010f1sq29",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Rhodes University",
+      "openalexId": "I203238179",
+      "ror": "https://ror.org/016sewp10",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sol Plaatje University",
+      "openalexId": "I3131135081",
+      "ror": "https://ror.org/01kn7bc28",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sefako Makgatho Health Sciences University",
+      "openalexId": "I2802393258",
+      "ror": "https://ror.org/003hsr719",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Stellenbosch University",
+      "openalexId": "I26092322",
+      "ror": "https://ror.org/05bk57929",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tshwane University of Technology",
+      "openalexId": "I137616099",
+      "ror": "https://ror.org/037mrss42",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Cape Town",
+      "openalexId": "I157614274",
+      "ror": "https://ror.org/03p74gp79",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Fort Hare",
+      "openalexId": "I114499477",
+      "ror": "https://ror.org/0184vwv17",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Johannesburg",
+      "openalexId": "I24027795",
+      "ror": "https://ror.org/04z6c2n17",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of KwaZulu-Natal",
+      "openalexId": "I95023434",
+      "ror": "https://ror.org/04qzfn040",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Limpopo",
+      "openalexId": "I90546491",
+      "ror": "https://ror.org/017p87168",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Mpumalanga",
+      "openalexId": "I3130933589",
+      "ror": "https://ror.org/02vxcq142",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Pretoria",
+      "openalexId": "I69552723",
+      "ror": "https://ror.org/00g0p6g84",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of South Africa",
+      "openalexId": "I165390105",
+      "ror": "https://ror.org/048cwvf49",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of the Free State",
+      "openalexId": "I26999989",
+      "ror": "https://ror.org/009xwd568",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of the Western Cape",
+      "openalexId": "I869660684",
+      "ror": "https://ror.org/00h2vm590",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of the Witwatersrand",
+      "openalexId": "I192619145",
+      "ror": "https://ror.org/03rp50x72",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Venda",
+      "openalexId": "I84929415",
+      "ror": "https://ror.org/0338xea48",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Zululand",
+      "openalexId": "I12553626",
+      "ror": "https://ror.org/03v8ter60",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Vaal University of Technology",
+      "openalexId": "I129615261",
+      "ror": "https://ror.org/05ey7mm31",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Walter Sisulu University",
+      "openalexId": "I92579986",
+      "ror": "https://ror.org/02svzjn28",
+      "countryCode": "ZA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,4143 @@
+{
+  "id": "deal",
+  "displayName": "DEAL (Germany)",
+  "countryHint": "DE",
+  "taType": "hybrid+OA",
+  "capped": "no",
+  "members": [
+    {
+      "displayName": "Abraham Geiger Kolleg gGmbH"
+    },
+    {
+      "displayName": "AKAD Bildungsgesellschaft mbH"
+    },
+    {
+      "displayName": "Akademie der Gesundheit",
+      "openalexId": "I210804748",
+      "ror": "https://ror.org/039jwf091",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 62)"
+    },
+    {
+      "displayName": "Akademie der Hochschule Biberach",
+      "openalexId": "I21028945",
+      "ror": "https://ror.org/0004r6b85",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Akademie für Psychotherapie und Interventionsforschung GmbH",
+      "openalexId": "I4405290548",
+      "ror": "https://ror.org/02z894955",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Akkon-Hochschule",
+      "openalexId": "I4405256116",
+      "ror": "https://ror.org/03sft3r75",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Albert-Ludwigs-Universität Freiburg im Breisgau"
+    },
+    {
+      "displayName": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+      "openalexId": "I127251866",
+      "ror": "https://ror.org/032e6b942",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "AMD Akademie Mode und Design",
+      "openalexId": "I2890826285",
+      "ror": "https://ror.org/02e5n0e79",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"AMD Akademie Mode\""
+    },
+    {
+      "displayName": "ARL - Akademie für Raumentwicklung in der Leibniz-Gemeinschaft",
+      "openalexId": "I4210106592",
+      "ror": "https://ror.org/010b6ag76",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Auguste-Viktoria-Klinik gGmbH"
+    },
+    {
+      "displayName": "Bauhaus-Universität Weimar",
+      "openalexId": "I51441396",
+      "ror": "https://ror.org/033bb5z47",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bayerische Landesanstalt für Landwirtschaft",
+      "openalexId": "I4210104858",
+      "ror": "https://ror.org/01grm4y17",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bayerische Landesanstalt für Wald und Forstwirtschaft",
+      "openalexId": "I4210136256",
+      "ror": "https://ror.org/038rpgw61",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bayerische Staatsbibliothek (BSB)",
+      "openalexId": "I4210138660",
+      "ror": "https://ror.org/031h71w90",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bayerische Staatsbibliothek\""
+    },
+    {
+      "displayName": "bbw Akademie für Betriebswirtschaftliche Weiterbildung GmbH"
+    },
+    {
+      "displayName": "Bergische Universität Wuppertal",
+      "openalexId": "I167360494",
+      "ror": "https://ror.org/00613ak93",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Berlin School of Business and Innovation GmbH",
+      "openalexId": "I4405258384",
+      "ror": "https://ror.org/00jkcvh93",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Berliner Hochschule für Technik",
+      "openalexId": "I129643931",
+      "ror": "https://ror.org/00w7whj55",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bernhard-Nocht-Institut für Tropenmedizin",
+      "openalexId": "I94402716",
+      "ror": "https://ror.org/01evwfd48",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Berufliche Hochschule Hamburg (BHH)",
+      "openalexId": "I4405289345",
+      "ror": "https://ror.org/01ne9bs27",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Berufliche Hochschule Hamburg\""
+    },
+    {
+      "displayName": "Berufsakademie Sachsen - Staatliche Studienakademie"
+    },
+    {
+      "displayName": "Berufsgenossenschaftliches Klinikum Bergmannsheil gGmbH"
+    },
+    {
+      "displayName": "BGE Bundesgesellschaft für Endlagerung mbH"
+    },
+    {
+      "displayName": "BildungsCentrum der Wirtschaft"
+    },
+    {
+      "displayName": "Brandenburgische Technische Universität Cottbus - Senftenberg",
+      "openalexId": "I51783024",
+      "ror": "https://ror.org/02wxx3e24",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bundesamt für Kartographie und Geodäsie (BKG)",
+      "openalexId": "I4210118221",
+      "ror": "https://ror.org/01q6zce06",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bundesamt für Kartographie und Geodäsie\""
+    },
+    {
+      "displayName": "Bundesamt für Naturschutz",
+      "openalexId": "I2801097748",
+      "ror": "https://ror.org/05j8qnr48",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bundesamt für Seeschifffahrt und Hydrographie (BSH)",
+      "openalexId": "I2800260114",
+      "ror": "https://ror.org/03ycvrj88",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Bundesamt für Strahlenschutz",
+      "openalexId": "I4210137840",
+      "ror": "https://ror.org/02yvd4j36",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit (BVL)",
+      "openalexId": "I2802079556",
+      "ror": "https://ror.org/00wf3sn74",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Bundesanstalt für Arbeitsschutz und Arbeitsmedizin (BAuA)",
+      "openalexId": "I96424156",
+      "ror": "https://ror.org/01aa1sn70",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bundesanstalt für Arbeitsschutz und Arbeitsmedizin\""
+    },
+    {
+      "displayName": "Bundesanstalt für Geowissenschaften und Rohstoffe (BGR)",
+      "openalexId": "I1305948331",
+      "ror": "https://ror.org/04d77de73",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+      "openalexId": "I4210100813",
+      "ror": "https://ror.org/01526pb12",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bundesanstalt für Landwirtschaft und Ernährung\""
+    },
+    {
+      "displayName": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
+      "openalexId": "I1330165540",
+      "ror": "https://ror.org/03x516a66",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bundesanstalt für Materialforschung und -prüfung\""
+    },
+    {
+      "displayName": "Bundesanstalt für Wasserbau",
+      "openalexId": "I4210152653",
+      "ror": "https://ror.org/03z6hnk02",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)",
+      "openalexId": "I123859907",
+      "ror": "https://ror.org/05ex5vz81",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Bundesinstitut für Berufsbildung",
+      "openalexId": "I4210134559",
+      "ror": "https://ror.org/0420tmj11",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bundesinstitut für Bevölkerungsforschung (BiB)",
+      "openalexId": "I4210151805",
+      "ror": "https://ror.org/04wy4bt38",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bundesinstitut für Bevölkerungsforschung\""
+    },
+    {
+      "displayName": "Bundesinstitut für Risikobewertung (BfR)",
+      "openalexId": "I2801133538",
+      "ror": "https://ror.org/03k3ky186",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bundesministerium für Ernährung und Landwirtschaft (BMEL)",
+      "openalexId": "I2801963157",
+      "ror": "https://ror.org/04jw21793",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Bundessortenamt",
+      "openalexId": "I4387156199",
+      "ror": "https://ror.org/04f7aqa58",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bundeswehrkrankenhaus Ulm",
+      "openalexId": "I4210158087",
+      "ror": "https://ror.org/05qz2jt34",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Business and Law School Berlin (BSP)",
+      "openalexId": "I4210101884",
+      "ror": "https://ror.org/017bbsh25",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Carl von Ossietzky Universität Oldenburg",
+      "openalexId": "I129877168",
+      "ror": "https://ror.org/033n9gh91",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Center for Advanced Internet Studies (CAIS) gGmbH"
+    },
+    {
+      "displayName": "Center for the Transformation of Chemistry (CTC) gGmbH"
+    },
+    {
+      "displayName": "CETPM GmbH Institut an der Hochschule Ansbach"
+    },
+    {
+      "displayName": "Charité - Universitätsmedizin Berlin",
+      "openalexId": "I7877124",
+      "ror": "https://ror.org/001w7jn25",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Chemotherapeutisches Forschungsinstitut Georg-Speyer-Haus",
+      "openalexId": "I4210153469",
+      "ror": "https://ror.org/04xmnzw38",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Christian-Albrechts-Universität zu Kiel",
+      "openalexId": "I32021983",
+      "ror": "https://ror.org/04v76ef78",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "CODE University of Applied Sciences",
+      "openalexId": "I4387153049",
+      "ror": "https://ror.org/045tmdc16",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Collegium Polonicum; Gemeinsame Einrichtung der Europa-Universität und der Universität Posen"
+    },
+    {
+      "displayName": "Constructor University Bremen gGmbH",
+      "openalexId": "I193619901",
+      "ror": "https://ror.org/02yrs2n53",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "CRMS Carl Remigius Medical School gGmbH"
+    },
+    {
+      "displayName": "Cyberagentur / Agentur für Innovation in der Cybersicherheit GmbH",
+      "openalexId": "I4405263571",
+      "ror": "https://ror.org/02yx7zx43",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "DBFZ Deutsches Biomasseforschungszentrum"
+    },
+    {
+      "displayName": "DECHEMA-Forschungsinstitut",
+      "openalexId": "I4387152764",
+      "ror": "https://ror.org/018959f85",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsche Akademie der Naturforscher Leopoldina - Nationale Akademie der Wissenschaften",
+      "openalexId": "I2800156163",
+      "ror": "https://ror.org/03v0k6341",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsche Bundesbank",
+      "openalexId": "I74623043",
+      "ror": "https://ror.org/03jvfq589",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsche Forschungsgemeinschaft",
+      "openalexId": "I87707601",
+      "ror": "https://ror.org/018mejw64",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsche Sporthochschule Köln (DSHS)",
+      "openalexId": "I137533716",
+      "ror": "https://ror.org/0189raq88",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Deutsche Sporthochschule Köln\""
+    },
+    {
+      "displayName": "Deutsche Universität für Verwaltungswissenschaften",
+      "openalexId": "I96195991",
+      "ror": "https://ror.org/01d30w739",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsche Zentralbibliothek für Medizin (ZBMED)",
+      "openalexId": "I4210112663",
+      "ror": "https://ror.org/0259fwx54",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutscher Akademischer Austauschdienst",
+      "openalexId": "I1292336021",
+      "ror": "https://ror.org/039djdh30",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutscher Bundestag",
+      "openalexId": "I1329727292",
+      "ror": "https://ror.org/03pgn2579",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutscher Wetterdienst",
+      "openalexId": "I172825728",
+      "ror": "https://ror.org/02nrqs528",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Elektronen-Synchrotron (DESY)",
+      "openalexId": "I2801876189",
+      "ror": "https://ror.org/01js2sh04",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Forschungsinstitut für öffentliche Verwaltung Speyer"
+    },
+    {
+      "displayName": "Deutsches Herzzentrum München",
+      "openalexId": "I4210148371",
+      "ror": "https://ror.org/04hbwba26",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Institut für Ernährungsforschung Potsdam-Rehbrücke (DIfE)",
+      "openalexId": "I4210162705",
+      "ror": "https://ror.org/05xdczy51",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Deutsches Institut für Ernährungsforschung Potsdam-Rehbrücke\""
+    },
+    {
+      "displayName": "Deutsches Institut fur Erwachsenenbildung Leibniz-Zentrum fur Lebenslanges Lernen (DIE)",
+      "openalexId": "I4210135516",
+      "ror": "https://ror.org/04565hy55",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Deutsches Institut fur Erwachsenenbildung Leibniz-Zentrum fur Lebenslanges Lernen\""
+    },
+    {
+      "displayName": "Deutsches Institut für Lebensmitteltechnik",
+      "openalexId": "I266738801",
+      "ror": "https://ror.org/00f362y94",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Institut für Urbanistik",
+      "openalexId": "I4210166591",
+      "ror": "https://ror.org/05n43x964",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Institut für Wirtschaftsforschung (DIW Berlin)",
+      "openalexId": "I1282776028",
+      "ror": "https://ror.org/0050vmv35",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Deutsches Institut fŸr angewandte Pflegeforschung e.V."
+    },
+    {
+      "displayName": "Deutsches Jugendinstitut e.V."
+    },
+    {
+      "displayName": "Deutsches Klimarechenzentrum GmbH (DKRZ)",
+      "openalexId": "I2800289517",
+      "ror": "https://ror.org/03ztgj037",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Deutsches Krebsforschungszentrum (DKFZ)",
+      "openalexId": "I4405268806",
+      "ror": "https://ror.org/024sq8w11",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Museum von Meisterwerken der Naturwissenschaft und Technik",
+      "openalexId": "I2799391115",
+      "ror": "https://ror.org/00a7n7g54",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Patent-und Markenamt",
+      "openalexId": "I4210119670",
+      "ror": "https://ror.org/026x09x35",
+      "countryCode": "DE",
+      "type": "company",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Rheuma-Forschungszentrum Berlin",
+      "openalexId": "I4210095248",
+      "ror": "https://ror.org/00shv0x82",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Zentrum für Altersfragen (DZA)",
+      "openalexId": "I4210100642",
+      "ror": "https://ror.org/00we5be91",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Deutsches Zentrum für Altersfragen\""
+    },
+    {
+      "displayName": "Deutsches Zentrum für Integrations- und Migrationsforschung",
+      "openalexId": "I4387153076",
+      "ror": "https://ror.org/03ym65z81",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
+      "openalexId": "I2898391981",
+      "ror": "https://ror.org/04bwf3e34",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Deutsches Zentrum für Neurodegenerative Erkrankungen e.V. (DZNE) in der Helmholtz-Gemeinschaft",
+      "openalexId": "I2801533059",
+      "ror": "https://ror.org/043j0f473",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "DFG Office India",
+      "openalexId": "I87707601",
+      "ror": "https://ror.org/018mejw64",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "DFG Office Latin America",
+      "openalexId": "I87707601",
+      "ror": "https://ror.org/018mejw64",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "DIL Technologie GmbH",
+      "openalexId": "I266738801",
+      "ror": "https://ror.org/00f362y94",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation",
+      "openalexId": "I4210138519",
+      "ror": "https://ror.org/0327sr118",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "DMT-Gesellschaft für Lehre und Bildung mbH (Gesellschaft mit beschränkter Haftung)",
+      "openalexId": "I4405288991",
+      "ror": "https://ror.org/01a1x0e88",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "searched as \"DMT-Gesellschaft für Lehre und Bildung mbH\""
+    },
+    {
+      "displayName": "Duale Hochschule Baden-Württemberg (DHBW)",
+      "openalexId": "I4405261162",
+      "ror": "https://ror.org/04wrcmd18",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Eberhard Karls Universität Tübingen",
+      "openalexId": "I8087733",
+      "ror": "https://ror.org/03a1kwz48",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ernst Strüngmann Institute (ESI)",
+      "openalexId": "I4210097113",
+      "ror": "https://ror.org/00ygt2y02",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Ernst Strüngmann Institute\""
+    },
+    {
+      "displayName": "Ernst-Abbe-Hochschule Jena",
+      "openalexId": "I4210107832",
+      "ror": "https://ror.org/01rfnc002",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Europäische Zentralbank"
+    },
+    {
+      "displayName": "Europa-Universität Viadrina Frankfurt (Oder)",
+      "openalexId": "I254029264",
+      "ror": "https://ror.org/02msan859",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "European Molecular Biology Laboratory (EMBL)",
+      "openalexId": "I4210138560",
+      "ror": "https://ror.org/03mstc592",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "European XFEL GmbH",
+      "openalexId": "I910829146",
+      "ror": "https://ror.org/01wp2jz98",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Evangelische Hochschule Dresden",
+      "openalexId": "I4210123567",
+      "ror": "https://ror.org/02r724415",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Evangelische Hochschule Nürnberg",
+      "openalexId": "I3130238102",
+      "ror": "https://ror.org/01tbgce33",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Evangelisches Institut für Kirchenrecht e.V."
+    },
+    {
+      "displayName": "Evangelisches Klinikum Bethel gGmbH"
+    },
+    {
+      "displayName": "Fachhochschule Aachen",
+      "openalexId": "I99977706",
+      "ror": "https://ror.org/04tqgg260",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 55)"
+    },
+    {
+      "displayName": "Fachhochschule der Diakonie",
+      "openalexId": "I4210106060",
+      "ror": "https://ror.org/00yvfbm89",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Dortmund",
+      "openalexId": "I159743108",
+      "ror": "https://ror.org/03dv91853",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Erfurt",
+      "openalexId": "I4210106641",
+      "ror": "https://ror.org/01hkc4630",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Kempten",
+      "openalexId": "I2802623092",
+      "ror": "https://ror.org/02m4p8096",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Fachhochschule Kiel",
+      "openalexId": "I4210146546",
+      "ror": "https://ror.org/05ff3vp46",
+      "countryCode": "DE",
+      "type": "company",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Münster",
+      "openalexId": "I63274643",
+      "ror": "https://ror.org/00pv45a02",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Potsdam",
+      "openalexId": "I4387153693",
+      "ror": "https://ror.org/00kcgm063",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fachhochschule Südwestfalen",
+      "openalexId": "I3130920692",
+      "ror": "https://ror.org/04t5phd24",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ferdinand-Braun-Institut, Leibniz-Institut für Höchstfrequenztechnik",
+      "openalexId": "I2799749373",
+      "ror": "https://ror.org/02be22443",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "FernUniversität in Hagen",
+      "openalexId": "I120691247",
+      "ror": "https://ror.org/04tkkr536",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "FIZ Karlsruhe - Leibniz-Institut für Informationsinfrastruktur",
+      "openalexId": "I158675288",
+      "ror": "https://ror.org/0387prb75",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Forschungs- und Transferzentrum an der HTWK Leipzig e.V.",
+      "openalexId": "I147765834",
+      "ror": "https://ror.org/03xgcq477",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Forschungs-GmbH Wismar"
+    },
+    {
+      "displayName": "Forschungsinstitut für Nachhaltigkeit (RIFS)",
+      "openalexId": "I4210107867",
+      "ror": "https://ror.org/01vvnmw35",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Forschungsinstitut für Nutztierbiologie (FBN)",
+      "openalexId": "I4210119682",
+      "ror": "https://ror.org/02n5r1g44",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Forschungszentrum Borstel - Leibniz Lungenzentrum",
+      "openalexId": "I4210128097",
+      "ror": "https://ror.org/036ragn25",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Forschungszentrum Jülich (FZJ)",
+      "openalexId": "I171892758",
+      "ror": "https://ror.org/02nv7yv05",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Forschungszentrum Jülich\""
+    },
+    {
+      "displayName": "Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg (FVA)",
+      "openalexId": "I4210160349",
+      "ror": "https://ror.org/04y3tyb88",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg\""
+    },
+    {
+      "displayName": "Frankfurt School of Finance and Management",
+      "openalexId": "I71675930",
+      "ror": "https://ror.org/05gxyna29",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Frankfurt School of Finance\""
+    },
+    {
+      "displayName": "Frankfurt University of Applied Sciences",
+      "openalexId": "I5237613",
+      "ror": "https://ror.org/02r625m11",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.",
+      "openalexId": "I4923324",
+      "ror": "https://ror.org/05hkkdn48",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Freie Universität Berlin",
+      "openalexId": "I75951250",
+      "ror": "https://ror.org/046ak2485",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "openalexId": "I181369854",
+      "ror": "https://ror.org/00f7hpc57",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Friedrich-Loeffler-Institut, Bundesforschungsinstitut für Tiergesundheit",
+      "openalexId": "I1310048521",
+      "ror": "https://ror.org/025fw7a54",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Friedrich-Schiller-Universität Jena",
+      "openalexId": "I76198965",
+      "ror": "https://ror.org/05qpz1x62",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gemeinsamer Bundesausschuss",
+      "openalexId": "I4210088556",
+      "ror": "https://ror.org/008c2qm47",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Generalzolldirektion (GZD)"
+    },
+    {
+      "displayName": "GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel",
+      "openalexId": "I34403800",
+      "ror": "https://ror.org/02h2x0161",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Georg-August-Universität Göttingen",
+      "openalexId": "I74656192",
+      "ror": "https://ror.org/01y9bpm73",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "German Institute of Development and Sustainability",
+      "openalexId": "I144428437",
+      "ror": "https://ror.org/01t3zke88",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen (GWDG)",
+      "openalexId": "I4210091733",
+      "ror": "https://ror.org/00cd95c65",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "GFZ Helmholtz-Zentrum fur Geoforschung",
+      "openalexId": "I4210152878",
+      "ror": "https://ror.org/04z8jg394",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Gisma University of Applied Sciences GmbH"
+    },
+    {
+      "displayName": "GoBS Hochschule für Wirtschaft und Verwaltung"
+    },
+    {
+      "displayName": "Goethe Universität Frankfurt am Main",
+      "openalexId": "I4405290156",
+      "ror": "https://ror.org/02hj39493",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Gottfried Wilhelm Leibniz Universität Hannover",
+      "openalexId": "I114112103",
+      "ror": "https://ror.org/0304hq317",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "HafenCity Universität Hamburg",
+      "openalexId": "I2801160284",
+      "ror": "https://ror.org/01fzsd381",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hamburger Fern-Hochschule",
+      "openalexId": "I4210147049",
+      "ror": "https://ror.org/04580fn28",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hamburger Instituts für Sozialforschung",
+      "openalexId": "I154149054",
+      "ror": "https://ror.org/03ec28972",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 55)"
+    },
+    {
+      "displayName": "Hasso-Plattner-Institut für Digital Engineering",
+      "openalexId": "I143288331",
+      "ror": "https://ror.org/058rn5r42",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Heinrich-Heine-Universität Düsseldorf",
+      "openalexId": "I44260953",
+      "ror": "https://ror.org/024z2rq82",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Helmholtz Zentrum München - Deutsches Forschungszentrum für Gesundheit und Umwelt",
+      "openalexId": "I3018134672",
+      "ror": "https://ror.org/00cfam450",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Helmholtz Zentrum München - Deutsches Forschungszentrum für Gesundheit\""
+    },
+    {
+      "displayName": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+      "openalexId": "I2800795503",
+      "ror": "https://ror.org/02aj13c28",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Helmholtz-Zentrum Dresden-Rossendorf (HZDR)",
+      "openalexId": "I2801798921",
+      "ror": "https://ror.org/01zy2cs03",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Helmholtz-Zentrum Dresden-Rossendorf\""
+    },
+    {
+      "displayName": "Helmholtz-Zentrum für Infektionsforschung",
+      "openalexId": "I4210124929",
+      "ror": "https://ror.org/03d0p2685",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Helmholtzzentrum für Schwerionenforschung (GSI)",
+      "openalexId": "I169556180",
+      "ror": "https://ror.org/02k8cbn47",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Helmholtz-Zentrum für Umweltforschung (UFZ)",
+      "openalexId": "I137479271",
+      "ror": "https://ror.org/000h6jb29",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Helmholtz-Zentrum Hereon GmbH",
+      "openalexId": "I4210139239",
+      "ror": "https://ror.org/03qjp1d79",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Helmut-Schmidt-Universität Universität der Bundeswehr Hamburg",
+      "openalexId": "I190134885",
+      "ror": "https://ror.org/04e8jbs38",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Hertie School",
+      "openalexId": "I24830596",
+      "ror": "https://ror.org/0473a4773",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Herzog August Bibliothek Wolfenbüttel",
+      "openalexId": "I2800451222",
+      "ror": "https://ror.org/02y5mkh60",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Hessische Berufsakademie BA"
+    },
+    {
+      "displayName": "HIS Hochschul-Informations-System eG"
+    },
+    {
+      "displayName": "HMU Health and Medical University Erfurt GmbH",
+      "openalexId": "I4392021211",
+      "ror": "https://ror.org/02xstm723",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"HMU Health\""
+    },
+    {
+      "displayName": "HMU Health and Medical University Potsdam GmbH",
+      "openalexId": "I4392021211",
+      "ror": "https://ror.org/02xstm723",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"HMU Health\""
+    },
+    {
+      "displayName": "Hochschule Aalen - Technik und Wirtschaft",
+      "openalexId": "I4210136950",
+      "ror": "https://ror.org/04gg60e72",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Albstadt-Sigmaringen",
+      "openalexId": "I4210124927",
+      "ror": "https://ror.org/03crxcn36",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Anhalt",
+      "openalexId": "I4210089758",
+      "ror": "https://ror.org/0076zct58",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Biberach",
+      "openalexId": "I21028945",
+      "ror": "https://ror.org/0004r6b85",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Bielefeld",
+      "openalexId": "I203082224",
+      "ror": "https://ror.org/00edvg943",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Bochum",
+      "openalexId": "I4210141069",
+      "ror": "https://ror.org/04x02q560",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Bonn-Rhein-Sieg",
+      "openalexId": "I155417937",
+      "ror": "https://ror.org/04m2anh63",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Bremen",
+      "openalexId": "I166433441",
+      "ror": "https://ror.org/04f7jc139",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Bremerhaven",
+      "openalexId": "I4210091436",
+      "ror": "https://ror.org/001yqrb02",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Darmstadt",
+      "openalexId": "I107257983",
+      "ror": "https://ror.org/047wbd030",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule der bildenden Künste Essen",
+      "openalexId": "I4387152572",
+      "ror": "https://ror.org/03redkt21",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule der Bundesagentur für Arbeit",
+      "openalexId": "I4210116926",
+      "ror": "https://ror.org/02d89at43",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule der Wirtschaft für Management",
+      "openalexId": "I4210125354",
+      "ror": "https://ror.org/026c3xn33",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule des Bundes für öffentliche Verwaltung, Fachbereich Finanzen"
+    },
+    {
+      "displayName": "Hochschule Düsseldorf",
+      "openalexId": "I75356249",
+      "ror": "https://ror.org/00ftx0026",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Emden/Leer",
+      "openalexId": "I4210104665",
+      "ror": "https://ror.org/01bc76c69",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Esslingen",
+      "openalexId": "I134656947",
+      "ror": "https://ror.org/056cezx90",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Flensburg",
+      "openalexId": "I88713005",
+      "ror": "https://ror.org/01xpfrc74",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Fresenius fur Internationales Management",
+      "openalexId": "I4387155827",
+      "ror": "https://ror.org/00zk46w34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Fresenius für Internationales Management Heidelberg",
+      "openalexId": "I4387155827",
+      "ror": "https://ror.org/00zk46w34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Fresenius für Wirtschaft & Medien GmbH"
+    },
+    {
+      "displayName": "Hochschule Fulda",
+      "openalexId": "I201850948",
+      "ror": "https://ror.org/041bz9r75",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule für angewandte Wissenschaft und Kunst (HAWK)",
+      "openalexId": "I4210089959",
+      "ror": "https://ror.org/00f5q5839",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Hochschule für angewandte Wissenschaften Ansbach"
+    },
+    {
+      "displayName": "Hochschule für angewandte Wissenschaften Hamburg",
+      "openalexId": "I70451448",
+      "ror": "https://ror.org/00fkqwx76",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule für angewandte Wissenschaften Hof",
+      "openalexId": "I4210138088",
+      "ror": "https://ror.org/04q5vv384",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule für Berufstätige Darmstadt / Wilhelm Büchner Hochschule"
+    },
+    {
+      "displayName": "Hochschule für Bildende Künste Braunschweig",
+      "openalexId": "I4210125722",
+      "ror": "https://ror.org/03aft2f80",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule für Forstwirtschaft Rottenburg",
+      "openalexId": "I3133234801",
+      "ror": "https://ror.org/02pnhcc10",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule für Künste Bremen",
+      "openalexId": "I4210121425",
+      "ror": "https://ror.org/02fstjp34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule für Musik, Theater und Medien Hannover",
+      "openalexId": "I102245153",
+      "ror": "https://ror.org/00x67m532",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule für nachhaltige Entwicklung Eberswalde",
+      "openalexId": "I4210114884",
+      "ror": "https://ror.org/01ge5zt06",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule für Ökonomie & Management Essen"
+    },
+    {
+      "displayName": "Hochschule für Technik und Wirtschaft Berlin",
+      "openalexId": "I122228004",
+      "ror": "https://ror.org/01xzwj424",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule für Technik und Wirtschaft des Saarlandes",
+      "openalexId": "I4210120512",
+      "ror": "https://ror.org/02ge27m07",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule für Technik und Wirtschaft Dresden",
+      "openalexId": "I4210165059",
+      "ror": "https://ror.org/05q5pk319",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule für Technik, Wirtschaft und Kultur Leipzig",
+      "openalexId": "I147765834",
+      "ror": "https://ror.org/03xgcq477",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule für Wirtschaft und Recht Berlin",
+      "openalexId": "I205892228",
+      "ror": "https://ror.org/03rkmps36",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen",
+      "openalexId": "I4210157428",
+      "ror": "https://ror.org/05eyxqf74",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Hochschule für Wirtschaft\""
+    },
+    {
+      "displayName": "Hochschule Furtwangen",
+      "openalexId": "I882953328",
+      "ror": "https://ror.org/02m11x738",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Geisenheim University",
+      "openalexId": "I4210165358",
+      "ror": "https://ror.org/05myv7q56",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Hamm-Lippstadt",
+      "openalexId": "I4210088033",
+      "ror": "https://ror.org/001rdde17",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Hannover",
+      "openalexId": "I140025399",
+      "ror": "https://ror.org/03m2kj587",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Harz, Hochschule für angewandte Wissenschaften",
+      "openalexId": "I94575722",
+      "ror": "https://ror.org/048yn7628",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Hochschule Heilbronn",
+      "openalexId": "I41121874",
+      "ror": "https://ror.org/04g5gcg95",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Kaiserslautern",
+      "openalexId": "I73114660",
+      "ror": "https://ror.org/05dkqa017",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Karlsruhe",
+      "openalexId": "I4210155650",
+      "ror": "https://ror.org/04vq9c111",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Koblenz",
+      "openalexId": "I16264642",
+      "ror": "https://ror.org/04j351e79",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Landshut",
+      "openalexId": "I202671389",
+      "ror": "https://ror.org/056z5bx32",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 75)"
+    },
+    {
+      "displayName": "Hochschule Macromedia, Macromedia GmbH"
+    },
+    {
+      "displayName": "Hochschule Magdeburg-Stendal",
+      "openalexId": "I4210151080",
+      "ror": "https://ror.org/04vjfp916",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Mainz",
+      "openalexId": "I164387090",
+      "ror": "https://ror.org/02re32a17",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Mannheim",
+      "openalexId": "I112756935",
+      "ror": "https://ror.org/04p61dj41",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Merseburg",
+      "openalexId": "I2802534935",
+      "ror": "https://ror.org/04f8x5b20",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Mittweida",
+      "openalexId": "I116397343",
+      "ror": "https://ror.org/024ga3r86",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule München",
+      "openalexId": "I174004417",
+      "ror": "https://ror.org/012k1v959",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Neubrandenburg",
+      "openalexId": "I4210132631",
+      "ror": "https://ror.org/03b9q7371",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Niederrhein",
+      "openalexId": "I4210113269",
+      "ror": "https://ror.org/027b9qx26",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Nordhausen",
+      "openalexId": "I2802945567",
+      "ror": "https://ror.org/04nbz6d36",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Offenburg",
+      "openalexId": "I913140155",
+      "ror": "https://ror.org/03zh5eq96",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Osnabrück",
+      "openalexId": "I4210159638",
+      "ror": "https://ror.org/059vymd37",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Pforzheim - Gestaltung, Technik, Wirtschaft und Recht",
+      "openalexId": "I27469343",
+      "ror": "https://ror.org/00qakfc35",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Hochschule Pforzheim - Gestaltung, Technik, Wirtschaft\""
+    },
+    {
+      "displayName": "Hochschule Reutlingen / Reutlingen University",
+      "openalexId": "I57589565",
+      "ror": "https://ror.org/00q644y50",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule RheinMain",
+      "openalexId": "I4829542",
+      "ror": "https://ror.org/0378gm372",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Rhein-Waal",
+      "openalexId": "I70865968",
+      "ror": "https://ror.org/04wdt0z89",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Ruhr West",
+      "openalexId": "I4210123225",
+      "ror": "https://ror.org/02nkxrq89",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hochschule Stralsund"
+    },
+    {
+      "displayName": "Hochschule Trier",
+      "openalexId": "I137932638",
+      "ror": "https://ror.org/02e3hdx05",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Weihenstephan-Triesdorf",
+      "openalexId": "I309496635",
+      "ror": "https://ror.org/00gzkxz88",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hochschule Wismar, Business and Design",
+      "openalexId": "I162015237",
+      "ror": "https://ror.org/00s1ckt27",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Hochschule Wismar, Business\""
+    },
+    {
+      "displayName": "Hochschule Zittau/Görlitz",
+      "openalexId": "I4210148079",
+      "ror": "https://ror.org/056tzgr32",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Humboldt-Universität zu Berlin",
+      "openalexId": "I39343248",
+      "ror": "https://ror.org/01hcx6992",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "iba - Internationale Berufsakademie der F+U Unternehmensgruppe"
+    },
+    {
+      "displayName": "ILS – Institut für Landes- und Stadtentwicklungsforschung gGmbH",
+      "openalexId": "I4210120788",
+      "ror": "https://ror.org/02cyskn39",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "searched as \"ILS – Institut für Landes-\""
+    },
+    {
+      "displayName": "ILS Research gGmbh"
+    },
+    {
+      "displayName": "Institut für angewandte Familien-, Kindheits- und Jugendforschung e.V.",
+      "openalexId": "I4405292742",
+      "ror": "https://ror.org/05bp27m62",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut für Arbeitsmarkt- und Berufsforschung",
+      "openalexId": "I2607685603",
+      "ror": "https://ror.org/02qcqwf93",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut für Bioprozess- und Analysenmesstechnik",
+      "openalexId": "I4210131196",
+      "ror": "https://ror.org/03gnnzc77",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut für Deutsche Sprache (IDS)",
+      "openalexId": "I4405291392",
+      "ror": "https://ror.org/03vzk6269",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut für Deutsche Sprache\""
+    },
+    {
+      "displayName": "Institut fur Internationale Studien (ILS )",
+      "openalexId": "I951315",
+      "ror": "https://ror.org/007ygn379",
+      "countryCode": "CH",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut fur Internationale Studien\""
+    },
+    {
+      "displayName": "Institut für Mittelstandsforschung Bonn, Stiftung des privaten Rechts"
+    },
+    {
+      "displayName": "Institut für notfallmedizinsche Bildung gGmbH"
+    },
+    {
+      "displayName": "Institut für Umwelt & Energie, Technik & Analytik e. V. (IUTA)"
+    },
+    {
+      "displayName": "Institut für Wirtschaftsforschung Halle (IWH)",
+      "openalexId": "I1301952750",
+      "ror": "https://ror.org/03gjpvv92",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Institut fur Zeitgeschichte München-Berlin",
+      "openalexId": "I4210089995",
+      "ror": "https://ror.org/008pp7a77",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut Wohnen und Umwelt GmbH",
+      "openalexId": "I4210154415",
+      "ror": "https://ror.org/05bvps080",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut Wohnen\""
+    },
+    {
+      "displayName": "Institute of Research and Education GmbH",
+      "openalexId": "I4210119098",
+      "ror": "https://ror.org/02j89k719",
+      "countryCode": "CN",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institute of Research\""
+    },
+    {
+      "displayName": "ISBA gGmbH – Internationale Studien- und Berufsakademie Freiburg"
+    },
+    {
+      "displayName": "IU Internationale Hochschule",
+      "openalexId": "I4210148941",
+      "ror": "https://ror.org/04fdat027",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Jade Hochschule",
+      "openalexId": "I10889393",
+      "ror": "https://ror.org/02vvvm705",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Johann Heinrich von Thünen-Institut, Bundesforschungsinstitut für Ländliche Räume, Wald und Fischerei",
+      "openalexId": "I4210093792",
+      "ror": "https://ror.org/00mr84n67",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Johannes Gutenberg-Universität Mainz",
+      "openalexId": "I4210149035",
+      "ror": "https://ror.org/04sz26p89",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Julius Kühn-Institut, Bundesforschungsinstitut für Kulturpflanzen",
+      "openalexId": "I1326965316",
+      "ror": "https://ror.org/022d5qt08",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Julius-Maximilians-Universität Würzburg",
+      "openalexId": "I25974101",
+      "ror": "https://ror.org/00fbnyb24",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Justus-Liebig-Universität Gießen",
+      "openalexId": "I200763008",
+      "ror": "https://ror.org/033eqas34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Karlsruher Institut fur Technologie",
+      "openalexId": "I102335020",
+      "ror": "https://ror.org/04t3en479",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Katholische Hochschule Freiburg",
+      "openalexId": "I2799429177",
+      "ror": "https://ror.org/00vd2h880",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Katholische Hochschule Nordrhein-Westfalen",
+      "openalexId": "I4210124334",
+      "ror": "https://ror.org/024nr0776",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Katholische Universität Eichstätt-Ingolstadt",
+      "openalexId": "I199417121",
+      "ror": "https://ror.org/00mx91s63",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Katholisches Klinikum Bochum gGmbH"
+    },
+    {
+      "displayName": "Kiel Institut für Weltwirtschaft (IfW Kiel)",
+      "openalexId": "I1308524038",
+      "ror": "https://ror.org/032yym934",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Kiel Institut für Weltwirtschaft\""
+    },
+    {
+      "displayName": "Klinikum der Ludwig-Maximilians-Universität München"
+    },
+    {
+      "displayName": "Klinikum Herford",
+      "openalexId": "I4210131975",
+      "ror": "https://ror.org/03p371b74",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Klinikum rechts der Isar der Technischen Universität München"
+    },
+    {
+      "displayName": "Krankenhaus Mara gGmbh",
+      "openalexId": "I4387154539",
+      "ror": "https://ror.org/00r2eaj81",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Krankenhausbetriebsgesellschaft Bad Oeynhausen mbH"
+    },
+    {
+      "displayName": "Kühne Logistics University",
+      "openalexId": "I186044516",
+      "ror": "https://ror.org/00z9cn431",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kuratorium für Technik und Bauwesen in der Landwirtschaft e.V.",
+      "openalexId": "I4210090312",
+      "ror": "https://ror.org/00e2z2v91",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "searched as \"Kuratorium für Technik\""
+    },
+    {
+      "displayName": "Land Rheinland-Pfalz"
+    },
+    {
+      "displayName": "Landesamt für Bergbau, Energie und Geologie (LBEG)",
+      "openalexId": "I4210118549",
+      "ror": "https://ror.org/0291s1e82",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Landesamt für Bergbau, Energie und Geologie\""
+    },
+    {
+      "displayName": "Landesamt für Geologie und Bergbau, Rheinland Pfalz",
+      "openalexId": "I4210129989",
+      "ror": "https://ror.org/02x6n9690",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Landesamt für Geologie\""
+    },
+    {
+      "displayName": "Landesamt für Kultur und Denkmalpflege Mecklenburg-Vorpommern",
+      "openalexId": "I4210096736",
+      "ror": "https://ror.org/00v1nkq94",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Landesbibliothekszentrum Rheinland Pfalz"
+    },
+    {
+      "displayName": "Landschaftsverband Westfalen-Lippe",
+      "openalexId": "I4210130751",
+      "ror": "https://ror.org/03cdgfs84",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Forschungsinstitut für Molekulare Pharmakologie",
+      "openalexId": "I4210099563",
+      "ror": "https://ror.org/010s54n03",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut DSMZ - Deutsche Sammlung von Mikroorganismen und Zellkulturen GmbH",
+      "openalexId": "I7935750",
+      "ror": "https://ror.org/02tyer376",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Agrarentwicklung in Transformationsökonomien",
+      "openalexId": "I4210130544",
+      "ror": "https://ror.org/03hkr1v69",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Agrartechnik und Bioökonomie (ATB)",
+      "openalexId": "I4210146027",
+      "ror": "https://ror.org/04d62a771",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Agrartechnik\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Alternsforschung - Fritz-Lipmann-Institut (FLI)",
+      "openalexId": "I4210127789",
+      "ror": "https://ror.org/039a53269",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Analytische Wissenschaften (ISAS)",
+      "openalexId": "I4210121365",
+      "ror": "https://ror.org/02jhqqg57",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Angewandte Geophysik",
+      "openalexId": "I4210150831",
+      "ror": "https://ror.org/05txczf44",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Arbeitsforschung (IfADo)",
+      "openalexId": "I4210166399",
+      "ror": "https://ror.org/05cj29x94",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Arbeitsforschung\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Astrophysik Potsdam",
+      "openalexId": "I2799713863",
+      "ror": "https://ror.org/03mrbr458",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Atmosphärenphysik an der Universität Rostock"
+    },
+    {
+      "displayName": "Leibniz-Institut für Bildungsverläufe",
+      "openalexId": "I4210148174",
+      "ror": "https://ror.org/04c14rw28",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik",
+      "openalexId": "I4210085968",
+      "ror": "https://ror.org/008n8dd57",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für die Pädagogik der Naturwissenschaften\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Europäische Geschichte Mainz (IEG)",
+      "openalexId": "I2802135426",
+      "ror": "https://ror.org/059dyrr28",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Festkörper- und Werkstoffforschung Dresden",
+      "openalexId": "I3018417779",
+      "ror": "https://ror.org/04zb59n70",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Festkörper-\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Finanzmarktforschung (SAFE)",
+      "openalexId": "I4210163226",
+      "ror": "https://ror.org/05wxywg93",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Gewässerökologie und Binnenfischerei",
+      "openalexId": "I4210116314",
+      "ror": "https://ror.org/01nftxb06",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Globale und Regionale Studien (GIGA)",
+      "openalexId": "I167994656",
+      "ror": "https://ror.org/00681ts17",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Immuntherapie (LIT)",
+      "openalexId": "I4387153341",
+      "ror": "https://ror.org/00xn1pr13",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Immuntherapie\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Katalyse - Rostock (LIKAT)",
+      "openalexId": "I4210114429",
+      "ror": "https://ror.org/029hg0311",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Katalyse - Rostock\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Kristallzüchtung (IKZ)",
+      "openalexId": "I4210127041",
+      "ror": "https://ror.org/037p86664",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Länderkunde (IfL)",
+      "openalexId": "I4210136838",
+      "ror": "https://ror.org/02wt6e634",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Länderkunde\""
+    },
+    {
+      "displayName": "Leibniz-Institut fur Lebensmittel-Systembiologie an der Technischen Universitat Munchen",
+      "openalexId": "I4210144923",
+      "ror": "https://ror.org/04sy7nb49",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Neue Materialien (INM)",
+      "openalexId": "I4210091344",
+      "ror": "https://ror.org/00g656d67",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Neue Materialien\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Neurobiologie",
+      "openalexId": "I96578850",
+      "ror": "https://ror.org/01zwmgk08",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Oberflächenmodifizierung (IOM)",
+      "openalexId": "I4210156779",
+      "ror": "https://ror.org/04vx4mk32",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Oberflächenmodifizierung\""
+    },
+    {
+      "displayName": "Leibniz-Institut für ökologische Raumentwicklung e.V."
+    },
+    {
+      "displayName": "Leibniz-Institut für Ost- und Südosteuropaforschung",
+      "openalexId": "I4210131093",
+      "ror": "https://ror.org/039s64n79",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Ost-\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Ostseeforschung Warnemünde (IOW)",
+      "openalexId": "I2800614204",
+      "ror": "https://ror.org/03xh9nq73",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Pflanzenbiochemie",
+      "openalexId": "I4210110463",
+      "ror": "https://ror.org/01mzk5576",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung",
+      "openalexId": "I4210127902",
+      "ror": "https://ror.org/02skbsp27",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Polymerforschung Dresden (IPF)",
+      "openalexId": "I4210111834",
+      "ror": "https://ror.org/01tspta37",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Polymerforschung Dresden\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Präventionsforschung und Epidemiologie",
+      "openalexId": "I4210113759",
+      "ror": "https://ror.org/02c22vc57",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Präventionsforschung\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Raumbezogene Sozialforschung (IRS)",
+      "openalexId": "I4210117494",
+      "ror": "https://ror.org/01rkqb281",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut für Raumbezogene Sozialforschung\""
+    },
+    {
+      "displayName": "Leibniz-Institut für Resilienzforschung (LIR) gGmbH"
+    },
+    {
+      "displayName": "Leibniz-Institut für Sozialwissenschaften (GESIS)",
+      "openalexId": "I4210101898",
+      "ror": "https://ror.org/018afyw53",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Troposphärenforschung",
+      "openalexId": "I4210117062",
+      "ror": "https://ror.org/03a5xsc56",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Virologie",
+      "openalexId": "I137251492",
+      "ror": "https://ror.org/02r2q1d96",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut für Werkstofforientierte Technologien - IWT",
+      "openalexId": "I4210112376",
+      "ror": "https://ror.org/01xc6bj88",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Wirtschaftsforschung",
+      "openalexId": "I1339895191",
+      "ror": "https://ror.org/02pse8162",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Wissensmedien",
+      "openalexId": "I4210136238",
+      "ror": "https://ror.org/03hv28176",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leibniz-Institut für Zoo- und Wildtierforschung",
+      "openalexId": "I4210154298",
+      "ror": "https://ror.org/05nywn832",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Institut Gemüse- und Zierpflanzenbau Großbeeren (IGZ)",
+      "openalexId": "I4210107727",
+      "ror": "https://ror.org/01a62v145",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Institut Gemüse-\""
+    },
+    {
+      "displayName": "Leibniz-Zentrum Allgemeine Sprachwissenschaft (ZAS)",
+      "openalexId": "I4210141454",
+      "ror": "https://ror.org/03wz9xk91",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Leibniz-Zentrum für Agrarlandschaftsforschung (ZALF) e.V."
+    },
+    {
+      "displayName": "Leibniz-Zentrum für Informatik (LZI) - Schloss Dagstuhl",
+      "openalexId": "I2799853480",
+      "ror": "https://ror.org/00k4h2615",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Leibniz-Zentrum für Informatik - Schloss Dagstuhl\""
+    },
+    {
+      "displayName": "Leibniz-Zentrum fur Marine Tropenforschung (ZMT) GmbH",
+      "openalexId": "I2799883060",
+      "ror": "https://ror.org/019w00969",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Leipzig Graduate School of Management (HHL)",
+      "openalexId": "I27963644",
+      "ror": "https://ror.org/00vjd4k74",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Leuphana Universität Lüneburg",
+      "openalexId": "I113456305",
+      "ror": "https://ror.org/02w2y2t16",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Manfred Donike Institut fur Dopinganalytik"
+    },
+    {
+      "displayName": "Martin-Luther-Universität Halle-Wittenberg",
+      "openalexId": "I4405291392",
+      "ror": "https://ror.org/03vzk6269",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Materialforschungs- und -prüfanstalt an der Bauhaus-Universität Weimar"
+    },
+    {
+      "displayName": "Mathematisches Forschungsinstitut Oberwolfach",
+      "openalexId": "I2802549531",
+      "ror": "https://ror.org/001zbj766",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Max Planck Innovation",
+      "openalexId": "I4210086037",
+      "ror": "https://ror.org/00d0v0049",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Max Rubner-Institut (MRI)",
+      "openalexId": "I4210147723",
+      "ror": "https://ror.org/045gmmg53",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Max Rubner-Institut\""
+    },
+    {
+      "displayName": "Max Weber Stiftung",
+      "openalexId": "I4210114638",
+      "ror": "https://ror.org/02esxtn62",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Max-Born-Institut für Nichtlineare Optik und Kurzzeitspektroskopie",
+      "openalexId": "I4210135798",
+      "ror": "https://ror.org/03jbf6q27",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Max-Delbrück-Centrum für Molekulare Medizin (MDC)",
+      "openalexId": "I205582932",
+      "ror": "https://ror.org/04p5ggc03",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Max-Planck-Gesellschaft",
+      "openalexId": "I2800875726",
+      "ror": "https://ror.org/03k9qs827",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Max-Planck-Institut für Eisenforschung GmbH",
+      "openalexId": "I4210106926",
+      "ror": "https://ror.org/01ngpvg12",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Max-Planck-Institut für Kohlenforschung (Stiftung privaten Rechts)",
+      "openalexId": "I4210090782",
+      "ror": "https://ror.org/00a7vgh58",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Medical School Berlin (MSB)",
+      "openalexId": "I4210091434",
+      "ror": "https://ror.org/001vjqx13",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Medical School Hamburg (MSH)",
+      "openalexId": "I4210088462",
+      "ror": "https://ror.org/006thab72",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Medizinische Fakultät Heidelberg der Universität Heidelberg"
+    },
+    {
+      "displayName": "Medizinische Hochschule Brandenburg CAMPUS"
+    },
+    {
+      "displayName": "Medizinische Hochschule Hannover",
+      "openalexId": "I34809795",
+      "ror": "https://ror.org/00f2yqf98",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Medizinische Universität Lausitz - Carl Thiem",
+      "openalexId": "I4210143701",
+      "ror": "https://ror.org/044fhy270",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Moses Mendelssohn Zentrum für europäisch-jüdische Studien e.V."
+    },
+    {
+      "displayName": "Mühlenkreiskliniken"
+    },
+    {
+      "displayName": "Museum für Naturkunde (MfN)",
+      "openalexId": "I1313606977",
+      "ror": "https://ror.org/052d1a351",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "searched as \"Museum für Naturkunde\""
+    },
+    {
+      "displayName": "Netzwerk - Digitales Grunderzentrum GmbH"
+    },
+    {
+      "displayName": "Niedersächsische Staats- und Universitätsbibliothek",
+      "openalexId": "I4387154063",
+      "ror": "https://ror.org/05745n787",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nordakademie",
+      "openalexId": "I4210088491",
+      "ror": "https://ror.org/003r76697",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nordwestdeutsche Forstliche Versuchsanstalt",
+      "openalexId": "I4210143040",
+      "ror": "https://ror.org/03hpxd290",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ostbayerische Technische Hochschule (OTH) Amberg-Weiden",
+      "openalexId": "I4210091978",
+      "ror": "https://ror.org/00gm0aw40",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Ostbayerische Technische Hochschule Amberg-Weiden\""
+    },
+    {
+      "displayName": "Ostbayerische Technische Hochschule Regensburg",
+      "openalexId": "I120163777",
+      "ror": "https://ror.org/04b9vrm74",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ostfalia Hochschule für angewandte Wissenschaften - Hochschule Braunschweig/Wolfenbüttel",
+      "openalexId": "I2799859273",
+      "ror": "https://ror.org/01bk10867",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Otto Beisheim School of Management",
+      "openalexId": "I84340266",
+      "ror": "https://ror.org/01yhahq71",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Otto-Friedrich-Universität Bamberg",
+      "openalexId": "I94626330",
+      "ror": "https://ror.org/01c1w6d29",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Otto-von-Guericke-Universität Magdeburg",
+      "openalexId": "I95793202",
+      "ror": "https://ror.org/00ggpsq73",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Pädagogische Hochschule Freiburg",
+      "openalexId": "I4210122148",
+      "ror": "https://ror.org/02rtsfd15",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Pädagogische Hochschule Heidelberg",
+      "openalexId": "I4210086570",
+      "ror": "https://ror.org/0044w3h23",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Pädagogische Hochschule Karlsruhe",
+      "openalexId": "I4210119349",
+      "ror": "https://ror.org/01t1kq612",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Pädagogische Hochschule Ludwigsburg",
+      "openalexId": "I32592955",
+      "ror": "https://ror.org/02j0n6s98",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Pädagogische Hochschule Schwäbisch Gmünd",
+      "openalexId": "I4210130087",
+      "ror": "https://ror.org/02g2sh456",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Pädagogische Hochschule Weingarten",
+      "openalexId": "I4210126364",
+      "ror": "https://ror.org/031eq5e98",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Paul-Drude-Institut für Festkörperelektronik (PDI)",
+      "openalexId": "I4210116306",
+      "ror": "https://ror.org/01mk1hj86",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Paul-Ehrlich-Institut - Bundesinstitut für Impfstoffe und biomedizinische Arzneimittel",
+      "openalexId": "I884002606",
+      "ror": "https://ror.org/00yssnc44",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Peace Research Institute Frankfurt – Leibniz-Institut für Friedens- und Konfliktforschung (PRIF)",
+      "openalexId": "I151147792",
+      "ror": "https://ror.org/021k10z87",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Peace Research Institute Frankfurt – Leibniz-Institut für Friedens- und Konfliktforschung\""
+    },
+    {
+      "displayName": "PFH – Private Hochschule Göttingen",
+      "openalexId": "I4210109289",
+      "ror": "https://ror.org/01we8bn75",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Philosophisch Theologische Hochschule Vallendar",
+      "openalexId": "I4210129681",
+      "ror": "https://ror.org/036smcz74",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Physikalisch-Technische Bundesanstalt",
+      "openalexId": "I1285933455",
+      "ror": "https://ror.org/05r3f7h03",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Potsdam-Institut fur Klimafolgenforschung (PIK) e V",
+      "openalexId": "I60200437",
+      "ror": "https://ror.org/03e8s1d88",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Private Universität Witten/Herdecke"
+    },
+    {
+      "displayName": "Provadis School of International Management and Technology",
+      "openalexId": "I4210102035",
+      "ror": "https://ror.org/01gm0md04",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Quadriga Hochschule Berlin GmbH"
+    },
+    {
+      "displayName": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+      "openalexId": "I135140700",
+      "ror": "https://ror.org/041nas322",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Rheinische Hochschule Köln gGmbH"
+    },
+    {
+      "displayName": "Rheinland-Pfalzische Technische Universitat Kaiserslautern-Landau",
+      "openalexId": "I4387152675",
+      "ror": "https://ror.org/01qrts582",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Robert Koch-Institut",
+      "openalexId": "I24359323",
+      "ror": "https://ror.org/01k5qnb77",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Römisch-Germanisches Zentralmuseum (RGZM)",
+      "openalexId": "I3178478377",
+      "ror": "https://ror.org/0483qx226",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "searched as \"Römisch-Germanisches Zentralmuseum\""
+    },
+    {
+      "displayName": "Ruprecht-Karls-Universität Heidelberg",
+      "openalexId": "I223822909",
+      "ror": "https://ror.org/038t36y30",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "RWTH Aachen",
+      "openalexId": "I887968799",
+      "ror": "https://ror.org/04xfq0f34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden",
+      "openalexId": "I3132420320",
+      "ror": "https://ror.org/03wf51b65",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Senckenberg Gesellschaft für Naturforschung (SGN)",
+      "openalexId": "I2802697327",
+      "ror": "https://ror.org/00xmqmx64",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "SRH FernHochschule Riedlingen",
+      "openalexId": "I4210157833",
+      "ror": "https://ror.org/05ygfpx91",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "SRH Hochschule Berlin",
+      "openalexId": "I249157770",
+      "ror": "https://ror.org/01prjcc04",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "SRH Hochschule für Gesundheit Gera",
+      "openalexId": "I4210114296",
+      "ror": "https://ror.org/026kenw55",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "SRH Hochschule Heidelberg",
+      "openalexId": "I4210091948",
+      "ror": "https://ror.org/00g07sz63",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "SRH Hochschule Nordrhein-Westfalen, Hamm"
+    },
+    {
+      "displayName": "St. Elisabeth Gruppe GmbH"
+    },
+    {
+      "displayName": "Staatliches Museum für Naturkunde Stuttgart (SMNS)",
+      "openalexId": "I2799483237",
+      "ror": "https://ror.org/05k35b119",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "searched as \"Staatliches Museum für Naturkunde Stuttgart\""
+    },
+    {
+      "displayName": "Staats- und Universitätsbibliothek Bremen",
+      "openalexId": "I4210141311",
+      "ror": "https://ror.org/04cwb1p56",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Staats- und Universitätsbibliothek Hamburg – Carl von Ossietzky",
+      "openalexId": "I4210101368",
+      "ror": "https://ror.org/00pwcvj19",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Staatsbibliothek zu Berlin (SBB)",
+      "openalexId": "I2802918869",
+      "ror": "https://ror.org/02ysgg478",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "searched as \"Staatsbibliothek zu Berlin\""
+    },
+    {
+      "displayName": "Stadt und Landesbibliothek Dortmund",
+      "openalexId": "I4210126671",
+      "ror": "https://ror.org/03hxbk195",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "searched as \"Stadt\""
+    },
+    {
+      "displayName": "Statistisches Bundesamt",
+      "openalexId": "I1290190913",
+      "ror": "https://ror.org/01kratx56",
+      "countryCode": "DE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Stiftung für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)",
+      "openalexId": "I3132465597",
+      "ror": "https://ror.org/02qz3vm75",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"IQWiG\""
+    },
+    {
+      "displayName": "Stiftung Leibniz-Institut zur Analyse des Biodiversitätswandels"
+    },
+    {
+      "displayName": "Stiftung Tierärztliche Hochschule Hannover",
+      "openalexId": "I189991",
+      "ror": "https://ror.org/015qjqf64",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Stiftung Wissenschaft und Politik (SWP)",
+      "openalexId": "I11074976",
+      "ror": "https://ror.org/05frkc804",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Stiftung Wissenschaft und Politik\""
+    },
+    {
+      "displayName": "Technische Hochschule Aschaffenburg",
+      "openalexId": "I4210158205",
+      "ror": "https://ror.org/04sms9203",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Augsburg",
+      "openalexId": "I142270456",
+      "ror": "https://ror.org/016604a03",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technische Hochschule Bingen",
+      "openalexId": "I143910747",
+      "ror": "https://ror.org/01pxkj057",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Brandenburg",
+      "openalexId": "I4210146756",
+      "ror": "https://ror.org/04qj3gf68",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Deggendorf",
+      "openalexId": "I83041830",
+      "ror": "https://ror.org/02kw5st29",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Georg Agricola",
+      "openalexId": "I4210126259",
+      "ror": "https://ror.org/033jd5r25",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Ingolstadt",
+      "openalexId": "I4210106192",
+      "ror": "https://ror.org/02bxzcy64",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Köln",
+      "openalexId": "I102520234",
+      "ror": "https://ror.org/014nnvj65",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Lübeck",
+      "openalexId": "I4210127057",
+      "ror": "https://ror.org/032xqbj11",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Mittelhessen",
+      "openalexId": "I45155027",
+      "ror": "https://ror.org/02qdc9985",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Nürnberg",
+      "openalexId": "I4210100612",
+      "ror": "https://ror.org/00nggaz43",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Ostwestfalen-Lippe",
+      "openalexId": "I5209920",
+      "ror": "https://ror.org/04eka8j06",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Rosenheim",
+      "openalexId": "I4210142109",
+      "ror": "https://ror.org/03hbmgt12",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Hochschule Wildau",
+      "openalexId": "I38517508",
+      "ror": "https://ror.org/00k62pe27",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technische Hochschule Würzburg-Schweinfurt",
+      "openalexId": "I3130074995",
+      "ror": "https://ror.org/01k5h5v15",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Informationsbibliothek (TIB)",
+      "openalexId": "I2802635041",
+      "ror": "https://ror.org/04aj4c181",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Technische Universität Bergakademie Freiberg",
+      "openalexId": "I61893789",
+      "ror": "https://ror.org/031vc2293",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Universität Berlin",
+      "openalexId": "I4577782",
+      "ror": "https://ror.org/03v4gjf40",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technische Universität Braunschweig",
+      "openalexId": "I94509681",
+      "ror": "https://ror.org/010nsgg66",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technische Universität Chemnitz",
+      "openalexId": "I2610724",
+      "ror": "https://ror.org/00a208s56",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Universität Clausthal",
+      "openalexId": "I43980791",
+      "ror": "https://ror.org/04qb8nc58",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technische Universität Darmstadt",
+      "openalexId": "I31512782",
+      "ror": "https://ror.org/05n911h24",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Universität Dortmund",
+      "openalexId": "I200332995",
+      "ror": "https://ror.org/01k97gp34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Universität Dresden",
+      "openalexId": "I78650965",
+      "ror": "https://ror.org/042aqky30",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technische Universität Hamburg (TUHH)",
+      "openalexId": "I884043246",
+      "ror": "https://ror.org/04bs1pb34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Technische Universität Ilmenau",
+      "openalexId": "I119449181",
+      "ror": "https://ror.org/01weqhp73",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Universität München",
+      "openalexId": "I62916508",
+      "ror": "https://ror.org/02kkvpp62",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technische Universität Nürnberg",
+      "openalexId": "I4387153582",
+      "ror": "https://ror.org/02sv65x64",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technologie- und Forderzentrum im Kompetenzzentrum fur Nachwachsende Rohstoffe",
+      "openalexId": "I4210096723",
+      "ror": "https://ror.org/00ygfxx68",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The Sino-German Center for Research Promotion in Beijing"
+    },
+    {
+      "displayName": "TRON – Translationale Onkologie an der Universitätsmedizin der Johannes Gutenberg-Universität Mainz gemeinnützige GmbH",
+      "openalexId": "I4210149035",
+      "ror": "https://ror.org/04sz26p89",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "TWINCORE, Zentrum für Experimentelle und Klinische Infektionsforschung GmbH",
+      "openalexId": "I4210151865",
+      "ror": "https://ror.org/04bya8j72",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Universität Augsburg",
+      "openalexId": "I4405288916",
+      "ror": "https://ror.org/017mc8771",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Bayreuth",
+      "openalexId": "I54009628",
+      "ror": "https://ror.org/0234wmv40",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Bielefeld",
+      "openalexId": "I20121455",
+      "ror": "https://ror.org/02hpadn98",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Bochum",
+      "openalexId": "I904495901",
+      "ror": "https://ror.org/04tsk2644",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Universität Bremen",
+      "openalexId": "I180437899",
+      "ror": "https://ror.org/04ers2y35",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität der Bundeswehr München",
+      "openalexId": "I40527276",
+      "ror": "https://ror.org/05kkv3f82",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität des Saarlandes",
+      "openalexId": "I91712215",
+      "ror": "https://ror.org/01jdpyv68",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Duisburg-Essen",
+      "openalexId": "I62318514",
+      "ror": "https://ror.org/04mz5ra38",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Erfurt",
+      "openalexId": "I20431382",
+      "ror": "https://ror.org/03606hw36",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Flensburg",
+      "openalexId": "I200252411",
+      "ror": "https://ror.org/046e0mt33",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität für Wirtschaft und Recht (EBS)",
+      "openalexId": "I4405287926",
+      "ror": "https://ror.org/007hh2a48",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "searched as \"Universität für Wirtschaft\""
+    },
+    {
+      "displayName": "Universität Greifswald",
+      "openalexId": "I36522303",
+      "ror": "https://ror.org/00r1edq15",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Hamburg",
+      "openalexId": "I159176309",
+      "ror": "https://ror.org/00g30e956",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Heidelberg, Medizinische Fakultät Mannheim",
+      "openalexId": "I4387153978",
+      "ror": "https://ror.org/02m1z0a87",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Hildesheim",
+      "openalexId": "I155765044",
+      "ror": "https://ror.org/02f9det96",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Hohenheim",
+      "openalexId": "I110079840",
+      "ror": "https://ror.org/00b1c9541",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Kassel",
+      "openalexId": "I106157433",
+      "ror": "https://ror.org/04zc7p361",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Koblenz",
+      "openalexId": "I4387153937",
+      "ror": "https://ror.org/0433e6t24",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Köln",
+      "openalexId": "I4405293128",
+      "ror": "https://ror.org/05rzewa70",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Konstanz",
+      "openalexId": "I189712700",
+      "ror": "https://ror.org/0546hnb39",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Leipzig",
+      "openalexId": "I4405292727",
+      "ror": "https://ror.org/05b78qt24",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Mannheim",
+      "openalexId": "I177802217",
+      "ror": "https://ror.org/031bsb921",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Marburg",
+      "openalexId": "I4405290120",
+      "ror": "https://ror.org/02gbzd160",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität München (LMU)",
+      "openalexId": "I8204097",
+      "ror": "https://ror.org/05591te55",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Universität München\""
+    },
+    {
+      "displayName": "Universität Münster",
+      "openalexId": "I22465464",
+      "ror": "https://ror.org/00pd74e08",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Osnabrück",
+      "openalexId": "I170658231",
+      "ror": "https://ror.org/04qmmjx98",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Paderborn",
+      "openalexId": "I206945453",
+      "ror": "https://ror.org/058kzsd48",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Passau",
+      "openalexId": "I4405291442",
+      "ror": "https://ror.org/03xnmnx41",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universität Potsdam",
+      "openalexId": "I176453806",
+      "ror": "https://ror.org/03bnmw459",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Regensburg",
+      "openalexId": "I60668342",
+      "ror": "https://ror.org/01eezs655",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Rostock",
+      "openalexId": "I4665924",
+      "ror": "https://ror.org/03zdwsf69",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Siegen",
+      "openalexId": "I206895457",
+      "ror": "https://ror.org/02azyry73",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Stuttgart",
+      "openalexId": "I100066346",
+      "ror": "https://ror.org/04vnq7t77",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Trier",
+      "openalexId": "I89864525",
+      "ror": "https://ror.org/02778hg05",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Ulm",
+      "openalexId": "I196349391",
+      "ror": "https://ror.org/032000t02",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität Vechta",
+      "openalexId": "I167277809",
+      "ror": "https://ror.org/045y6d111",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universität zu Lübeck",
+      "openalexId": "I9341345",
+      "ror": "https://ror.org/00t3r8h32",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsgesellschaft Potsdam e.V."
+    },
+    {
+      "displayName": "Universitatsklinikum Augsburg",
+      "openalexId": "I2802007660",
+      "ror": "https://ror.org/03b0k9c14",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Bonn",
+      "openalexId": "I2799391451",
+      "ror": "https://ror.org/01xnwqx93",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Carl Gustav Carus Dresden",
+      "openalexId": "I4210162051",
+      "ror": "https://ror.org/04za5zm41",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitatsklinikum des Saarlandes und Medizinische Fakultat der Universitat des Saarlandes",
+      "openalexId": "I91712215",
+      "ror": "https://ror.org/01jdpyv68",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Universitätsklinikum Düsseldorf",
+      "openalexId": "I4210089242",
+      "ror": "https://ror.org/006k2kk72",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Erlangen",
+      "openalexId": "I4210088053",
+      "ror": "https://ror.org/0030f2a11",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Essen",
+      "openalexId": "I4210119759",
+      "ror": "https://ror.org/02na8dn90",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Frankfurt",
+      "openalexId": "I4210132578",
+      "ror": "https://ror.org/03f6n9m15",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitatsklinikum Freiburg",
+      "openalexId": "I2801240073",
+      "ror": "https://ror.org/03vzbgh69",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Halle (Saale), AöR"
+    },
+    {
+      "displayName": "Universitätsklinikum Hamburg-Eppendorf (UKE)",
+      "openalexId": "I4210108711",
+      "ror": "https://ror.org/01zgy1s35",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "searched as \"Universitätsklinikum Hamburg-Eppendorf\""
+    },
+    {
+      "displayName": "Universitätsklinikum Heidelberg",
+      "openalexId": "I2802164966",
+      "ror": "https://ror.org/013czdx64",
+      "countryCode": "DE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Universitatsklinikum Jena",
+      "openalexId": "I4210134900",
+      "ror": "https://ror.org/035rzkx15",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH"
+    },
+    {
+      "displayName": "Universitätsklinikum Köln",
+      "openalexId": "I4210153755",
+      "ror": "https://ror.org/05mxhda18",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Leipzig",
+      "openalexId": "I4210125843",
+      "ror": "https://ror.org/028hv5492",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitatsklinikum Magdeburg",
+      "openalexId": "I4210138551",
+      "ror": "https://ror.org/03m04df46",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Münster",
+      "openalexId": "I4210103666",
+      "ror": "https://ror.org/01856cw59",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Regensburg",
+      "openalexId": "I4210121281",
+      "ror": "https://ror.org/02zmrd443",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum RWTH Aachen",
+      "openalexId": "I887968799",
+      "ror": "https://ror.org/04xfq0f34",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Universitätsklinikum Schleswig-Holstein - Campus Kiel -"
+    },
+    {
+      "displayName": "Universitätsklinikum Schleswig-Holstein Campus Lübeck"
+    },
+    {
+      "displayName": "Universitätsklinikum Tübingen",
+      "openalexId": "I4210094118",
+      "ror": "https://ror.org/00pjgxh97",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Ulm",
+      "openalexId": "I4210155144",
+      "ror": "https://ror.org/05emabm63",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsklinikum Würzburg",
+      "openalexId": "I4210126310",
+      "ror": "https://ror.org/03pvr2g57",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsmedizin der Johannes Gutenberg-Universität Mainz",
+      "openalexId": "I4210149035",
+      "ror": "https://ror.org/04sz26p89",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsmedizin Greifswald",
+      "openalexId": "I2799318839",
+      "ror": "https://ror.org/025vngs54",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Universitätsmedizin Rostock",
+      "openalexId": "I4210136182",
+      "ror": "https://ror.org/04dm1cm79",
+      "countryCode": "DE",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "v. Bodelschwinghsche Stiftungen Bethel",
+      "openalexId": "I4210100034",
+      "ror": "https://ror.org/01amarv06",
+      "countryCode": "DE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Verein Weiterqualifizierung im Bildungsbereich (wiB) e.V."
+    },
+    {
+      "displayName": "VICTORIA | Internationale Hochschule / Internationale Hochschule für Wirtschaft, Technik und Kultur gGmbH",
+      "openalexId": "I212119943",
+      "ror": "https://ror.org/04s5mat29",
+      "countryCode": "CA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"VICTORIA | Internationale Hochschule\""
+    },
+    {
+      "displayName": "Weierstraß-Institut für Angewandte Analysis und Stochastik",
+      "openalexId": "I4210092021",
+      "ror": "https://ror.org/00h1x4t21",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Weizenbaum-Institut e.V.",
+      "openalexId": "I4210117750",
+      "ror": "https://ror.org/023kksk09",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Westfälische Hochschule Gelsenkirchen Bocholt Recklinghausen"
+    },
+    {
+      "displayName": "Westsächsische Hochschule Zwickau",
+      "openalexId": "I4210150056",
+      "ror": "https://ror.org/04ms51788",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "WINGS - Wismar International Graduation Services GmbH"
+    },
+    {
+      "displayName": "Wissenschaftskolleg zu Berlin eV"
+    },
+    {
+      "displayName": "Wissenschaftszentrum Berlin für Sozialforschung",
+      "openalexId": "I2801702882",
+      "ror": "https://ror.org/03k0z2z93",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Wuppertal Institut für Klima, Umwelt, Energie",
+      "openalexId": "I20696738",
+      "ror": "https://ror.org/01spy4t79",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Zacharias Frankel College gGmbH"
+    },
+    {
+      "displayName": "ZBW - Leibniz-Informationszentrum Wirtschaft",
+      "openalexId": "I2800024560",
+      "ror": "https://ror.org/03a96gc12",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Zentrum für angewandte Forschung und Technologie e.V. (ZAFT e.V.)",
+      "openalexId": "I4405289205",
+      "ror": "https://ror.org/01hc8qq74",
+      "countryCode": "DE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "searched as \"Zentrum für angewandte Forschung und Technologie e.V.\""
+    },
+    {
+      "displayName": "Zentrum für Forschung, Weiterbildung und Beratung an der EHS Dresden gGmbH",
+      "openalexId": "I2799630756",
+      "ror": "https://ror.org/005xmsp39",
+      "countryCode": "DE",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 55)"
+    },
+    {
+      "displayName": "Zentrum für Wissenstransfer gemeinnützige GmbH der Pädagogischen Hochschule Schwäbisch Gmünd GmbH"
+    },
+    {
+      "displayName": "Zeppelin Universität",
+      "openalexId": "I161104310",
+      "ror": "https://ror.org/05tbp1g38",
+      "countryCode": "DE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "ZEW – Leibniz-Zentrum für Europäische Wirtschaftsforschung Mannheim"
+    },
+    {
+      "displayName": "Zoologische Staatssammlung Munchen",
+      "openalexId": "I4210140534",
+      "ror": "https://ror.org/04rekk491",
+      "countryCode": "DE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

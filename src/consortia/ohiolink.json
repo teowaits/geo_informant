@@ -1,0 +1,660 @@
+{
+  "id": "ohiolink",
+  "displayName": "OhioLINK",
+  "countryHint": "US",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Antioch College",
+      "openalexId": "I99871819",
+      "ror": "https://ror.org/00bmb8a49",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Antioch University",
+      "openalexId": "I300131239",
+      "ror": "https://ror.org/03ekzka28",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ashland University",
+      "openalexId": "I195875291",
+      "ror": "https://ror.org/05c5js686",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Baldwin Wallace University",
+      "openalexId": "I115364640",
+      "ror": "https://ror.org/001ghdf98",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Belmont College",
+      "ror": "https://ror.org/051v7cd19",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Bluffton University",
+      "openalexId": "I172982978",
+      "ror": "https://ror.org/05pacqm37",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Bowling Green State University",
+      "openalexId": "I157417397",
+      "ror": "https://ror.org/00ay7va13",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Capital University",
+      "openalexId": "I139787848",
+      "ror": "https://ror.org/00jy9e726",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Case Western Reserve University",
+      "ror": "https://ror.org/051fd9666",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Cedarville University",
+      "ror": "https://ror.org/01t28d595",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Central Ohio Technical College",
+      "ror": "https://ror.org/03gbfvb23",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Central State University",
+      "ror": "https://ror.org/03xhrps63",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Cincinnati State Technical and Community College",
+      "ror": "https://ror.org/01g5qva43",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Clark State Community College",
+      "ror": "https://ror.org/02k16sh85",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Cleveland Clinic Alumni Library",
+      "openalexId": "I1316902750",
+      "ror": "https://ror.org/03xjacd83",
+      "countryCode": "US",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Cleveland State University",
+      "openalexId": "I102607778",
+      "ror": "https://ror.org/002tx1f22",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Columbus State Community College",
+      "openalexId": "I15680801",
+      "ror": "https://ror.org/02s8rep32",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Cuyahoga Community College",
+      "openalexId": "I192106408",
+      "ror": "https://ror.org/01sgx5h42",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Defiance College",
+      "ror": "https://ror.org/04s04em45",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Denison University",
+      "ror": "https://ror.org/05pqx1c24",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Edison Community College",
+      "openalexId": "I861736053",
+      "ror": "https://ror.org/0182rkr07",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Franciscan University of Steubenville",
+      "ror": "https://ror.org/00sfnf466",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Franklin University",
+      "openalexId": "I53236636",
+      "ror": "https://ror.org/00a3sq030",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Heidelberg University",
+      "openalexId": "I85384741",
+      "ror": "https://ror.org/04rcqnp59",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hiram College",
+      "ror": "https://ror.org/02bz74262",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Hocking College",
+      "openalexId": "I2800662569",
+      "ror": "https://ror.org/01tpw6659",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "James A Rhodes State College",
+      "openalexId": "I2800547444",
+      "ror": "https://ror.org/03a9d3647",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "John Carroll University",
+      "openalexId": "I183716014",
+      "ror": "https://ror.org/001gmya32",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kent State University",
+      "openalexId": "I149910238",
+      "ror": "https://ror.org/049pfb863",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kenyon College",
+      "openalexId": "I166972335",
+      "ror": "https://ror.org/04ckqgs57",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Lakeland Community College",
+      "openalexId": "I74859420",
+      "ror": "https://ror.org/023ag6d08",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Lorain County Community College",
+      "ror": "https://ror.org/035aej353",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Lourdes University",
+      "openalexId": "I78798822",
+      "ror": "https://ror.org/041dv9q58",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Malone University",
+      "ror": "https://ror.org/04ar4g412",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Marietta College",
+      "openalexId": "I81726945",
+      "ror": "https://ror.org/03apb0g70",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Marion Technical College",
+      "openalexId": "I2802678928",
+      "ror": "https://ror.org/05rmmzm29",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Mercy College of Ohio",
+      "ror": "https://ror.org/019pkg396",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Methodist Theological School in Ohio",
+      "openalexId": "I93313501",
+      "ror": "https://ror.org/05c5nrc66",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Miami University, Ohio",
+      "openalexId": "I83328450",
+      "ror": "https://ror.org/05nbqxr67",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Mount Saint Joseph University",
+      "openalexId": "I184679254",
+      "ror": "https://ror.org/044fxjq88",
+      "countryCode": "LB",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Mount Vernon Nazarene University",
+      "openalexId": "I148540549",
+      "ror": "https://ror.org/01jtsd542",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Muskingum University",
+      "ror": "https://ror.org/046410650",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "North Central State College",
+      "openalexId": "I2801313472",
+      "ror": "https://ror.org/04b6b6f76",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Northeast Ohio Medical University",
+      "ror": "https://ror.org/04q9qf557",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Northwest State Community College",
+      "ror": "https://ror.org/05ecqm310",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Oberlin College and Conservatory",
+      "ror": "https://ror.org/05ac26z88",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Ohio Christian University",
+      "ror": "https://ror.org/02nv0qb16",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Ohio Dominican University",
+      "ror": "https://ror.org/00pmncr36",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Ohio Northern University",
+      "openalexId": "I150722199",
+      "ror": "https://ror.org/052963a64",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ohio University",
+      "ror": "https://ror.org/01jr3y717",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Ohio Wesleyan University",
+      "openalexId": "I81461992",
+      "ror": "https://ror.org/02qj9qr34",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Otterbein University",
+      "openalexId": "I197312921",
+      "ror": "https://ror.org/0384yev14",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Owens Community College",
+      "ror": "https://ror.org/04cx8ae47",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Shawnee State University",
+      "openalexId": "I197932274",
+      "ror": "https://ror.org/0095r2297",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sinclair Community College",
+      "openalexId": "I41918367",
+      "ror": "https://ror.org/00pczg388",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Southern State Community College",
+      "ror": "https://ror.org/02xaxz408",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Stark State College of Technology",
+      "ror": "https://ror.org/05q9ht188",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "State Library of Ohio",
+      "ror": "https://ror.org/03fwsh914",
+      "countryCode": "US",
+      "type": "archive",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Terra Community College",
+      "ror": "https://ror.org/03xr60403",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "The College of Wooster",
+      "openalexId": "I118746106",
+      "ror": "https://ror.org/029zqs055",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "The Ohio State University",
+      "openalexId": "I52357470",
+      "ror": "https://ror.org/00rs6vg23",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "The University of Toledo",
+      "openalexId": "I90871651",
+      "ror": "https://ror.org/01pbdzh19",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Tiffin University",
+      "openalexId": "I201393461",
+      "ror": "https://ror.org/05xevhk22",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Trinity Lutheran Seminary at Capital University",
+      "openalexId": "I139787848",
+      "ror": "https://ror.org/00jy9e726",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of Akron",
+      "openalexId": "I110152177",
+      "ror": "https://ror.org/02kyckx55",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Cincinnati",
+      "openalexId": "I63135867",
+      "ror": "https://ror.org/01e3m7079",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Dayton",
+      "ror": "https://ror.org/021v3qy27",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of Findlay",
+      "ror": "https://ror.org/03yemaq40",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "University of Mount Union",
+      "openalexId": "I106465526",
+      "ror": "https://ror.org/022xw8j65",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Rio Grande",
+      "openalexId": "I94328231",
+      "ror": "https://ror.org/02sghbs34",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ursuline College",
+      "ror": "https://ror.org/02fhmsd26",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Walsh University",
+      "openalexId": "I180539885",
+      "ror": "https://ror.org/003ammk23",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Washington State Community College",
+      "openalexId": "I2801935354",
+      "ror": "https://ror.org/03mbgzm57",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Wilmington College",
+      "openalexId": "I100754635",
+      "ror": "https://ror.org/01k08ez36",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Wittenberg University",
+      "openalexId": "I18860807",
+      "ror": "https://ror.org/04a23br85",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Wright State University",
+      "openalexId": "I19648265",
+      "ror": "https://ror.org/04qk6pt94",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Xavier University",
+      "ror": "https://ror.org/00f266q65",
+      "countryCode": "US",
+      "type": "education",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+    },
+    {
+      "displayName": "Youngstown State University",
+      "openalexId": "I161203489",
+      "ror": "https://ror.org/038zf2n28",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Zane State College",
+      "openalexId": "I2802195009",
+      "ror": "https://ror.org/01j9bf827",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

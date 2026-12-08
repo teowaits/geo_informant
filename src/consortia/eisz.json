@@ -1,0 +1,153 @@
+{
+  "id": "eisz",
+  "displayName": "EISZ (Electronic Information Service National Programme)",
+  "countryHint": "HU",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Biological Research Center (Szegedi Biológiai Kutatóközpont)",
+      "openalexId": "I2800351701",
+      "ror": "https://ror.org/016gb1631",
+      "countryCode": "HU",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Budapest University of Technology and Economics (Budapesti Műszaki és Gazdaságtudományi Egyetem)",
+      "openalexId": "I29770179",
+      "ror": "https://ror.org/02w42ss30",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre for Ecological Research (Ökológiai Kutatóközpont)",
+      "openalexId": "I4210134135",
+      "ror": "https://ror.org/04bhfmv97",
+      "countryCode": "HU",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre for Ecological Research\""
+    },
+    {
+      "displayName": "Centre for Energy Research (Energiatudományi Kutatóközpont)",
+      "openalexId": "I4210162307",
+      "ror": "https://ror.org/05wswj918",
+      "countryCode": "HU",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre for Energy Research\""
+    },
+    {
+      "displayName": "Eötvös Loránd University (Eötvös Loránd Tudományegyetem)",
+      "openalexId": "I106118109",
+      "ror": "https://ror.org/01jsq2704",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Hungarian University of Agriculture and Life Sciences (Magyar Agrár- és Élettudományok Egyeteme)",
+      "openalexId": "I1290523313",
+      "ror": "https://ror.org/01394d192",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Károli Gáspár University of the Reformed Church in Hungary",
+      "openalexId": "I3132075091",
+      "ror": "https://ror.org/03efbq855",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mathias Corvinus Collegium",
+      "openalexId": "I4387154800",
+      "ror": "https://ror.org/01vk3ab38",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Pázmány Péter Catholic University (Pázmány Péter Katolikus Egyetem)",
+      "openalexId": "I31882830",
+      "ror": "https://ror.org/05v9kya57",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Research Centre for Natural Sciences (Természettudományi Kutatóközpont)",
+      "openalexId": "I80251312",
+      "ror": "https://ror.org/03zwxja46",
+      "countryCode": "HU",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Semmelweis University (Semmelweis Egyetem)",
+      "openalexId": "I101202996",
+      "ror": "https://ror.org/01g9ty582",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Szechenyi Istvan Egyetem",
+      "openalexId": "I83579964",
+      "ror": "https://ror.org/04091f946",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Debrecen (Debreceni Egyetem)",
+      "openalexId": "I132735039",
+      "ror": "https://ror.org/02xf66n48",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of Pécs (Pécsi Tudományegyetem)",
+      "openalexId": "I79741316",
+      "ror": "https://ror.org/037b5pv06",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of Szeged (Szegedi Tudományegyetem)",
+      "openalexId": "I227486990",
+      "ror": "https://ror.org/01pnej532",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Veterinary Medicine (Állatorvostudományi Egyetem)",
+      "openalexId": "I4210136554",
+      "ror": "https://ror.org/03vayv672",
+      "countryCode": "HU",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

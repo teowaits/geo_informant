@@ -1,0 +1,1239 @@
+{
+  "id": "keris",
+  "displayName": "KERIS (Korea Education and Research Information Service)",
+  "countryHint": "KR",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Ajou University",
+      "openalexId": "I57664883",
+      "ror": "https://ror.org/03tzb2h73",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ajou University School of Medicine",
+      "openalexId": "I57664883",
+      "ror": "https://ror.org/03tzb2h73",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Catholic Kwandong University",
+      "openalexId": "I89079967",
+      "ror": "https://ror.org/05n486907",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Chonnam National University",
+      "openalexId": "I111277659",
+      "ror": "https://ror.org/05kzjxq56",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Chung Ang University – Da Vinci Campus",
+      "openalexId": "I67900169",
+      "ror": "https://ror.org/01r024a98",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Chung-Ang University",
+      "openalexId": "I67900169",
+      "ror": "https://ror.org/01r024a98",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Chungbuk National University",
+      "openalexId": "I163753206",
+      "ror": "https://ror.org/02wnxgj78",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Chungnam National University",
+      "openalexId": "I196345858",
+      "ror": "https://ror.org/0227as991",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Daegu Catholic University",
+      "openalexId": "I39705031",
+      "ror": "https://ror.org/04fxknd68",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Daegu Catholic University School of Medicine",
+      "openalexId": "I39705031",
+      "ror": "https://ror.org/04fxknd68",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Daegu Gyeongbuk Institute of Science & Technology",
+      "openalexId": "I193352282",
+      "ror": "https://ror.org/03frjya69",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dankook University",
+      "openalexId": "I89015989",
+      "ror": "https://ror.org/058pdbn81",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dong-A University",
+      "openalexId": "I51226738",
+      "ror": "https://ror.org/03qvtpc38",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dongguk University",
+      "openalexId": "I205490536",
+      "ror": "https://ror.org/057q6n778",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Dongguk University - WISE Campus"
+    },
+    {
+      "displayName": "Duksung Women's University",
+      "openalexId": "I65832422",
+      "ror": "https://ror.org/01h6frr69",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Eulji University",
+      "openalexId": "I21028721",
+      "ror": "https://ror.org/005bty106",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ewha Womans University",
+      "openalexId": "I138925566",
+      "ror": "https://ror.org/053fp5c05",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gachon University – Medical Campus"
+    },
+    {
+      "displayName": "Gwangju Institute of Science and Technology",
+      "openalexId": "I39534123",
+      "ror": "https://ror.org/024kbgz78",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gyeongkuk National University",
+      "openalexId": "I113018520",
+      "ror": "https://ror.org/04wd10e19",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gyeongsang National University",
+      "openalexId": "I189442560",
+      "ror": "https://ror.org/00saywf64",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hanbat National University",
+      "openalexId": "I145808223",
+      "ror": "https://ror.org/00x514t95",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Handong Global University",
+      "openalexId": "I113825674",
+      "ror": "https://ror.org/00txhkt32",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hankuk University of Foreign Studies",
+      "openalexId": "I83436808",
+      "ror": "https://ror.org/051q2m369",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hankuk University of Foreign Studies - Global Campus"
+    },
+    {
+      "displayName": "Hankyong National University",
+      "openalexId": "I119060216",
+      "ror": "https://ror.org/0031nsg68",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hannam University",
+      "openalexId": "I112728665",
+      "ror": "https://ror.org/01cwbae71",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hanyang University",
+      "openalexId": "I4575257",
+      "ror": "https://ror.org/046865y68",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hanyang University - ERICA Campus",
+      "openalexId": "I4575257",
+      "ror": "https://ror.org/046865y68",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Hongik University",
+      "openalexId": "I94588446",
+      "ror": "https://ror.org/00egdv862",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Incheon National University",
+      "openalexId": "I146429904",
+      "ror": "https://ror.org/02xf7p935",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Inha University",
+      "openalexId": "I191879574",
+      "ror": "https://ror.org/01easw929",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Inje University College of Medicine"
+    },
+    {
+      "displayName": "Jeju National University",
+      "openalexId": "I83202590",
+      "ror": "https://ror.org/05hnb4n85",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Jeonbuk National University",
+      "openalexId": "I80611190",
+      "ror": "https://ror.org/05q92br09",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kangwon National University",
+      "openalexId": "I165507594",
+      "ror": "https://ror.org/01mh5ph17",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kangwon National University - Gangneung Campus",
+      "openalexId": "I165507594",
+      "ror": "https://ror.org/01mh5ph17",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Keimyung University School of Medicine",
+      "openalexId": "I52010207",
+      "ror": "https://ror.org/00tjv0s33",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Kongju National University",
+      "openalexId": "I206597221",
+      "ror": "https://ror.org/0373nm262",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Konkuk University",
+      "openalexId": "I24062138",
+      "ror": "https://ror.org/025h1m602",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Konyang University",
+      "openalexId": "I165028127",
+      "ror": "https://ror.org/02v8yp068",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kookmin University",
+      "openalexId": "I110273157",
+      "ror": "https://ror.org/0049erg63",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Korea Advanced Institute of Science and Technology",
+      "openalexId": "I157485424",
+      "ror": "https://ror.org/05apxxy63",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Korea Development Institute",
+      "openalexId": "I11265461",
+      "ror": "https://ror.org/02h7vzs32",
+      "countryCode": "KR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea Institute of Energy Technology",
+      "openalexId": "I4210124067",
+      "ror": "https://ror.org/02zq38y32",
+      "countryCode": "KR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea National Open University",
+      "openalexId": "I124125349",
+      "ror": "https://ror.org/016ebag96",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea National University of Education",
+      "openalexId": "I141074810",
+      "ror": "https://ror.org/03c9fpk55",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Korea National University of Transportation",
+      "openalexId": "I119575151",
+      "ror": "https://ror.org/03qqbe534",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea University",
+      "openalexId": "I197347611",
+      "ror": "https://ror.org/047dqcg40",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Korea University of Technology & Education",
+      "openalexId": "I35886859",
+      "ror": "https://ror.org/053nycv62",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kosin University College of Medicine"
+    },
+    {
+      "displayName": "Kumoh National Institute of Technology",
+      "openalexId": "I113409471",
+      "ror": "https://ror.org/05dkjfz60",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kwangwoon University",
+      "openalexId": "I161024014",
+      "ror": "https://ror.org/02e9zc863",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kyonggi University",
+      "openalexId": "I28615091",
+      "ror": "https://ror.org/032xf8h46",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kyung Hee University",
+      "openalexId": "I35928602",
+      "ror": "https://ror.org/01zqcg218",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kyungnam University",
+      "openalexId": "I71007489",
+      "ror": "https://ror.org/037pkxm09",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kyungpook National University",
+      "openalexId": "I31419693",
+      "ror": "https://ror.org/040c17130",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Myongji University",
+      "openalexId": "I89440247",
+      "ror": "https://ror.org/00s9dpb54",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Korea Maritime & Ocean University"
+    },
+    {
+      "displayName": "Pohang University of Science and Technology",
+      "openalexId": "I123900574",
+      "ror": "https://ror.org/04xysgw12",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Pukyong National University",
+      "openalexId": "I8991828",
+      "ror": "https://ror.org/0433kqc49",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Pusan National University",
+      "openalexId": "I4921948",
+      "ror": "https://ror.org/01an57a31",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sejong University",
+      "openalexId": "I28777354",
+      "ror": "https://ror.org/00aft1q37",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Seoul National University",
+      "openalexId": "I139264467",
+      "ror": "https://ror.org/04h9pn542",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Seoul National University of Science & Technology",
+      "openalexId": "I118373667",
+      "ror": "https://ror.org/00chfja07",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Sogang University",
+      "openalexId": "I148751991",
+      "ror": "https://ror.org/056tn4839",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sookmyung Women's University",
+      "openalexId": "I31766871",
+      "ror": "https://ror.org/00vvvt117",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Soonchunhyang University",
+      "openalexId": "I24541011",
+      "ror": "https://ror.org/03qjsrb10",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Soongsil University",
+      "openalexId": "I141371507",
+      "ror": "https://ror.org/017xnm587",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sungkyunkwan University",
+      "openalexId": "I848706",
+      "ror": "https://ror.org/04q78tk20",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sungshin Women's University",
+      "openalexId": "I165677929",
+      "ror": "https://ror.org/0500xzf72",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The Catholic University of Korea",
+      "openalexId": "I4210160144",
+      "ror": "https://ror.org/056cn0e37",
+      "countryCode": "KR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The Catholic University of Korea College of Medicine"
+    },
+    {
+      "displayName": "Ulsan National Institute of Science and Technology",
+      "openalexId": "I48566637",
+      "ror": "https://ror.org/017cjz748",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Seoul",
+      "openalexId": "I124633538",
+      "ror": "https://ror.org/05en5nh73",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Ulsan",
+      "openalexId": "I40542001",
+      "ror": "https://ror.org/02c2f8975",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Ulsan College of Medicine",
+      "openalexId": "I40542001",
+      "ror": "https://ror.org/02c2f8975",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Wonkwang University",
+      "openalexId": "I77079311",
+      "ror": "https://ror.org/006776986",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Yeungnam University",
+      "openalexId": "I55240360",
+      "ror": "https://ror.org/05yc6p159",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Yeungnam University School of Medicine and College of Medicine"
+    },
+    {
+      "displayName": "Yonsei University",
+      "openalexId": "I193775966",
+      "ror": "https://ror.org/01wjejq96",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Anyang University",
+      "openalexId": "I93906172",
+      "ror": "https://ror.org/018pdh902",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Baekseok Culture University",
+      "openalexId": "I323946660",
+      "ror": "https://ror.org/00jpxtg25",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Busan University of Foreign Studies",
+      "openalexId": "I83015752",
+      "ror": "https://ror.org/0455zdm83",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Catholic University of Pusan",
+      "openalexId": "I104906788",
+      "ror": "https://ror.org/03tawch75",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "CHA University",
+      "openalexId": "I4210148737",
+      "ror": "https://ror.org/04yka3j04",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Changshin University",
+      "openalexId": "I40900486",
+      "ror": "https://ror.org/0483r5v56",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Cheongju University",
+      "openalexId": "I22586776",
+      "ror": "https://ror.org/02tx4na66",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Chodang University",
+      "openalexId": "I198667473",
+      "ror": "https://ror.org/00yezxw87",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Daegu Haany University",
+      "openalexId": "I138826464",
+      "ror": "https://ror.org/045wr3278",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Daegu National University of Education",
+      "openalexId": "I187887247",
+      "ror": "https://ror.org/02s5s5e14",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Daejeon University",
+      "openalexId": "I119522612",
+      "ror": "https://ror.org/02eqchk86",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Daejin University",
+      "openalexId": "I52510681",
+      "ror": "https://ror.org/04be65q32",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dong Eui University",
+      "openalexId": "I204974687",
+      "ror": "https://ror.org/059g69b28",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Dongduk Women's University",
+      "openalexId": "I110217816",
+      "ror": "https://ror.org/039p7ck60",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Dongseo University",
+      "openalexId": "I102786147",
+      "ror": "https://ror.org/00wygsf57",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dongshin University",
+      "openalexId": "I159299179",
+      "ror": "https://ror.org/01thhk923",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Dongyang University",
+      "openalexId": "I201873833",
+      "ror": "https://ror.org/05v1ekw79",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gwangju Health University",
+      "openalexId": "I249221365",
+      "ror": "https://ror.org/03x72q350",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hanseo University",
+      "openalexId": "I147238563",
+      "ror": "https://ror.org/02jv06474",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hanshin University",
+      "openalexId": "I36738375",
+      "ror": "https://ror.org/039fgyk85",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hansung University",
+      "openalexId": "I24214720",
+      "ror": "https://ror.org/048m9x696",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Honam University",
+      "openalexId": "I195373058",
+      "ror": "https://ror.org/04vj5r404",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hyupsung University",
+      "openalexId": "I3131992673",
+      "ror": "https://ror.org/010cbg926",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Inha Technical College",
+      "openalexId": "I4210117446",
+      "ror": "https://ror.org/02j8tr589",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Jeonju University",
+      "openalexId": "I70591777",
+      "ror": "https://ror.org/015v9d997",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Jungwon University",
+      "openalexId": "I4210149646",
+      "ror": "https://ror.org/050mgpz97",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Korea National Sport University",
+      "openalexId": "I81417347",
+      "ror": "https://ror.org/02fywdp72",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Korea National University Of Cultural Heritage",
+      "openalexId": "I4210088892",
+      "ror": "https://ror.org/006wqrx41",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kunsan National University",
+      "openalexId": "I120158604",
+      "ror": "https://ror.org/02yj55q56",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kwangju Women's University",
+      "openalexId": "I4210148722",
+      "ror": "https://ror.org/04xz43j90",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kyungil University",
+      "openalexId": "I4210113474",
+      "ror": "https://ror.org/024kwvm84",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kyung-In Women’s University",
+      "openalexId": "I4210141516",
+      "ror": "https://ror.org/057t9t071",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kyungsung University",
+      "openalexId": "I118722661",
+      "ror": "https://ror.org/05h9pgm95",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kyungwoon University",
+      "openalexId": "I4210145313",
+      "ror": "https://ror.org/050384c29",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mokpo National Maritime University",
+      "openalexId": "I185573737",
+      "ror": "https://ror.org/023jsyh61",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Mokpo National University",
+      "openalexId": "I11893660",
+      "ror": "https://ror.org/00v81k483",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Mokwon University",
+      "openalexId": "I3133486578",
+      "ror": "https://ror.org/01whq8m38",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Namseoul University",
+      "openalexId": "I129672417",
+      "ror": "https://ror.org/0509ndt57",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Paichai University",
+      "openalexId": "I4588055",
+      "ror": "https://ror.org/024yc3q36",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 70)"
+    },
+    {
+      "displayName": "Sahmyook University",
+      "openalexId": "I27941296",
+      "ror": "https://ror.org/04vxr4k74",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sehan University",
+      "openalexId": "I202122006",
+      "ror": "https://ror.org/04xampv42",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Semyung University",
+      "openalexId": "I4210107562",
+      "ror": "https://ror.org/01d100w34",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Seokyeong University",
+      "openalexId": "I55188197",
+      "ror": "https://ror.org/04x0k0m51",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Seoul Women's University",
+      "openalexId": "I98600543",
+      "ror": "https://ror.org/04b2fhx54",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Seowon University",
+      "openalexId": "I3133433985",
+      "ror": "https://ror.org/00ncqx842",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Shinhan University",
+      "openalexId": "I4210094357",
+      "ror": "https://ror.org/00sc0e019",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Silla University",
+      "openalexId": "I4210123920",
+      "ror": "https://ror.org/02w3gk008",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sunchon National University",
+      "openalexId": "I199143407",
+      "ror": "https://ror.org/043jqrs76",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sungkonghoe University",
+      "openalexId": "I896994792",
+      "ror": "https://ror.org/04rg3qa61",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sungkyul University",
+      "openalexId": "I4210117332",
+      "ror": "https://ror.org/02dzzka09",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sunmoon University",
+      "openalexId": "I3130884629",
+      "ror": "https://ror.org/03r6cc113",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Tech University of Korea",
+      "openalexId": "I1322422313",
+      "ror": "https://ror.org/0060vt104",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "The University of Suwon",
+      "openalexId": "I16764540",
+      "ror": "https://ror.org/03ysk5e42",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Tongmyong University",
+      "openalexId": "I4210104306",
+      "ror": "https://ror.org/01asa8g02",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Torch Trinity Graduate University",
+      "openalexId": "I3129924757",
+      "ror": "https://ror.org/05rgcq967",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Woosong University",
+      "openalexId": "I85389745",
+      "ror": "https://ror.org/02srty072",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Woosuk University",
+      "openalexId": "I7446070",
+      "ror": "https://ror.org/00emz0366",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Yeungnam University College",
+      "openalexId": "I4400573303",
+      "ror": "https://ror.org/05e6g0130",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Yong In University",
+      "openalexId": "I144648050",
+      "ror": "https://ror.org/035qaq447",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Youngsan University",
+      "openalexId": "I24714338",
+      "ror": "https://ror.org/01s5kvh23",
+      "countryCode": "KR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

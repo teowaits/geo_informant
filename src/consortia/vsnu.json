@@ -1,0 +1,138 @@
+{
+  "id": "vsnu",
+  "displayName": "VSNU (Universities of the Netherlands, SURFmarket)",
+  "countryHint": "NL",
+  "taType": "hybrid",
+  "capped": "no",
+  "members": [
+    {
+      "displayName": "Erasmus Universiteit Rotterdam (Erasmus University, including Erasmus Medical Center)",
+      "openalexId": "I913958620",
+      "ror": "https://ror.org/057w15z03",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Koninklijke Nederlandse Academie van Wetenschappen (Royal Netherlands Academy of Arts and Sciences (KNAW))"
+    },
+    {
+      "displayName": "Maastricht University (Maastricht University, including Maastricht UMC+)",
+      "openalexId": "I34352273",
+      "ror": "https://ror.org/02jz4aj89",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Open Universiteit (Open University of The Netherlands)",
+      "openalexId": "I7876267",
+      "ror": "https://ror.org/018dfmf50",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Radboud Universiteit (Radboud University, including Radboud UMC)",
+      "openalexId": "I145872427",
+      "ror": "https://ror.org/016xsfp80",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Radboud Universiteit\""
+    },
+    {
+      "displayName": "Rijksuniversiteit Groningen (University of Groningen, including UMCG)",
+      "openalexId": "I169381384",
+      "ror": "https://ror.org/012p63287",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Rijksuniversiteit Groningen\""
+    },
+    {
+      "displayName": "Technische Universiteit Delft (Delft University of Technology)",
+      "openalexId": "I98358874",
+      "ror": "https://ror.org/02e2c7k09",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Technische Universiteit Eindhoven (Eindhoven University of Technology)",
+      "openalexId": "I83019370",
+      "ror": "https://ror.org/02c2kyt77",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Tilburg University (Tilburg University)",
+      "openalexId": "I193700539",
+      "ror": "https://ror.org/04b8v1s79",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Universiteit Leiden (Leiden University, including LU Medical Center)",
+      "openalexId": "I121797337",
+      "ror": "https://ror.org/027bh9e22",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Universiteit Twente (University of Twente)",
+      "openalexId": "I94624287",
+      "ror": "https://ror.org/006hf6230",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Universiteit Utrecht (Utrecht University, including UMC Utrecht)",
+      "openalexId": "I193662353",
+      "ror": "https://ror.org/04pp8hn57",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Universiteit van Amsterdam (University of Amsterdam (UvA), including Academic Medical Center (AMC))",
+      "openalexId": "I887064364",
+      "ror": "https://ror.org/04dkp9463",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Vrije Universiteit Amsterdam (VU University Amsterdam, including VU University Medical Center)",
+      "openalexId": "I865915315",
+      "ror": "https://ror.org/008xxew50",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Vrije Universiteit Amsterdam\""
+    },
+    {
+      "displayName": "Wageningen Universiteit en Research (Wageningen UR (University & Research Centre))",
+      "openalexId": "I913481162",
+      "ror": "https://ror.org/04qw24q55",
+      "countryCode": "NL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 58)"
+    }
+  ]
+}

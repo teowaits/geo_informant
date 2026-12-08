@@ -1,0 +1,480 @@
+{
+  "id": "justice-hybrid",
+  "displayName": "JUSTICE (Japan) - hybrid-only institutions",
+  "countryHint": "JP",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Asahikawa Medical University",
+      "openalexId": "I147809708",
+      "ror": "https://ror.org/025h9kw94",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gifu Pharmaceutical University",
+      "openalexId": "I173865709",
+      "ror": "https://ror.org/0372t5741",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hosei University",
+      "openalexId": "I204291657",
+      "ror": "https://ror.org/00bx6dj65",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "International University of Health and Welfare",
+      "openalexId": "I79072001",
+      "ror": "https://ror.org/053d3tv41",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Japan Agency for Marine Earth Science & Technology",
+      "openalexId": "I1315852903",
+      "ror": "https://ror.org/059qg2m13",
+      "countryCode": "JP",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Japan International Research Center for Agricultural Sciences",
+      "openalexId": "I4210089209",
+      "ror": "https://ror.org/005pdtr14",
+      "countryCode": "JP",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Kanagawa University",
+      "openalexId": "I41802502",
+      "ror": "https://ror.org/02j6c0d67",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kanazawa University",
+      "openalexId": "I10091056",
+      "ror": "https://ror.org/02hwp6a56",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kindai University",
+      "openalexId": "I916559398",
+      "ror": "https://ror.org/05kt9ap64",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kochi University of Technology",
+      "openalexId": "I35568498",
+      "ror": "https://ror.org/00rghrr56",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Kogakuin University",
+      "openalexId": "I116465919",
+      "ror": "https://ror.org/01wc2tq75",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kyoto Pharmaceutical University",
+      "openalexId": "I25998863",
+      "ror": "https://ror.org/01ytgve10",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kyoto Prefectural University of Medicine",
+      "openalexId": "I40677808",
+      "ror": "https://ror.org/028vxwa22",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nagaoka University of Technology",
+      "openalexId": "I85922643",
+      "ror": "https://ror.org/00ys1hz88",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Nagasaki University",
+      "openalexId": "I43777268",
+      "ror": "https://ror.org/058h74p94",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nagoya City University",
+      "openalexId": "I33858575",
+      "ror": "https://ror.org/04wn7wc95",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Nagoya Institute of Technology",
+      "openalexId": "I197274945",
+      "ror": "https://ror.org/055yf1005",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Nara Women's University",
+      "openalexId": "I98885092",
+      "ror": "https://ror.org/05kzadn81",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "National Defense Medical College",
+      "openalexId": "I53888640",
+      "ror": "https://ror.org/02e4qbj88",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National Institute for Environmental Studies",
+      "openalexId": "I200202764",
+      "ror": "https://ror.org/02hw5fp67",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National Institute for Materials Science",
+      "openalexId": "I205401836",
+      "ror": "https://ror.org/026v1ze26",
+      "countryCode": "JP",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National Institute of Advanced Industrial Science and Technology",
+      "openalexId": "I73613424",
+      "ror": "https://ror.org/01703db54",
+      "countryCode": "JP",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "National Research Institute for Earth Science and Disaster Resilience",
+      "openalexId": "I4210140163",
+      "ror": "https://ror.org/04cwfse38",
+      "countryCode": "JP",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National University Corporation Oita University",
+      "openalexId": "I188815454",
+      "ror": "https://ror.org/01nyv7k26",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Natl Research & Dev Agency Japan Fisheries Research & Educ Agency"
+    },
+    {
+      "displayName": "Osaka Medical and Pharmaceutical University",
+      "openalexId": "I205143321",
+      "ror": "https://ror.org/01y2kdt21",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Osaka Metropolitan University",
+      "openalexId": "I4387152983",
+      "ror": "https://ror.org/01hvx5h04",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Rikkyo University",
+      "openalexId": "I133557312",
+      "ror": "https://ror.org/00x194q47",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ritsumeikan Trust",
+      "openalexId": "I4390039241",
+      "ror": "https://ror.org/01v1m2411",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sapporo Medical University",
+      "openalexId": "I141882310",
+      "ror": "https://ror.org/01h7cca57",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Shiga University",
+      "openalexId": "I171494771",
+      "ror": "https://ror.org/01vvhy971",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Shiga University of Medical Science",
+      "openalexId": "I160046202",
+      "ror": "https://ror.org/00d8gp927",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Shimane University",
+      "openalexId": "I169016828",
+      "ror": "https://ror.org/01jaaym28",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Shizuoka University",
+      "openalexId": "I1298590031",
+      "ror": "https://ror.org/01w6wtk13",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Teikyo University",
+      "openalexId": "I87531838",
+      "ror": "https://ror.org/01gaw2478",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tohoku Gakuin University",
+      "openalexId": "I310553",
+      "ror": "https://ror.org/0504dfg48",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tohoku Medical and Pharmaceutical University",
+      "openalexId": "I85324120",
+      "ror": "https://ror.org/0264zxa45",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tokushima University",
+      "openalexId": "I922474255",
+      "ror": "https://ror.org/044vy1d05",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tokyo Denki University",
+      "openalexId": "I165522056",
+      "ror": "https://ror.org/01pa62v70",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tokyo Metropolitan University",
+      "openalexId": "I69740276",
+      "ror": "https://ror.org/00ws30h19",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tokyo University of Agriculture",
+      "openalexId": "I127317711",
+      "ror": "https://ror.org/05crbcr45",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tokyo University of Agriculture and Technology",
+      "openalexId": "I92614990",
+      "ror": "https://ror.org/00qg0kr10",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tokyo University of Marine Science and Technology",
+      "openalexId": "I48840829",
+      "ror": "https://ror.org/048nxq511",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Tokyo University of Science",
+      "openalexId": "I161296585",
+      "ror": "https://ror.org/05sj3n476",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Toyota Technological Institute",
+      "openalexId": "I4840577",
+      "ror": "https://ror.org/001hv0k59",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Occupational and Environmental Health",
+      "openalexId": "I188700360",
+      "ror": "https://ror.org/020p3h829",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Ryukyus",
+      "openalexId": "I32915989",
+      "ror": "https://ror.org/02z1n9q24",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Shizuoka",
+      "openalexId": "I150240954",
+      "ror": "https://ror.org/04rvw0k47",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Tsukuba",
+      "openalexId": "I146399215",
+      "ror": "https://ror.org/02956yf07",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Utsunomiya University",
+      "openalexId": "I207399273",
+      "ror": "https://ror.org/05bx1gz93",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Waseda University",
+      "openalexId": "I150744194",
+      "ror": "https://ror.org/00ntfnx83",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Yamagata University",
+      "openalexId": "I112524849",
+      "ror": "https://ror.org/00xy44n04",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Yokohama City University",
+      "openalexId": "I89630735",
+      "ror": "https://ror.org/0135d1r83",
+      "countryCode": "JP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

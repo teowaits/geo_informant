@@ -1,0 +1,1266 @@
+{
+  "id": "couperin",
+  "displayName": "Couperin",
+  "countryHint": "FR",
+  "taType": "hybrid",
+  "capped": "no",
+  "members": [
+    {
+      "displayName": "Agence de la Biomédecine",
+      "openalexId": "I4210130419",
+      "ror": "https://ror.org/03tajza86",
+      "countryCode": "FR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Agence Nationale de Sécurité du Médicament et des Produits de Santé (ANSM)",
+      "openalexId": "I4210108273",
+      "ror": "https://ror.org/01g80gk13",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Agence Nationale de Sécurité du Médicament et des Produits de Santé\""
+    },
+    {
+      "displayName": "Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES)",
+      "openalexId": "I4210138120",
+      "ror": "https://ror.org/0471kz689",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail\""
+    },
+    {
+      "displayName": "Aix-Marseille Université",
+      "openalexId": "I21491767",
+      "ror": "https://ror.org/035xkbk20",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Arts et Métiers ParisTech",
+      "openalexId": "I190861549",
+      "ror": "https://ror.org/018pp1107",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Assistance Publique - Hôpitaux de Paris",
+      "openalexId": "I4210097159",
+      "ror": "https://ror.org/00pg5jh14",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Audencia Business School",
+      "openalexId": "I161463649",
+      "ror": "https://ror.org/000axn811",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Autorite de surete nucleaire et de radioprotection",
+      "openalexId": "I4405256652",
+      "ror": "https://ror.org/04dbtaf18",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Avignon Université",
+      "openalexId": "I198415970",
+      "ror": "https://ror.org/00mfpxb84",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bordeaux INP",
+      "openalexId": "I4210160189",
+      "ror": "https://ror.org/054qv7y42",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Bureau de Recherches Géologiques et Minières (BRGM)",
+      "openalexId": "I4210158893",
+      "ror": "https://ror.org/05hnb7x64",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Bureau de Recherches Géologiques et Minières\""
+    },
+    {
+      "displayName": "Centre Antoine Lacassagne",
+      "openalexId": "I4210151846",
+      "ror": "https://ror.org/05hmfw828",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Eugène Marquis",
+      "openalexId": "I4210110881",
+      "ror": "https://ror.org/01yezas83",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Georges-Francois Leclerc",
+      "openalexId": "I4210094685",
+      "ror": "https://ror.org/00pjqzf38",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Henri Becquerel",
+      "openalexId": "I4387152093",
+      "ror": "https://ror.org/00whhby07",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Andrée Rosemon",
+      "openalexId": "I4210116228",
+      "ror": "https://ror.org/02r084d93",
+      "countryCode": "GF",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Régional d'Orléans",
+      "openalexId": "I4210144652",
+      "ror": "https://ror.org/04yvax419",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Régional et Universitaire de Brest"
+    },
+    {
+      "displayName": "Centre Hospitalier Régional Universitaire de Nancy",
+      "openalexId": "I4210100260",
+      "ror": "https://ror.org/016ncsr12",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Régional Universitaire de Tours"
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire Amiens-Picardie",
+      "openalexId": "I4210096553",
+      "ror": "https://ror.org/010567a58",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Bordeaux",
+      "openalexId": "I3018323443",
+      "ror": "https://ror.org/01hq89f96",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Dijon",
+      "openalexId": "I4210116240",
+      "ror": "https://ror.org/0377z4z10",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Guadeloupe"
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Lille",
+      "openalexId": "I3018718406",
+      "ror": "https://ror.org/02ppyfa04",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Martinique",
+      "openalexId": "I4210135110",
+      "ror": "https://ror.org/0376kfa34",
+      "countryCode": "MQ",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Montpellier",
+      "openalexId": "I4210093292",
+      "ror": "https://ror.org/00mthsf17",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Nice",
+      "openalexId": "I3018988418",
+      "ror": "https://ror.org/05qsjq305",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Nîmes",
+      "openalexId": "I4210104607",
+      "ror": "https://ror.org/0275ye937",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Reims",
+      "openalexId": "I4210105796",
+      "ror": "https://ror.org/01jbb3w63",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Rennes",
+      "openalexId": "I4210155724",
+      "ror": "https://ror.org/05qec5a53",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Rouen",
+      "openalexId": "I4210154623",
+      "ror": "https://ror.org/04cdk4t75",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Saint-Etienne",
+      "openalexId": "I4210157006",
+      "ror": "https://ror.org/04pn6vp43",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire de Toulouse",
+      "openalexId": "I3019448017",
+      "ror": "https://ror.org/017h5q109",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Hospitalier Universitaire Grenoble Alpes"
+    },
+    {
+      "displayName": "Centre Jean Perrin",
+      "openalexId": "I4210124119",
+      "ror": "https://ror.org/02pwnhd33",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Léon Bérard",
+      "openalexId": "I4210105738",
+      "ror": "https://ror.org/01cmnjq37",
+      "countryCode": "FR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Centre Oscar Lambret",
+      "openalexId": "I4210131356",
+      "ror": "https://ror.org/03xfq7a50",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Chimie ParisTech (Ecole nationale supérieure de chimie de Paris)",
+      "openalexId": "I149758196",
+      "ror": "https://ror.org/05q65zh81",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Cité Internationale Universitaire de Paris",
+      "openalexId": "I4210117562",
+      "ror": "https://ror.org/0284gmm72",
+      "countryCode": "FR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Collège de France",
+      "openalexId": "I187986737",
+      "ror": "https://ror.org/04ex24z53",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Commissariat à l'énergie atomique et aux énergies alternatives (CEA)",
+      "openalexId": "I4210128565",
+      "ror": "https://ror.org/03n15ch10",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Conservatoire National des Arts et Métiers (CNAM)",
+      "openalexId": "I4405258865",
+      "ror": "https://ror.org/01atqpz53",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "CY Cergy Paris Université",
+      "openalexId": "I4210142324",
+      "ror": "https://ror.org/043htjv09",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ecole Centrale de Lyon",
+      "openalexId": "I112936343",
+      "ror": "https://ror.org/05s6rge65",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ecole Centrale de Nantes",
+      "openalexId": "I100445878",
+      "ror": "https://ror.org/03nh7d505",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ecole de Biologie Industrielle (EBI)",
+      "openalexId": "I199388852",
+      "ror": "https://ror.org/029rzwj76",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Ecole de Biologie Industrielle\""
+    },
+    {
+      "displayName": "Ecole des hautes études en santé publique (EHESP)",
+      "openalexId": "I165283593",
+      "ror": "https://ror.org/01sc83v92",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Ecole des Ponts ParisTech",
+      "openalexId": "I142631665",
+      "ror": "https://ror.org/02nwvxz07",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ecole Nationale Vétérinaire d'Alfort (EnvA)",
+      "openalexId": "I17606148",
+      "ror": "https://ror.org/04k031t90",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Ecole Nationale Vétérinaire d'Alfort\""
+    },
+    {
+      "displayName": "Ecole normale supérieure de Lyon (ENS Lyon)",
+      "openalexId": "I113428412",
+      "ror": "https://ror.org/04zmssz18",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "EDC Paris Business School",
+      "openalexId": "I4405260284",
+      "ror": "https://ror.org/03h2b9f40",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Emlyon Business School",
+      "openalexId": "I51195161",
+      "ror": "https://ror.org/009gmrj52",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "ESCP Business School",
+      "openalexId": "I4210149577",
+      "ror": "https://ror.org/040hhjv66",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "ESPCI Paris",
+      "openalexId": "I98910050",
+      "ror": "https://ror.org/03zx86w41",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "ESSCA",
+      "openalexId": "I91720666",
+      "ror": "https://ror.org/04kkyet53",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "ESSEC Business School",
+      "openalexId": "I4405277924",
+      "ror": "https://ror.org/04be2h179",
+      "countryCode": "SG",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Etablissement Français du Sang",
+      "openalexId": "I4210128919",
+      "ror": "https://ror.org/037hby126",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "European Synchrotron Radiation Facility (ESRF)",
+      "openalexId": "I2801997478",
+      "ror": "https://ror.org/02550n020",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Groupe des Ecoles Nationales d'Economie et Statistique (GENES)",
+      "openalexId": "I4210108488",
+      "ror": "https://ror.org/01p6yxw64",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Groupe des Ecoles Nationales d'Economie et Statistique\""
+    },
+    {
+      "displayName": "Gustave Roussy",
+      "openalexId": "I2801843802",
+      "ror": "https://ror.org/0321g0743",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Haute Autorité de Santé"
+    },
+    {
+      "displayName": "HEC Paris",
+      "openalexId": "I83860666",
+      "ror": "https://ror.org/0423jsj19",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hôpitaux universitaires de Strasbourg",
+      "openalexId": "I4210145324",
+      "ror": "https://ror.org/04bckew43",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hospices Civils de Lyon",
+      "openalexId": "I4210100596",
+      "ror": "https://ror.org/01502ca60",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "IFP Energies nouvelles",
+      "openalexId": "I265217849",
+      "ror": "https://ror.org/03gcbhc33",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "IFREMER",
+      "openalexId": "I154202486",
+      "ror": "https://ror.org/044jxhp58",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "IMT Mines Albi-Carmaux",
+      "openalexId": "I4210091876",
+      "ror": "https://ror.org/00bq8vv83",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "INRAE",
+      "openalexId": "I4210141755",
+      "ror": "https://ror.org/038kxsm48",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "INSEAD",
+      "openalexId": "I102272798",
+      "ror": "https://ror.org/00ghzk478",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut Claudius Regaud",
+      "openalexId": "I4210128666",
+      "ror": "https://ror.org/03pa87f90",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut Curie",
+      "openalexId": "I80043",
+      "ror": "https://ror.org/04t0gwh46",
+      "countryCode": "FR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut de Cancérologie de Lorraine",
+      "openalexId": "I4210099203",
+      "ror": "https://ror.org/00yphhr71",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut de Cancérologie de l'Ouest",
+      "openalexId": "I4210106090",
+      "ror": "https://ror.org/01m6as704",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut de recherche pour le developpement (IRD)",
+      "openalexId": "I4210166444",
+      "ror": "https://ror.org/05q3vnk25",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut de recherche pour le developpement\""
+    },
+    {
+      "displayName": "Institut du Cancer de Montpellier",
+      "openalexId": "I4387154388",
+      "ror": "https://ror.org/02693j602",
+      "countryCode": "FR",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut Laue-Langevin (ILL)",
+      "openalexId": "I4210113448",
+      "ror": "https://ror.org/01xtjs520",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut Laue-Langevin\""
+    },
+    {
+      "displayName": "Institut national de la santé et de la recherche médicale (INSERM)",
+      "openalexId": "I154526488",
+      "ror": "https://ror.org/02vjkv261",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut National de l'Environnement Industriel et des Risques (INERIS)",
+      "openalexId": "I4210127141",
+      "ror": "https://ror.org/034yrjf77",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut National de l'Environnement Industriel et des Risques\""
+    },
+    {
+      "displayName": "Institut National de Recherche et de Sécurité (INRS)",
+      "openalexId": "I85905123",
+      "ror": "https://ror.org/01dg85j68",
+      "countryCode": "FR",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Institut National des Sciences Appliquées (INSA) de Lyon",
+      "openalexId": "I48430043",
+      "ror": "https://ror.org/050jn9y42",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut National des Sciences Appliquées (INSA) de Rennes",
+      "openalexId": "I28221208",
+      "ror": "https://ror.org/04xaa4j22",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut National des Sciences Appliquées (INSA) de Strasbourg",
+      "openalexId": "I2801509770",
+      "ror": "https://ror.org/001nta019",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut National des Sciences Appliquées (INSA) de Toulouse",
+      "openalexId": "I196454796",
+      "ror": "https://ror.org/01h8pf755",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Institut National d'Histoire de l'Art (INHA)",
+      "openalexId": "I4210133729",
+      "ror": "https://ror.org/045cwqj90",
+      "countryCode": "FR",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "searched as \"Institut National d'Histoire de l'Art\""
+    },
+    {
+      "displayName": "Institut Paoli-Calmettes",
+      "openalexId": "I4210150365",
+      "ror": "https://ror.org/04s3t1g37",
+      "countryCode": "FR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institut supérieur de l'aéronautique et de l'espace (ISAE-SUPAERO)",
+      "openalexId": "I193033237",
+      "ror": "https://ror.org/04gyj6s21",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kedge Business School",
+      "openalexId": "I51205905",
+      "ror": "https://ror.org/00wk3s644",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "La Rochelle Université",
+      "openalexId": "I78744979",
+      "ror": "https://ror.org/04mv1z119",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Muséum National d'Histoire Naturelle",
+      "openalexId": "I4210123595",
+      "ror": "https://ror.org/03wkt5x30",
+      "countryCode": "FR",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "NEOMA Business School",
+      "openalexId": "I1289910757",
+      "ror": "https://ror.org/01g1pe685",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Office français de la biodiversité (OFB)",
+      "openalexId": "I4387154456",
+      "ror": "https://ror.org/04f5ctv63",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Office français de la biodiversité\""
+    },
+    {
+      "displayName": "Office National d'Etudes et de Recherches Aérospatiales (ONERA)",
+      "openalexId": "I2801658355",
+      "ror": "https://ror.org/005y2ap84",
+      "countryCode": "FR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Office National d'Etudes et de Recherches Aérospatiales\""
+    },
+    {
+      "displayName": "Oniris",
+      "openalexId": "I4210157468",
+      "ror": "https://ror.org/05q0ncs32",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Organisation de coopération et de développement économiques (OECD)",
+      "openalexId": "I1288051870",
+      "ror": "https://ror.org/0438wbg98",
+      "countryCode": "FR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Organisation de coopération et de développement économiques\""
+    },
+    {
+      "displayName": "Rennes School of Business",
+      "openalexId": "I92834545",
+      "ror": "https://ror.org/02f08fz18",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Santé Publique France",
+      "openalexId": "I4210092716",
+      "ror": "https://ror.org/00dfw9p58",
+      "countryCode": "FR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sciences Po",
+      "openalexId": "I139506611",
+      "ror": "https://ror.org/01b5nw197",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sciences Po Bordeaux",
+      "openalexId": "I139506611",
+      "ror": "https://ror.org/01b5nw197",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sorbonne Université",
+      "openalexId": "I39804081",
+      "ror": "https://ror.org/02en5vm52",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "TBS Education",
+      "openalexId": "I129162050",
+      "ror": "https://ror.org/0349y2q65",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Toulouse INP",
+      "openalexId": "I205747304",
+      "ror": "https://ror.org/033p9g875",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Bourgogne Europe",
+      "openalexId": "I4405253280",
+      "ror": "https://ror.org/00g700j37",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Catholique de Lille",
+      "openalexId": "I181827316",
+      "ror": "https://ror.org/025s1b152",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Claude Bernard Lyon 1",
+      "openalexId": "I100532134",
+      "ror": "https://ror.org/029brtt94",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Côte d'Azur",
+      "openalexId": "I201841394",
+      "ror": "https://ror.org/019tgvf94",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université d'Angers",
+      "openalexId": "I49451733",
+      "ror": "https://ror.org/04yrqp957",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université d'Artois",
+      "openalexId": "I44563897",
+      "ror": "https://ror.org/053x9s498",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Bordeaux",
+      "openalexId": "I15057530",
+      "ror": "https://ror.org/057qpr032",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Caen Normandie",
+      "openalexId": "I98702875",
+      "ror": "https://ror.org/051kpcy16",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Corse Pasquale Paoli",
+      "openalexId": "I138816502",
+      "ror": "https://ror.org/050ra0n32",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Haute-Alsace",
+      "openalexId": "I2800745255",
+      "ror": "https://ror.org/04k8k6n84",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de la Guyane",
+      "openalexId": "I4405264194",
+      "ror": "https://ror.org/017nssj40",
+      "countryCode": "GP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de la Nouvelle-Calédonie",
+      "openalexId": "I102190016",
+      "ror": "https://ror.org/02jrgcx64",
+      "countryCode": "NC",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de la Polynesie Française",
+      "openalexId": "I86908984",
+      "ror": "https://ror.org/03ay59x86",
+      "countryCode": "PF",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de la Réunion",
+      "openalexId": "I24715933",
+      "ror": "https://ror.org/005ypkf75",
+      "countryCode": "RE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Lille",
+      "openalexId": "I2279609970",
+      "ror": "https://ror.org/02kzqn938",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Limoges",
+      "openalexId": "I65806277",
+      "ror": "https://ror.org/02cp04407",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Montpellier",
+      "openalexId": "I19894307",
+      "ror": "https://ror.org/051escj72",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Picardie Jules Verne",
+      "openalexId": "I4647051",
+      "ror": "https://ror.org/01gyxrk03",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Poitiers",
+      "openalexId": "I32881790",
+      "ror": "https://ror.org/04xhy8q59",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Rennes",
+      "openalexId": "I56067802",
+      "ror": "https://ror.org/015m7wh34",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Rouen",
+      "openalexId": "I62396329",
+      "ror": "https://ror.org/03nhjew95",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Strasbourg",
+      "openalexId": "I68947357",
+      "ror": "https://ror.org/00pg6eq24",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Toulon",
+      "openalexId": "I143002897",
+      "ror": "https://ror.org/02m9kbe37",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Toulouse",
+      "openalexId": "I4405258862",
+      "ror": "https://ror.org/01ahyrz84",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Tours",
+      "openalexId": "I110017253",
+      "ror": "https://ror.org/02wwzvj46",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université de Versailles Saint-Quentin-en-Yvelines",
+      "openalexId": "I195731000",
+      "ror": "https://ror.org/03mkjjy25",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université des Antilles",
+      "openalexId": "I52585520",
+      "ror": "https://ror.org/02ryfmr77",
+      "countryCode": "GP",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université d'Orléans",
+      "openalexId": "I12449238",
+      "ror": "https://ror.org/014zrew76",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université du Littoral Côte d'Opale",
+      "openalexId": "I2802487185",
+      "ror": "https://ror.org/02gdcg342",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Grenoble Alpes",
+      "openalexId": "I899635006",
+      "ror": "https://ror.org/02rx3b187",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Gustave Eiffel",
+      "openalexId": "I4210154111",
+      "ror": "https://ror.org/03x42jk29",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Jean Moulin Lyon 3",
+      "openalexId": "I874609350",
+      "ror": "https://ror.org/05b5c0584",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Le Havre Normandie",
+      "openalexId": "I141576021",
+      "ror": "https://ror.org/05v509s40",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Paris Cité",
+      "openalexId": "I204730241",
+      "ror": "https://ror.org/05f82e368",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Paris Dauphine",
+      "openalexId": "I56435720",
+      "ror": "https://ror.org/052bz7812",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Paris-Est Créteil Val de Marne",
+      "openalexId": "I197681013",
+      "ror": "https://ror.org/05ggc9x40",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Paris-Saclay",
+      "openalexId": "I277688954",
+      "ror": "https://ror.org/03xjwb503",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Paul-Valéry Montpellier 3",
+      "openalexId": "I208215962",
+      "ror": "https://ror.org/00qhdy563",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Sorbonne Nouvelle Paris 3",
+      "openalexId": "I182627622",
+      "ror": "https://ror.org/03z6jp965",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Université Toulouse - Jean Jaurès",
+      "openalexId": "I4210152422",
+      "ror": "https://ror.org/04ezk3x31",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "VetAgro Sup",
+      "openalexId": "I4210104684",
+      "ror": "https://ror.org/01c7wz417",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "id": "heal-link",
+  "displayName": "HEAL-Link (Hellenic Academic Libraries Link)",
+  "countryHint": "GR",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Academy of Athens",
+      "openalexId": "I206127235",
+      "ror": "https://ror.org/00qsdn986",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Aegean University",
+      "openalexId": "I98805295",
+      "ror": "https://ror.org/03zsp3p94",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Agricultural University of Athens",
+      "openalexId": "I109954829",
+      "ror": "https://ror.org/03xawq568",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Aquaculture Centre of Acheloos S.A. (ICHTHICA)"
+    },
+    {
+      "displayName": "Aristotle University of Thessaloniki",
+      "openalexId": "I21370196",
+      "ror": "https://ror.org/02j61yw88",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Athena - Research and Innovation Center in Information Communication and Knowledge Technologies",
+      "openalexId": "I4210156054",
+      "ror": "https://ror.org/0576by029",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Athens School of Fine Arts (ASFA)",
+      "openalexId": "I111325124",
+      "ror": "https://ror.org/01rk3xf02",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Athens University of Economics & Business",
+      "openalexId": "I73142707",
+      "ror": "https://ror.org/03s262162",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Biomedical Sciences Research Center \"Alexander Fleming\"",
+      "openalexId": "I6820528",
+      "ror": "https://ror.org/013x0ky90",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Centre for Renewable Energy Sources (CRES)"
+    },
+    {
+      "displayName": "Centre for Research and Technology (C.E.R.T.H.)",
+      "openalexId": "I4210134249",
+      "ror": "https://ror.org/03bndpq63",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Centre for Research and Technology\""
+    },
+    {
+      "displayName": "Foundation for Research and Technology (FORTH)",
+      "openalexId": "I8901234",
+      "ror": "https://ror.org/052rphn09",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Foundation for Research and Technology\""
+    },
+    {
+      "displayName": "General Secretariat of Research and Technology - Ministry of Education"
+    },
+    {
+      "displayName": "Harokopio University",
+      "openalexId": "I32762134",
+      "ror": "https://ror.org/02k5gp281",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hellenic Agricultural Organization Demeter (former NAGREF)"
+    },
+    {
+      "displayName": "Hellenic Air Force Academy",
+      "openalexId": "I4405256334",
+      "ror": "https://ror.org/041awyd76",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hellenic Army Academy"
+    },
+    {
+      "displayName": "Hellenic Centre for Marine Research (HCMR)",
+      "openalexId": "I4210131924",
+      "ror": "https://ror.org/038kffh84",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"Hellenic Centre for Marine Research\""
+    },
+    {
+      "displayName": "Hellenic Mediterranean University (former TEI of Crete)",
+      "openalexId": "I28710699",
+      "ror": "https://ror.org/039ce0m20",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Hellenic Mediterranean University\""
+    },
+    {
+      "displayName": "Hellenic Naval Academy",
+      "openalexId": "I152516533",
+      "ror": "https://ror.org/02y84bs66",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hellenic Open University",
+      "openalexId": "I231025917",
+      "ror": "https://ror.org/02kq26x23",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hellenic Parliament Library",
+      "openalexId": "I2802472345",
+      "ror": "https://ror.org/034tvnv21",
+      "countryCode": "GR",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Hellenic PASTEUR Institute",
+      "openalexId": "I4210123780",
+      "ror": "https://ror.org/035cy3r13",
+      "countryCode": "GR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Educational Policy",
+      "openalexId": "I4210130407",
+      "ror": "https://ror.org/03skdv165",
+      "countryCode": "GR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "International Hellenic University (absorbed Alexandrio TEI of Thessaloniki, TEI of Central Macedonia, TEI of Eastern Macedonia and Thrace)",
+      "openalexId": "I183898223",
+      "ror": "https://ror.org/00708jp83",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"International Hellenic University\""
+    },
+    {
+      "displayName": "Ionian University (absorbed TEI of Ionian Islands)",
+      "openalexId": "I187792471",
+      "ror": "https://ror.org/01xm4n520",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Ionian University\""
+    },
+    {
+      "displayName": "National Centre for Social Research (EKKE)",
+      "openalexId": "I4210123847",
+      "ror": "https://ror.org/035hs9g56",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "searched as \"National Centre for Social Research\""
+    },
+    {
+      "displayName": "National Centre of Scientific Research",
+      "openalexId": "I203474044",
+      "ror": "https://ror.org/038jp4m40",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "National Hellenic Research Foundation & National Documentation Centre"
+    },
+    {
+      "displayName": "National Library of Greece",
+      "openalexId": "I4210139175",
+      "ror": "https://ror.org/03ya9h906",
+      "countryCode": "GR",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National Observatory of Athens",
+      "openalexId": "I4210118731",
+      "ror": "https://ror.org/03dtebk39",
+      "countryCode": "GR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "National Technical University of Athens (NTUA)",
+      "openalexId": "I174458059",
+      "ror": "https://ror.org/03cx6bg69",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Panteion University",
+      "openalexId": "I177144353",
+      "ror": "https://ror.org/056ddyv20",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "School of Pedagogical & Technological Education (A.S.PE.T.E.)",
+      "openalexId": "I254421610",
+      "ror": "https://ror.org/04v3r9z94",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Technical University of Crete",
+      "openalexId": "I55741626",
+      "ror": "https://ror.org/03f8bz564",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Athens (or National and Kapodistrian University of Athens) (absorbed part of TEI of Sterea Hellas)",
+      "openalexId": "I200777214",
+      "ror": "https://ror.org/04gnjpq42",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of Athens\""
+    },
+    {
+      "displayName": "University of Crete",
+      "openalexId": "I142617266",
+      "ror": "https://ror.org/00dr28g20",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Ioannina (absorbed TEI of Epirus)",
+      "openalexId": "I194019607",
+      "ror": "https://ror.org/01qg3j183",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of Ioannina\""
+    },
+    {
+      "displayName": "University of Macedonia",
+      "openalexId": "I192756129",
+      "ror": "https://ror.org/05fg6gr82",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Patras (absorbed University of West Greece, TEI of Western Greece)",
+      "openalexId": "I174878644",
+      "ror": "https://ror.org/017wvtq80",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of Patras\""
+    },
+    {
+      "displayName": "University of Peloponnese (absorbed TEI of Peloponnese)",
+      "openalexId": "I158716096",
+      "ror": "https://ror.org/04d4d3c02",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of Peloponnese\""
+    },
+    {
+      "displayName": "University of Piraeus",
+      "openalexId": "I154757721",
+      "ror": "https://ror.org/02qs84g94",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Thessaly (absorbed University of Sterea Hellas, absorbed part of TEI of Sterea Hellas)",
+      "openalexId": "I51955386",
+      "ror": "https://ror.org/04056ja87",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of Thrace (or Democritus University of Thrace)",
+      "openalexId": "I147962203",
+      "ror": "https://ror.org/03bfqnx40",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of West Attica (merged TEI of Athens and TEI of Piraeus)",
+      "openalexId": "I51955386",
+      "ror": "https://ror.org/04056ja87",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "University of Western Macedonia (absorbed TEI of Western Macedonia)",
+      "openalexId": "I89506807",
+      "ror": "https://ror.org/00a5pe906",
+      "countryCode": "GR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"University of Western Macedonia\""
+    }
+  ]
+}

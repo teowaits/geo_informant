@@ -1,0 +1,27 @@
+{
+  "id": "example-consortium",
+  "displayName": "Example Consortium (Country)",
+  "countryHint": "US",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Example University",
+      "openalexId": "I27837315",
+      "ror": "https://ror.org/00cvxb145",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Example Research Institute",
+      "openalexId": "I4210123456",
+      "ror": "https://ror.org/012345678",
+      "countryCode": "US",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "optional free-text note"
+    }
+  ]
+}

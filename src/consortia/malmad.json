@@ -1,0 +1,180 @@
+{
+  "id": "malmad",
+  "displayName": "MALMAD (Israel Inter-University Center for e-Resources)",
+  "countryHint": "IL",
+  "taType": "hybrid",
+  "capped": "no",
+  "members": [
+    {
+      "displayName": "Agricultural Research Organization Volcani Center",
+      "openalexId": "I376102",
+      "ror": "https://ror.org/05hbrxp80",
+      "countryCode": "IL",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ariel University",
+      "openalexId": "I52170813",
+      "ror": "https://ror.org/03nz8qe97",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Bar-Ilan University",
+      "openalexId": "I13955877",
+      "ror": "https://ror.org/03kgsv495",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ben-Gurion University of the Negev",
+      "openalexId": "I124227911",
+      "ror": "https://ror.org/05tkyf982",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Geological Survey of Israel",
+      "openalexId": "I4210161746",
+      "ror": "https://ror.org/058nry849",
+      "countryCode": "IL",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hebrew University of Jerusalem",
+      "openalexId": "I197251160",
+      "ror": "https://ror.org/03qxff017",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Holon Institute of Technology",
+      "openalexId": "I157943965",
+      "ror": "https://ror.org/02prqh017",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Israel Institute for Biological Research",
+      "openalexId": "I104146711",
+      "ror": "https://ror.org/05atez085",
+      "countryCode": "IL",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Kibbutzim College of Education Technology and the Arts",
+      "openalexId": "I4210139539",
+      "ror": "https://ror.org/0349v4t59",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Kinneret Academic College",
+      "openalexId": "I4387153753",
+      "ror": "https://ror.org/05402ng93",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Netanya Academic College",
+      "openalexId": "I55693919",
+      "ror": "https://ror.org/03d7p8g51",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Oranim Academic College of Education",
+      "openalexId": "I107326029",
+      "ror": "https://ror.org/01539v588",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "ORT Braude College",
+      "openalexId": "I231622532",
+      "ror": "https://ror.org/004af2v94",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Peres Academic Center",
+      "openalexId": "I3131684620",
+      "ror": "https://ror.org/00ge2jh15",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Reichman University",
+      "openalexId": "I138898306",
+      "ror": "https://ror.org/01px5cv07",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Ruppin Academic Center",
+      "openalexId": "I2802112877",
+      "ror": "https://ror.org/0361c8163",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Sami Shamoon College of Engineering",
+      "openalexId": "I3129975082",
+      "ror": "https://ror.org/011aa4g29",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Technion Israel Institute of Technology",
+      "openalexId": "I174306211",
+      "ror": "https://ror.org/03qryx823",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Tel Aviv University",
+      "openalexId": "I16391192",
+      "ror": "https://ror.org/04mhzgx49",
+      "countryCode": "IL",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

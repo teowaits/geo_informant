@@ -1,0 +1,18 @@
+{
+  "id": "unam",
+  "displayName": "UNAM (Universidad Nacional Autónoma de México)",
+  "countryHint": "MX",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Universidad Nacional Autonoma de Mexico (UNAM)",
+      "openalexId": "I8961855",
+      "ror": "https://ror.org/01tmp8f25",
+      "countryCode": "MX",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "searched as \"Universidad Nacional Autonoma de Mexico\""
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "id": "b-on",
+  "displayName": "b-on (Biblioteca do Conhecimento Online)",
+  "countryHint": "PT",
+  "taType": "hybrid",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao",
+      "openalexId": "I4387155335",
+      "ror": "https://ror.org/01y0vz750",
+      "countryCode": "PT",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Banco de Portugal",
+      "openalexId": "I50310733",
+      "ror": "https://ror.org/05hz4mv11",
+      "countryCode": "PT",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Biblioteca Nacional de Portugal",
+      "openalexId": "I4210120400",
+      "ror": "https://ror.org/02jvwwy41",
+      "countryCode": "PT",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Cooperativa de Ensino Superior Politecnico e Universitario",
+      "openalexId": "I4210096930",
+      "ror": "https://ror.org/00w7bj245",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Egas Moniz Cooperativa de Ensino Superior CRL",
+      "openalexId": "I4403386737",
+      "ror": "https://ror.org/05j5esv78",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "ENSILIS Educacao e Formacao Unipessoal Lda",
+      "openalexId": "I4405253456",
+      "ror": "https://ror.org/00p9xg744",
+      "countryCode": "PT",
+      "type": "company",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Escola Superior de Enfermagem de Coimbra",
+      "openalexId": "I56243300",
+      "ror": "https://ror.org/03c3y8w73",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Escola Superior de Enfermagem de Lisboa",
+      "openalexId": "I4210113263",
+      "ror": "https://ror.org/027065c48",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Escola Superior de Enfermagem do Porto",
+      "openalexId": "I4210123501",
+      "ror": "https://ror.org/03562fh87",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Escola Superior de Hotelaria e Turismo do Estoril",
+      "openalexId": "I4210117979",
+      "ror": "https://ror.org/02nr1jd69",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Escola Superior Nautica Infante D Henrique",
+      "openalexId": "I3132064731",
+      "ror": "https://ror.org/01xdt7541",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Fundacao Champalimaud",
+      "openalexId": "I4405252512",
+      "ror": "https://ror.org/007rd1x46",
+      "countryCode": "PT",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Fundacao Minerva",
+      "openalexId": "I4401200244",
+      "ror": "https://ror.org/056g0b798",
+      "countryCode": "PT",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Gulbenkian Institute for Molecular Medicine",
+      "openalexId": "I4405252639",
+      "ror": "https://ror.org/0346k0491",
+      "countryCode": "PT",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Hospital de Vila Franca de Xira",
+      "openalexId": "I4210140419",
+      "ror": "https://ror.org/03nk3j490",
+      "countryCode": "PT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciencia",
+      "openalexId": "I4210166615",
+      "ror": "https://ror.org/05fa8ka61",
+      "countryCode": "PT",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Infarmed Autoridade Nacional do Medicamento e Produtos de Saude IP",
+      "openalexId": "I4387153892",
+      "ror": "https://ror.org/05pczjj75",
+      "countryCode": "PT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Nacional de Medicina Legal e Ciencias Forenses",
+      "openalexId": "I134168995",
+      "ror": "https://ror.org/04zc40243",
+      "countryCode": "PT",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Nacional de Saude Doutor Ricardo Jorge",
+      "openalexId": "I4210134464",
+      "ror": "https://ror.org/03hq46410",
+      "countryCode": "MZ",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico da Guarda",
+      "openalexId": "I4210103026",
+      "ror": "https://ror.org/02463v873",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Beja",
+      "openalexId": "I2802390120",
+      "ror": "https://ror.org/00t9n0h58",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Instituto Politecnico de Braganca",
+      "openalexId": "I4210092303",
+      "ror": "https://ror.org/00prsav78",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Instituto Politecnico de Castelo Branco",
+      "openalexId": "I144926016",
+      "ror": "https://ror.org/004s18446",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Coimbra",
+      "openalexId": "I293362453",
+      "ror": "https://ror.org/01n8x4993",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Instituto Politecnico de Leiria",
+      "openalexId": "I169427155",
+      "ror": "https://ror.org/010dvvh94",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Lisboa",
+      "openalexId": "I203847022",
+      "ror": "https://ror.org/04ea70f07",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Instituto Politecnico de Portalegre",
+      "openalexId": "I4210165014",
+      "ror": "https://ror.org/05vnksv67",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Santarem",
+      "openalexId": "I4210114793",
+      "ror": "https://ror.org/02bbx2g30",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Setubal",
+      "openalexId": "I4210102653",
+      "ror": "https://ror.org/01bvjz807",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Tomar",
+      "openalexId": "I4210126619",
+      "ror": "https://ror.org/03gsfpp62",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Viana do Castelo",
+      "openalexId": "I192341844",
+      "ror": "https://ror.org/03w6kry90",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico de Viseu",
+      "openalexId": "I56125125",
+      "ror": "https://ror.org/0235kxk33",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Instituto Politecnico do Cavado e do Ave",
+      "openalexId": "I185808892",
+      "ror": "https://ror.org/0448qsq10",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Politecnico do Porto",
+      "openalexId": "I83863532",
+      "ror": "https://ror.org/04988re48",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Instituto Portugues do Mar e da Atmosfera",
+      "openalexId": "I242975827",
+      "ror": "https://ror.org/01sp7nd78",
+      "countryCode": "PT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Portugues do Sangue e da Transplantacao IP",
+      "openalexId": "I4387154533",
+      "ror": "https://ror.org/02r8brs23",
+      "countryCode": "PT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Universitario de Ciencias Psicologicas Sociais e da Vida",
+      "openalexId": "I4210102116",
+      "ror": "https://ror.org/019yg0716",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Instituto Universitario Militar",
+      "openalexId": "I4403386575",
+      "ror": "https://ror.org/029me2p54",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "International Iberian Nanotechnology Laboratory",
+      "openalexId": "I4210141319",
+      "ror": "https://ror.org/04dv3aq25",
+      "countryCode": "PT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "ISCTE-Instituto Universitario de Lisboa",
+      "openalexId": "I110026055",
+      "ror": "https://ror.org/014837179",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Laboratorio Nacional de Energia e Geologia",
+      "openalexId": "I4210097709",
+      "ror": "https://ror.org/00w7v1v77",
+      "countryCode": "PT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Laboratorio Nacional de Engenharia Civil",
+      "openalexId": "I66947310",
+      "ror": "https://ror.org/03bvw9g02",
+      "countryCode": "PT",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Maiêutica -Cooperativa de Ensino Superior, C.R.L."
+    },
+    {
+      "displayName": "Santa Casa da Misericordia de Lisboa",
+      "openalexId": "I4405253220",
+      "ror": "https://ror.org/00dx9kg40",
+      "countryCode": "PT",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Unidade Local de Saúde de Coimbra, E.P.E",
+      "openalexId": "I2802025818",
+      "ror": "https://ror.org/04032fz76",
+      "countryCode": "PT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Unidade Local de Saúde de Santo Antonio, E.P.E.",
+      "openalexId": "I4405257367",
+      "ror": "https://ror.org/056gkfq80",
+      "countryCode": "PT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Unidade Local de Saúde de São José, E.P.E.",
+      "openalexId": "I4210095157",
+      "ror": "https://ror.org/00k6r3f30",
+      "countryCode": "PT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Unidade Local de Saúde de Viseu Dão-Lafões, E.P.E.",
+      "openalexId": "I4405260473",
+      "ror": "https://ror.org/03szevt88",
+      "countryCode": "PT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Unidade Local de Saúde do Estuario do Tejo, E.P.E.",
+      "openalexId": "I4405260793",
+      "ror": "https://ror.org/049cs4442",
+      "countryCode": "PT",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade Aberta",
+      "openalexId": "I201025148",
+      "ror": "https://ror.org/02rv3w387",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade Autonoma de Lisboa",
+      "openalexId": "I4210119063",
+      "ror": "https://ror.org/01ryrwk91",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade Catolica Portuguesa",
+      "openalexId": "I25169866",
+      "ror": "https://ror.org/03b9snr86",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade da Beira Interior",
+      "openalexId": "I161321875",
+      "ror": "https://ror.org/03nf36p02",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade da Madeira",
+      "openalexId": "I58028834",
+      "ror": "https://ror.org/0442zbe52",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade de Aveiro",
+      "openalexId": "I60858718",
+      "ror": "https://ror.org/00nt41z93",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade de Coimbra",
+      "openalexId": "I76903346",
+      "ror": "https://ror.org/04z8k9a98",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade de Evora",
+      "openalexId": "I21803372",
+      "ror": "https://ror.org/02gyps716",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade de Lisboa",
+      "openalexId": "I141596103",
+      "ror": "https://ror.org/01c27hj86",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade de Tras-os-Montes e Alto Douro",
+      "openalexId": "I155381812",
+      "ror": "https://ror.org/03qc8vh97",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade do Algarve",
+      "openalexId": "I71503853",
+      "ror": "https://ror.org/014g34x36",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade do Minho",
+      "openalexId": "I99682543",
+      "ror": "https://ror.org/037wpkx04",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade do Porto",
+      "openalexId": "I182534213",
+      "ror": "https://ror.org/043pwc612",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade dos Acores",
+      "openalexId": "I115891769",
+      "ror": "https://ror.org/04276xd64",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade Fernando Pessoa",
+      "openalexId": "I157071867",
+      "ror": "https://ror.org/04h8e7606",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade Lusofona de Humanidades e Tecnologias",
+      "openalexId": "I4405259749",
+      "ror": "https://ror.org/02nmqyx36",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Universidade Nova de Lisboa",
+      "openalexId": "I83558840",
+      "ror": "https://ror.org/02xankh89",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Universidade Portucalense Infante Dom Henrique",
+      "openalexId": "I4210153204",
+      "ror": "https://ror.org/05wm6p530",
+      "countryCode": "PT",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    }
+  ]
+}

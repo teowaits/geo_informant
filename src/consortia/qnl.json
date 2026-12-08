@@ -1,0 +1,372 @@
+{
+  "id": "qnl",
+  "displayName": "QNL (Qatar National Library)",
+  "countryHint": "QA",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "AFG College with the University of Aberdeen"
+    },
+    {
+      "displayName": "Ahmed Bin Mohammed Military College",
+      "openalexId": "I4210092050",
+      "ror": "https://ror.org/00c0xnf10",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Al-Ahli Hospital",
+      "openalexId": "I4210097500",
+      "ror": "https://ror.org/00qh6jg85",
+      "countryCode": "QA",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "American School of Doha",
+      "openalexId": "I4210116267",
+      "ror": "https://ror.org/02ard0m30",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Amiri Diwan",
+      "openalexId": "I4210114797",
+      "ror": "https://ror.org/01dspch42",
+      "countryCode": "QA",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Amiri Guard School"
+    },
+    {
+      "displayName": "Anti-Doping Lab Qatar"
+    },
+    {
+      "displayName": "ASPIRE Academy for Sports Excellence",
+      "openalexId": "I3131649423",
+      "ror": "https://ror.org/03jtqwv36",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Carnegie Mellon University Qatar",
+      "openalexId": "I4210089979",
+      "ror": "https://ror.org/00az5dt38",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Center for International Policy Research",
+      "openalexId": "I4405263028",
+      "ror": "https://ror.org/01gcyq186",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "City College Qatar"
+    },
+    {
+      "displayName": "City University Qatar",
+      "openalexId": "I60342839",
+      "ror": "https://ror.org/00yhnba62",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Civil Service and Government development Bureau - CGB",
+      "openalexId": "I4210142598",
+      "ror": "https://ror.org/04ex4j806",
+      "countryCode": "GB",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "searched as \"Civil Service\""
+    },
+    {
+      "displayName": "Community College of Qatar",
+      "openalexId": "I4210116586",
+      "ror": "https://ror.org/01psb9158",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Doha College",
+      "openalexId": "I4210136017",
+      "ror": "https://ror.org/041ddxq18",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Doha Institute for Graduate Studies",
+      "openalexId": "I2800828467",
+      "ror": "https://ror.org/05gd1cs26",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Equine Veterinary Medical Center",
+      "openalexId": "I4210123639",
+      "ror": "https://ror.org/02d983k79",
+      "countryCode": "QA",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Georgetown University in Qatar",
+      "openalexId": "I4210115356",
+      "ror": "https://ror.org/029e47x73",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Gulf Organisation for Research & Development",
+      "openalexId": "I4210088954",
+      "ror": "https://ror.org/013gj1r61",
+      "countryCode": "QA",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hamad Bin Khalifa University College of Islamic Studies"
+    },
+    {
+      "displayName": "Hamad Bin Khalifa University",
+      "openalexId": "I4210144839",
+      "ror": "https://ror.org/03eyq4y97",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hamad General Hospital",
+      "openalexId": "I4210103132",
+      "ror": "https://ror.org/01bgafn72",
+      "countryCode": "QA",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hamad Medical Corporation",
+      "openalexId": "I49828101",
+      "ror": "https://ror.org/02zwb6n98",
+      "countryCode": "QA",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "HEC Paris",
+      "openalexId": "I83860666",
+      "ror": "https://ror.org/0423jsj19",
+      "countryCode": "FR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Joaan Bin Jassim Academy for Defense Studies"
+    },
+    {
+      "displayName": "Lusail University - Qatar"
+    },
+    {
+      "displayName": "Ministry of Culture and Sports",
+      "openalexId": "I4210157343",
+      "ror": "https://ror.org/05xxaa629",
+      "countryCode": "QA",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ministry of Education and Higher Education Qatar",
+      "openalexId": "I1280293394",
+      "ror": "https://ror.org/01kcva023",
+      "countryCode": "SG",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 100)"
+    },
+    {
+      "displayName": "Ministry of Interior",
+      "openalexId": "I4210163604",
+      "ror": "https://ror.org/05mx0bp18",
+      "countryCode": "QA",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ministry of Muncipality and Environment"
+    },
+    {
+      "displayName": "Ministry of Public Health Qatar"
+    },
+    {
+      "displayName": "Museum of Islamic Art",
+      "openalexId": "I4210147688",
+      "ror": "https://ror.org/04b93g231",
+      "countryCode": "QA",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Orxy Universal College in Qatar"
+    },
+    {
+      "displayName": "Primary Health Care Corporation"
+    },
+    {
+      "displayName": "Qatar Central Bank",
+      "openalexId": "I109391586",
+      "ror": "https://ror.org/0146m4n64",
+      "countryCode": "QA",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Qatar Credit Bureau",
+      "openalexId": "I4210089526",
+      "ror": "https://ror.org/00bwvyk18",
+      "countryCode": "QA",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Qatar Energy LNG"
+    },
+    {
+      "displayName": "Qatar Foundation",
+      "openalexId": "I92528248",
+      "ror": "https://ror.org/01cawbq05",
+      "countryCode": "QA",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Qatar Ministry of Environment and Climate Change",
+      "openalexId": "I4210160020",
+      "ror": "https://ror.org/04ck23c90",
+      "countryCode": "QA",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Qatar Mobility Innovations Center",
+      "openalexId": "I4210092118",
+      "ror": "https://ror.org/00dgyys91",
+      "countryCode": "QA",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Qatar National Library",
+      "openalexId": "I2800397007",
+      "ror": "https://ror.org/02jv93662",
+      "countryCode": "QA",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Qatar Orthopaedic and Sports Medicine Hospital (Aspetar)",
+      "openalexId": "I4210098293",
+      "ror": "https://ror.org/00x6vsv29",
+      "countryCode": "QA",
+      "type": "healthcare",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Qatar University",
+      "openalexId": "I60342839",
+      "ror": "https://ror.org/00yhnba62",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "QatarEnergy"
+    },
+    {
+      "displayName": "QFBA Northumbria University"
+    },
+    {
+      "displayName": "Rule of Law & Anti-Corruption Center"
+    },
+    {
+      "displayName": "Sidra Medicine"
+    },
+    {
+      "displayName": "Texas A&M University at Qatar",
+      "openalexId": "I58152225",
+      "ror": "https://ror.org/03vb4dm14",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The National University of Malaysia - Qatar",
+      "openalexId": "I4405271330",
+      "ror": "https://ror.org/028pwn228",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Doha for Science & Technology",
+      "openalexId": "I4210136017",
+      "ror": "https://ror.org/041ddxq18",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "VCUQatar",
+      "openalexId": "I4210093164",
+      "ror": "https://ror.org/00k6x1e94",
+      "countryCode": "QA",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

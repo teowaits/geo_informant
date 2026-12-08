@@ -1,0 +1,330 @@
+{
+  "id": "croatian-consortium",
+  "displayName": "Croatian Academic and Research Libraries Consortium",
+  "countryHint": "HR",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Agricultural Institute Osijek",
+      "openalexId": "I4210133956",
+      "ror": "https://ror.org/02qdg4b08",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Croatian Forest Research Institute",
+      "openalexId": "I4210158666",
+      "ror": "https://ror.org/049k26g38",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Croatian Geological Survey",
+      "openalexId": "I4210108504",
+      "ror": "https://ror.org/02hmaq742",
+      "countryCode": "HR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Croatian Institute of History",
+      "openalexId": "I3018591564",
+      "ror": "https://ror.org/016xdy456",
+      "countryCode": "HR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Croatian Veterinary Institute",
+      "openalexId": "I4210112525",
+      "ror": "https://ror.org/01svwyw14",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Energy Institute Hrvoje Pozar",
+      "openalexId": "I4210137135",
+      "ror": "https://ror.org/03azy6w67",
+      "countryCode": "HR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Hydrographic Institute of the Republic of Croatia"
+    },
+    {
+      "displayName": "Institute for Adriatic Crops and Karst Reclamation",
+      "openalexId": "I4210140974",
+      "ror": "https://ror.org/04a3nbd69",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute for Anthropological Research",
+      "openalexId": "I4210088013",
+      "ror": "https://ror.org/001xj8m36",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute for Development and International Relations",
+      "openalexId": "I4210140660",
+      "ror": "https://ror.org/04kzdy639",
+      "countryCode": "HR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute for Medical Research and Occupational Health",
+      "openalexId": "I4210147716",
+      "ror": "https://ror.org/052zr0n46",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute for Migration and Ethnic Studies",
+      "openalexId": "I4210140949",
+      "ror": "https://ror.org/0457prt90",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute for Social Research in Zagreb",
+      "openalexId": "I3133182661",
+      "ror": "https://ror.org/03egy0233",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Institute for Tourism",
+      "openalexId": "I4210155267",
+      "ror": "https://ror.org/0570n2773",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Agriculture and Tourism Poreč",
+      "openalexId": "I4210155885",
+      "ror": "https://ror.org/05a73mk94",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Art History",
+      "openalexId": "I4210097228",
+      "ror": "https://ror.org/00wmm1d15",
+      "countryCode": "HR",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Croatian Language and Linguistics",
+      "openalexId": "I262026596",
+      "ror": "https://ror.org/00tqhym28",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Economics Zagreb",
+      "openalexId": "I4210101242",
+      "ror": "https://ror.org/016a9kk10",
+      "countryCode": "HR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Ethnology and Folklore Research",
+      "openalexId": "I3019978174",
+      "ror": "https://ror.org/04mpn1847",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Oceanography and Fisheries",
+      "openalexId": "I4210156528",
+      "ror": "https://ror.org/04ma0p518",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Philosophy",
+      "openalexId": "I4210088627",
+      "ror": "https://ror.org/005gbx671",
+      "countryCode": "RU",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Physics",
+      "openalexId": "I4210132712",
+      "ror": "https://ror.org/03c59nw07",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Institute of Public Finance",
+      "openalexId": "I4210111212",
+      "ror": "https://ror.org/0229a6d71",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Ivo Pilar Institute of Social Sciences"
+    },
+    {
+      "displayName": "Josip Juraj Strossmayer University of Osijek",
+      "openalexId": "I51314090",
+      "ror": "https://ror.org/05sw4wc49",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Juraj Dobrila University of Pula",
+      "openalexId": "I25607154",
+      "ror": "https://ror.org/006ks2460",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Meteorological and Hydrological Service",
+      "openalexId": "I1289196864",
+      "ror": "https://ror.org/02w95hf30",
+      "countryCode": "HR",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "Old Church Slavonic Institute in Zagreb",
+      "openalexId": "I2799619395",
+      "ror": "https://ror.org/04sdd2113",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "Ruđer Bošković Institute",
+      "openalexId": "I4210123216",
+      "ror": "https://ror.org/02mw21745",
+      "countryCode": "HR",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "The Institute of Archaeology",
+      "openalexId": "I4210096667",
+      "ror": "https://ror.org/00tnkbn59",
+      "countryCode": "RU",
+      "type": "facility",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University North",
+      "openalexId": "I4210105025",
+      "ror": "https://ror.org/01afbkc02",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Dubrovnik",
+      "openalexId": "I180629606",
+      "ror": "https://ror.org/05yptqp13",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Rijeka",
+      "openalexId": "I154347574",
+      "ror": "https://ror.org/05r8dqr10",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Slavonski Brod",
+      "openalexId": "I4210148273",
+      "ror": "https://ror.org/0487vq079",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Split",
+      "openalexId": "I92251255",
+      "ror": "https://ror.org/00m31ft63",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Zadar",
+      "openalexId": "I56033108",
+      "ror": "https://ror.org/00t89vb53",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    },
+    {
+      "displayName": "University of Zagreb",
+      "openalexId": "I181343428",
+      "ror": "https://ror.org/00mv6sv71",
+      "countryCode": "HR",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": null
+    }
+  ]
+}

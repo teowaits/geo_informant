@@ -1,0 +1,453 @@
+{
+  "id": "bibsam",
+  "displayName": "Bibsam (Swedish National Library Consortium)",
+  "countryHint": "SE",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Blekinge Tekniska Hogskola",
+      "openalexId": "I52719799",
+      "ror": "https://ror.org/0093a8w51",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Chalmers tekniska hogskola",
+      "openalexId": "I66862912",
+      "ror": "https://ror.org/040wg7k59",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Ersta Skondal Bracke hogskola",
+      "openalexId": "I75511499",
+      "ror": "https://ror.org/00ajvsd91",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Folkhalsomyndigheten",
+      "openalexId": "I1320184640",
+      "ror": "https://ror.org/05x4m5564",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Forskningsradet for miljo areella naringar och samhallsbyggande",
+      "openalexId": "I4210121103",
+      "ror": "https://ror.org/03pjs1y45",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Forsvarshogskolan",
+      "openalexId": "I101466613",
+      "ror": "https://ror.org/04mj8af82",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Forsvarsmakten",
+      "openalexId": "I1289187217",
+      "ror": "https://ror.org/04qn5a624",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Goteborgs Universitet",
+      "openalexId": "I881427289",
+      "ror": "https://ror.org/01tm6cn81",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Gymnastik och Idrottshogskolan",
+      "openalexId": "I4210136707",
+      "ror": "https://ror.org/046hach49",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Handelshogskolan i Stockholm",
+      "openalexId": "I180242103",
+      "ror": "https://ror.org/01s5jzh92",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Havs och vattenmyndigheten",
+      "openalexId": "I4210094408",
+      "ror": "https://ror.org/00ht4dp10",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Hogskolan Dalarna",
+      "openalexId": "I122274158",
+      "ror": "https://ror.org/000hdh770",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hogskolan i Boras",
+      "openalexId": "I992397",
+      "ror": "https://ror.org/01fdxwh83",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hogskolan i Gavle",
+      "openalexId": "I4210141702",
+      "ror": "https://ror.org/043fje207",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Hogskolan i Halmstad",
+      "openalexId": "I746986",
+      "ror": "https://ror.org/03h0qfp10",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Hogskolan i Skovde",
+      "openalexId": "I205158640",
+      "ror": "https://ror.org/051mrsz47",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Hogskolan Kristianstad",
+      "openalexId": "I193278943",
+      "ror": "https://ror.org/00tkrft03",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Hogskolan Vast",
+      "openalexId": "I110263422",
+      "ror": "https://ror.org/0257kt353",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "IVL Svenska Miljoinstitutet AB",
+      "openalexId": "I4210114607",
+      "ror": "https://ror.org/020r6p262",
+      "countryCode": "SE",
+      "type": "nonprofit",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Jonkoping University",
+      "openalexId": "I94616838",
+      "ror": "https://ror.org/03t54am93",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Jordbruksverket",
+      "openalexId": "I1333694842",
+      "ror": "https://ror.org/002qv2715",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Karlstads Universitet",
+      "openalexId": "I43968019",
+      "ror": "https://ror.org/05s754026",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Karolinska Institutet",
+      "openalexId": "I28166907",
+      "ror": "https://ror.org/056d84691",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Kungliga Tekniska Hogskolan",
+      "openalexId": "I86987016",
+      "ror": "https://ror.org/026vcq606",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Lakemedelsverket",
+      "openalexId": "I1319126558",
+      "ror": "https://ror.org/0356c4a29",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Linkopings Universitet",
+      "openalexId": "I102134673",
+      "ror": "https://ror.org/05ynxx418",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Linneuniversitet"
+    },
+    {
+      "displayName": "Lulea Tekniska Universitet",
+      "openalexId": "I190632392",
+      "ror": "https://ror.org/016st3p78",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Lunds Universitet",
+      "openalexId": "I187531555",
+      "ror": "https://ror.org/012a77v79",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Malardalens Hogskola",
+      "openalexId": "I82509713",
+      "ror": "https://ror.org/033vfbz75",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Malmo Universitet",
+      "openalexId": "I183111857",
+      "ror": "https://ror.org/05wp7an13",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Mittuniversitetet",
+      "openalexId": "I56475706",
+      "ror": "https://ror.org/019k1pd13",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Naturhistoriska riksmuseet",
+      "openalexId": "I2801711128",
+      "ror": "https://ror.org/05k323c76",
+      "countryCode": "SE",
+      "type": "archive",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Naturvardsverket",
+      "openalexId": "I4210123941",
+      "ror": "https://ror.org/02y7nf053",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Orebro Universitet",
+      "openalexId": "I26437253",
+      "ror": "https://ror.org/05kytsw45",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Patent och Registreringsverket",
+      "openalexId": "I2800350233",
+      "ror": "https://ror.org/019gpcj13",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Rattsmedicinalverket Linkoping",
+      "openalexId": "I2800607224",
+      "ror": "https://ror.org/02dxpep57",
+      "countryCode": "SE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 85)"
+    },
+    {
+      "displayName": "RISE Research Institutes of Sweden AB",
+      "openalexId": "I2800664555",
+      "ror": "https://ror.org/03nnxqz81",
+      "countryCode": "SE",
+      "type": "other",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Roda Korsets Hogskola",
+      "openalexId": "I2801901481",
+      "ror": "https://ror.org/01f0prq08",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Skolverket",
+      "openalexId": "I4210129026",
+      "ror": "https://ror.org/038wqs208",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Socialstyrelsen",
+      "openalexId": "I1296697866",
+      "ror": "https://ror.org/01v4pc162",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Sodertorn Hogskola",
+      "openalexId": "I129826125",
+      "ror": "https://ror.org/00d973h41",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 55)"
+    },
+    {
+      "displayName": "Sophiahemmet Hogskola",
+      "openalexId": "I140508470",
+      "ror": "https://ror.org/01aem0w72",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Statens beredning for medicinsk utvardering",
+      "openalexId": "I4405271811",
+      "ror": "https://ror.org/033eccw63",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Statens Vag och Transportforkningsinstitut",
+      "openalexId": "I4405271811",
+      "ror": "https://ror.org/033eccw63",
+      "countryCode": "SE",
+      "type": "government",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Stockholms Universitet",
+      "openalexId": "I161593684",
+      "ror": "https://ror.org/05f0yaq80",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Sveriges lantbruksuniversitet",
+      "openalexId": "I298625061",
+      "ror": "https://ror.org/02yy8x990",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Totalforsvarets Forskningsinstitut",
+      "openalexId": "I1291458624",
+      "ror": "https://ror.org/0470cgs30",
+      "countryCode": "SE",
+      "type": "funder",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 125)"
+    },
+    {
+      "displayName": "Umea Universitet",
+      "openalexId": "I90267481",
+      "ror": "https://ror.org/05kb8h459",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Uppsala Universitet",
+      "openalexId": "I123387679",
+      "ror": "https://ror.org/048a87296",
+      "countryCode": "SE",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "btaa",
+  "displayName": "BTAA (Big Ten Academic Alliance)",
+  "countryHint": "US",
+  "taType": "hybrid+OA",
+  "capped": "yes",
+  "members": [
+    {
+      "displayName": "Indiana University - Bloomington",
+      "openalexId": "I4210119109",
+      "ror": "https://ror.org/02k40bc56",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Indiana University Indianapolis",
+      "openalexId": "I4388446366",
+      "ror": "https://ror.org/03eftgw80",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "Michigan State University",
+      "openalexId": "I87216513",
+      "ror": "https://ror.org/05hs6h993",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Northwestern University",
+      "openalexId": "I111979921",
+      "ror": "https://ror.org/000e0be47",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Pennsylvania State University",
+      "openalexId": "I130769515",
+      "ror": "https://ror.org/04p491231",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "Purdue University",
+      "openalexId": "I2801333002",
+      "ror": "https://ror.org/05p8z3f47",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 95)"
+    },
+    {
+      "displayName": "Rutgers University",
+      "openalexId": "I102322142",
+      "ror": "https://ror.org/05vt9qd57",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "University of Chicago",
+      "openalexId": "I40347166",
+      "ror": "https://ror.org/024mw5h28",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "University of Illinois - Urbana-Champaign",
+      "openalexId": "I157725225",
+      "ror": "https://ror.org/047426m28",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Iowa",
+      "openalexId": "I126307644",
+      "ror": "https://ror.org/036jqmy94",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Maryland",
+      "openalexId": "I4210122018",
+      "ror": "https://ror.org/03r8q5f36",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "University of Michigan - Ann Arbor",
+      "openalexId": "I27837315",
+      "ror": "https://ror.org/00jmfr291",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Minnesota - Twin Cities",
+      "openalexId": "I130238516",
+      "ror": "https://ror.org/017zqws13",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "University of Nebraska - Lincoln",
+      "openalexId": "I114395901",
+      "ror": "https://ror.org/043mer456",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Oregon",
+      "openalexId": "I181233156",
+      "ror": "https://ror.org/0293rh119",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "via ROR+Wikidata (score 135)"
+    },
+    {
+      "displayName": "University of Washington",
+      "openalexId": "I201448701",
+      "ror": "https://ror.org/00cvxb145",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    },
+    {
+      "displayName": "University of Wisconsin - Madison",
+      "openalexId": "I135310074",
+      "ror": "https://ror.org/01y2jtd41",
+      "countryCode": "US",
+      "type": "education",
+      "isSuperSystem": false,
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter"
+    }
+  ]
+}
