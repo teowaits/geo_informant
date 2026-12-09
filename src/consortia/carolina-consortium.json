@@ -19,7 +19,9 @@
       "ror": "https://ror.org/00aj75s74",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I109072018",
+      "isSuperSystem": false
     },
     {
       "displayName": "Campbell University",
@@ -44,7 +46,9 @@
       "ror": "https://ror.org/03mwnnn55",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I171231263",
+      "isSuperSystem": false
     },
     {
       "displayName": "Clemson University",
@@ -96,35 +100,45 @@
       "ror": "https://ror.org/02n5cs023",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I65399651",
+      "isSuperSystem": false
     },
     {
       "displayName": "Elon University",
       "ror": "https://ror.org/01szgyb91",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I170164250",
+      "isSuperSystem": false
     },
     {
       "displayName": "Fayetteville State University",
       "ror": "https://ror.org/03rj92e31",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I184654094",
+      "isSuperSystem": false
     },
     {
       "displayName": "Furman University",
       "ror": "https://ror.org/04ytb9n23",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I86115722",
+      "isSuperSystem": false
     },
     {
       "displayName": "Gardner Webb University",
       "ror": "https://ror.org/02gj0v433",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I65542365",
+      "isSuperSystem": false
     },
     {
       "displayName": "High Point University",
@@ -140,28 +154,36 @@
       "ror": "https://ror.org/05bggyp09",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I126683464",
+      "isSuperSystem": false
     },
     {
       "displayName": "Levine Cancer Institute Concord",
       "ror": "https://ror.org/0174nh398",
       "countryCode": "US",
       "type": "healthcare",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210100342",
+      "isSuperSystem": false
     },
     {
       "displayName": "Meredith College",
       "ror": "https://ror.org/02g0yj703",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I20486536",
+      "isSuperSystem": false
     },
     {
       "displayName": "North Carolina Agricultural and Technical State University",
       "ror": "https://ror.org/02aze4h65",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I35777872",
+      "isSuperSystem": false
     },
     {
       "displayName": "North Carolina Central University",
@@ -186,14 +208,18 @@
       "ror": "https://ror.org/05x8hy709",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I104029552",
+      "isSuperSystem": false
     },
     {
       "displayName": "Presbyterian College",
       "ror": "https://ror.org/01s9sxm36",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I137582240",
+      "isSuperSystem": false
     },
     {
       "displayName": "Sanger Heart and Vascular Center"
@@ -212,35 +238,45 @@
       "ror": "https://ror.org/017c6at71",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I87097829",
+      "isSuperSystem": false
     },
     {
       "displayName": "UNC Charlotte",
       "ror": "https://ror.org/016bysn57",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I71966907",
+      "isSuperSystem": false
     },
     {
       "displayName": "UNC Greensboro",
       "ror": "https://ror.org/04fnxsj42",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I169335092",
+      "isSuperSystem": false
     },
     {
       "displayName": "UNC Pembroke",
       "ror": "https://ror.org/016bysn57",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I71966907",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of North Carolina Wilmington",
       "ror": "https://ror.org/02t0qr014",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I153901656",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of South Carolina Aiken",
@@ -283,7 +319,9 @@
       "ror": "https://ror.org/04m6dqx50",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I129444848",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of South Carolina Sumter",
@@ -326,7 +364,9 @@
       "ror": "https://ror.org/010h78f45",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I103406327",
+      "isSuperSystem": false
     },
     {
       "displayName": "Wingate University",

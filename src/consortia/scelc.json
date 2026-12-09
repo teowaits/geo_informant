@@ -10,14 +10,18 @@
       "ror": "https://ror.org/05hr6q169",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4584351",
+      "isSuperSystem": false
     },
     {
       "displayName": "Alliant International University",
       "ror": "https://ror.org/04k8zab17",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I126533617",
+      "isSuperSystem": false
     },
     {
       "displayName": "Azusa Pacific University",
@@ -33,7 +37,9 @@
       "ror": "https://ror.org/02han2n82",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I152479009",
+      "isSuperSystem": false
     },
     {
       "displayName": "California Baptist University",
@@ -49,7 +55,9 @@
       "ror": "https://ror.org/01qcqyr62",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I35778689",
+      "isSuperSystem": false
     },
     {
       "displayName": "California Lutheran University",
@@ -65,7 +73,9 @@
       "ror": "https://ror.org/04v097707",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I194388944",
+      "isSuperSystem": false
     },
     {
       "displayName": "California State University Dominguez Hills",
@@ -81,14 +91,18 @@
       "ror": "https://ror.org/0294hxs80",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I27825529",
+      "isSuperSystem": false
     },
     {
       "displayName": "California State University Monterey Bay",
       "ror": "https://ror.org/00mjdtw98",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I135369504",
+      "isSuperSystem": false
     },
     {
       "displayName": "California State University San Bernardino",
@@ -104,14 +118,18 @@
       "ror": "https://ror.org/04mmv7r89",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I45973442",
+      "isSuperSystem": false
     },
     {
       "displayName": "Chapman University",
       "ror": "https://ror.org/0452jzg20",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I185071736",
+      "isSuperSystem": false
     },
     {
       "displayName": "Charles Drew University of Medicine and Science",
@@ -127,14 +145,18 @@
       "ror": "https://ror.org/01z1vct10",
       "countryCode": "US",
       "type": "healthcare",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210110459",
+      "isSuperSystem": false
     },
     {
       "displayName": "Claremont Colleges",
       "ror": "https://ror.org/03xaz7s88",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I872248612",
+      "isSuperSystem": true
     },
     {
       "displayName": "Claremont Graduate University",
@@ -159,14 +181,18 @@
       "ror": "https://ror.org/056d3gw71",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I172039944",
+      "isSuperSystem": false
     },
     {
       "displayName": "Fielding Graduate University",
       "ror": "https://ror.org/04csg5w40",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I67206655",
+      "isSuperSystem": false
     },
     {
       "displayName": "Harvey Mudd College",
@@ -182,7 +208,9 @@
       "ror": "https://ror.org/05f5b3h44",
       "countryCode": "US",
       "type": "healthcare",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4387154109",
+      "isSuperSystem": false
     },
     {
       "displayName": "Kansas Health Science Center"
@@ -201,7 +229,9 @@
       "ror": "https://ror.org/04bj28v14",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I26347476",
+      "isSuperSystem": false
     },
     {
       "displayName": "Loyola Marymount University",
@@ -226,28 +256,36 @@
       "ror": "https://ror.org/01c8f2y33",
       "countryCode": "US",
       "type": "facility",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I95850191",
+      "isSuperSystem": false
     },
     {
       "displayName": "Mount Saint Mary's University",
       "ror": "https://ror.org/00jkdhd30",
       "countryCode": "PH",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210093156",
+      "isSuperSystem": false
     },
     {
       "displayName": "Naval Medical Center San Diego",
       "ror": "https://ror.org/02n14ez29",
       "countryCode": "US",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "healthcare",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I1296080982",
+      "isSuperSystem": false
     },
     {
       "displayName": "Occidental College",
       "ror": "https://ror.org/01mxmpy39",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I72903472",
+      "isSuperSystem": false
     },
     {
       "displayName": "Pacific Oaks College",
@@ -272,14 +310,18 @@
       "ror": "https://ror.org/0197n2v40",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I141778976",
+      "isSuperSystem": false
     },
     {
       "displayName": "Point Loma Nazarene University",
       "ror": "https://ror.org/02rsjqy82",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I98607628",
+      "isSuperSystem": false
     },
     {
       "displayName": "Pomona College",
@@ -294,29 +336,37 @@
       "displayName": "RAND Corporation",
       "ror": "https://ror.org/00f2z7n96",
       "countryCode": "US",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "nonprofit",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I1309849503",
+      "isSuperSystem": false
     },
     {
       "displayName": "Saint Mary's College of California",
       "ror": "https://ror.org/01hgj5t98",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I177081203",
+      "isSuperSystem": false
     },
     {
       "displayName": "Saint Mary's University",
       "ror": "https://ror.org/00jkdhd30",
       "countryCode": "PH",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210093156",
+      "isSuperSystem": false
     },
     {
       "displayName": "San Diego State University",
       "ror": "https://ror.org/0264fdx42",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I26538001",
+      "isSuperSystem": false
     },
     {
       "displayName": "San Francisco State University",
@@ -331,15 +381,19 @@
       "displayName": "Sanford Burnham Prebys Medical Discovery Institute",
       "ror": "https://ror.org/03m1g2s55",
       "countryCode": "US",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "nonprofit",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I188891513",
+      "isSuperSystem": false
     },
     {
       "displayName": "Santa Barbara and Ventura Colleges of Law",
       "ror": "https://ror.org/025wqj346",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210115629",
+      "isSuperSystem": false
     },
     {
       "displayName": "Santa Clara University",
@@ -364,7 +418,9 @@
       "ror": "https://ror.org/00p55jd14",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I16970960",
+      "isSuperSystem": false
     },
     {
       "displayName": "Soka University of America",
@@ -380,7 +436,9 @@
       "ror": "https://ror.org/011wpwt21",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I47636678",
+      "isSuperSystem": false
     },
     {
       "displayName": "Southwestern University",
@@ -405,35 +463,45 @@
       "ror": "https://ror.org/04sv9xq20",
       "countryCode": "US",
       "type": "nonprofit",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210157289",
+      "isSuperSystem": false
     },
     {
       "displayName": "The Chicago School of Professional Psychology",
       "ror": "https://ror.org/02vrd8j29",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I901983671",
+      "isSuperSystem": false
     },
     {
       "displayName": "The Scripps Research Institute",
       "ror": "https://ror.org/02dxx6824",
       "countryCode": "US",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "nonprofit",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I123431417",
+      "isSuperSystem": false
     },
     {
       "displayName": "Translational Genomics Research Institute",
       "ror": "https://ror.org/02hfpnk21",
       "countryCode": "US",
       "type": "facility",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I1284308235",
+      "isSuperSystem": false
     },
     {
       "displayName": "Trinity University",
       "ror": "https://ror.org/00t8gz605",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I60060512",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of La Verne",
@@ -449,7 +517,9 @@
       "ror": "https://ror.org/03jbbze48",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I160856358",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Southern California",
@@ -483,7 +553,9 @@
       "ror": "https://ror.org/05ma4gw77",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I119942576",
+      "isSuperSystem": false
     },
     {
       "displayName": "Western University of Health Sciences",

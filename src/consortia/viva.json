@@ -46,7 +46,9 @@
       "ror": "https://ror.org/03d3pnq21",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I200450580",
+      "isSuperSystem": false
     },
     {
       "displayName": "Christopher Newport University",
@@ -71,14 +73,18 @@
       "ror": "https://ror.org/04xbyac61",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I2802296350",
+      "isSuperSystem": false
     },
     {
       "displayName": "Divine Mercy University",
       "ror": "https://ror.org/0308crw96",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4387153953",
+      "isSuperSystem": false
     },
     {
       "displayName": "Eastern Mennonite University",
@@ -94,14 +100,18 @@
       "ror": "https://ror.org/05tg3y165",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210162787",
+      "isSuperSystem": false
     },
     {
       "displayName": "Eastern Virginia Medical School",
       "ror": "https://ror.org/056hr4255",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I156802259",
+      "isSuperSystem": false
     },
     {
       "displayName": "Ferrum College",
@@ -117,7 +127,9 @@
       "ror": "https://ror.org/02jqj7156",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I162714631",
+      "isSuperSystem": false
     },
     {
       "displayName": "Germanna Community College",
@@ -133,14 +145,18 @@
       "ror": "https://ror.org/05fde5z47",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I151328261",
+      "isSuperSystem": false
     },
     {
       "displayName": "J Sargeant Reynolds Community College",
       "ror": "https://ror.org/02pbwqv79",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I2800951401",
+      "isSuperSystem": false
     },
     {
       "displayName": "James Madison University",
@@ -156,7 +172,9 @@
       "ror": "https://ror.org/00w4qrc49",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I67789559",
+      "isSuperSystem": false
     },
     {
       "displayName": "Longwood University",
@@ -172,21 +190,27 @@
       "ror": "https://ror.org/01wh99039",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I2802739109",
+      "isSuperSystem": false
     },
     {
       "displayName": "Mountain Empire Community College",
       "ror": "https://ror.org/04tf8qk07",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I2800645674",
+      "isSuperSystem": false
     },
     {
       "displayName": "Mountain Gateway Community College",
       "ror": "https://ror.org/05b2g5r95",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210162353",
+      "isSuperSystem": false
     },
     {
       "displayName": "New River Community College",
@@ -202,14 +226,18 @@
       "ror": "https://ror.org/030pydv62",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I103087548",
+      "isSuperSystem": false
     },
     {
       "displayName": "Northern Virginia Community College",
       "ror": "https://ror.org/04wzh0d51",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I920538115",
+      "isSuperSystem": false
     },
     {
       "displayName": "Old Dominion University",
@@ -261,7 +289,9 @@
       "ror": "https://ror.org/03zstcc67",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I182555378",
+      "isSuperSystem": false
     },
     {
       "displayName": "Rappahannock Community College",
@@ -295,14 +325,18 @@
       "ror": "https://ror.org/05w0p9h92",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I200033832",
+      "isSuperSystem": false
     },
     {
       "displayName": "Southern Virginia University",
       "ror": "https://ror.org/03a7v0208",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I178897401",
+      "isSuperSystem": false
     },
     {
       "displayName": "Southside Virginia Community College",
@@ -336,7 +370,9 @@
       "ror": "https://ror.org/04x2ven38",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I2802140220",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Lynchburg",
@@ -406,7 +442,9 @@
       "ror": "https://ror.org/01ngnm118",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I185641255",
+      "isSuperSystem": false
     },
     {
       "displayName": "Virginia Peninsula Community College",
@@ -431,7 +469,9 @@
       "ror": "https://ror.org/04esvpn06",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I11786554",
+      "isSuperSystem": false
     },
     {
       "displayName": "Virginia Wesleyan University",

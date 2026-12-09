@@ -10,21 +10,27 @@
       "ror": "https://ror.org/015m2p889",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I16038530",
+      "isSuperSystem": false
     },
     {
       "displayName": "Anglia Ruskin University",
       "ror": "https://ror.org/0009t4v78",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I51216347",
+      "isSuperSystem": false
     },
     {
       "displayName": "Arden University",
       "ror": "https://ror.org/059hhvg49",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210143921",
+      "isSuperSystem": false
     },
     {
       "displayName": "Aston University",
@@ -58,7 +64,9 @@
       "ror": "https://ror.org/0038jbq24",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I91047523",
+      "isSuperSystem": false
     },
     {
       "displayName": "Birkbeck University",
@@ -74,7 +82,9 @@
       "ror": "https://ror.org/00t67pt25",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I12870472",
+      "isSuperSystem": false
     },
     {
       "displayName": "Birmingham Newman University",
@@ -90,21 +100,27 @@
       "ror": "https://ror.org/05wwcw481",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I9300472",
+      "isSuperSystem": false
     },
     {
       "displayName": "British Antarctic Survey (NERC)",
       "ror": "https://ror.org/01rhff309",
       "countryCode": "GB",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "government",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I1319328641",
+      "isSuperSystem": false
     },
     {
       "displayName": "British Geological Survey (NERC)",
       "ror": "https://ror.org/04a7gbp98",
       "countryCode": "GB",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "government",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I139290333",
+      "isSuperSystem": false
     },
     {
       "displayName": "Brunel University",
@@ -120,14 +136,18 @@
       "ror": "https://ror.org/02q3bak66",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I19668297",
+      "isSuperSystem": false
     },
     {
       "displayName": "Canterbury Christ Church University",
       "ror": "https://ror.org/0489ggv38",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I119474363",
+      "isSuperSystem": false
     },
     {
       "displayName": "Cardiff Metropolitan University",
@@ -152,7 +172,9 @@
       "ror": "https://ror.org/047ybhc09",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4401726869",
+      "isSuperSystem": false
     },
     {
       "displayName": "Coventry University",
@@ -186,7 +208,9 @@
       "ror": "https://ror.org/01v29qb04",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I190082696",
+      "isSuperSystem": false
     },
     {
       "displayName": "Edge Hill University",
@@ -211,7 +235,9 @@
       "ror": "https://ror.org/022gstf70",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I189486483",
+      "isSuperSystem": false
     },
     {
       "displayName": "Francis Crick Institute",
@@ -227,7 +253,9 @@
       "ror": "https://ror.org/03dvm1235",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I195939026",
+      "isSuperSystem": false
     },
     {
       "displayName": "Glasgow School of Art",
@@ -261,7 +289,9 @@
       "ror": "https://ror.org/020jfw620",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210111655",
+      "isSuperSystem": false
     },
     {
       "displayName": "Heriot-Watt University",
@@ -286,14 +316,18 @@
       "ror": "https://ror.org/043jzw605",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I142947616",
+      "isSuperSystem": false
     },
     {
       "displayName": "James Hutton Institute",
       "ror": "https://ror.org/03rzp5127",
       "countryCode": "GB",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "nonprofit",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I15477984",
+      "isSuperSystem": false
     },
     {
       "displayName": "Kings College London"
@@ -330,7 +364,9 @@
       "ror": "https://ror.org/02x80b031",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I339756655",
+      "isSuperSystem": false
     },
     {
       "displayName": "Lincoln Bishop University"
@@ -376,14 +412,18 @@
       "ror": "https://ror.org/0090zs177",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I909854389",
+      "isSuperSystem": false
     },
     {
       "displayName": "London School of Hygiene and Tropical Medicine",
       "ror": "https://ror.org/00a0jsq62",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210089966",
+      "isSuperSystem": false
     },
     {
       "displayName": "London South Bank University",
@@ -399,7 +439,9 @@
       "ror": "https://ror.org/04vg4w365",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I143804889",
+      "isSuperSystem": false
     },
     {
       "displayName": "Manchester Metropolitan University",
@@ -415,21 +457,27 @@
       "ror": "https://ror.org/0431sk359",
       "countryCode": "GB",
       "type": "facility",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I114472154",
+      "isSuperSystem": false
     },
     {
       "displayName": "Medical Research Council",
       "ror": "https://ror.org/03x94j517",
       "countryCode": "GB",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "government",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I90344618",
+      "isSuperSystem": false
     },
     {
       "displayName": "Middlesex University",
       "ror": "https://ror.org/01rv4p989",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I60488453",
+      "isSuperSystem": false
     },
     {
       "displayName": "Natural Environment Research Council",
@@ -454,14 +502,18 @@
       "ror": "https://ror.org/00874hx02",
       "countryCode": "GB",
       "type": "facility",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I197940685",
+      "isSuperSystem": false
     },
     {
       "displayName": "Newcastle University",
       "ror": "https://ror.org/01kj2bm70",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I84884186",
+      "isSuperSystem": false
     },
     {
       "displayName": "Nottingham Trent University",
@@ -477,21 +529,27 @@
       "ror": "https://ror.org/049e6bc10",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I32394136",
+      "isSuperSystem": false
     },
     {
       "displayName": "Norwich Bioscience Institutes",
       "ror": "https://ror.org/006t72359",
       "countryCode": "GB",
       "type": "facility",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210088909",
+      "isSuperSystem": false
     },
     {
       "displayName": "Open University",
       "ror": "https://ror.org/02rv3w387",
       "countryCode": "PT",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I201025148",
+      "isSuperSystem": false
     },
     {
       "displayName": "Oxford Brookes University",
@@ -516,21 +574,27 @@
       "ror": "https://ror.org/05av9mn02",
       "countryCode": "GB",
       "type": "facility",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I2802566253",
+      "isSuperSystem": false
     },
     {
       "displayName": "Plymouth Marjon University",
       "ror": "https://ror.org/03f914y84",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210132580",
+      "isSuperSystem": false
     },
     {
       "displayName": "Queen Margaret University",
       "ror": "https://ror.org/002g3cb31",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I181656237",
+      "isSuperSystem": false
     },
     {
       "displayName": "Queen Mary University of London",
@@ -546,7 +610,9 @@
       "ror": "https://ror.org/00strmv13",
       "countryCode": "BD",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210096394",
+      "isSuperSystem": false
     },
     {
       "displayName": "Regent's University London",
@@ -580,7 +646,9 @@
       "ror": "https://ror.org/033byn085",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I888641300",
+      "isSuperSystem": false
     },
     {
       "displayName": "Royal Botanic Gardens Kew",
@@ -631,22 +699,28 @@
       "displayName": "Science and Technology Facilities Council",
       "ror": "https://ror.org/057g20z61",
       "countryCode": "GB",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "government",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I162524378",
+      "isSuperSystem": false
     },
     {
       "displayName": "Scotlands Rural College",
       "ror": "https://ror.org/02nfd0m25",
       "countryCode": "CN",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4405280253",
+      "isSuperSystem": false
     },
     {
       "displayName": "Senate House",
       "ror": "https://ror.org/02kzvnr24",
       "countryCode": "IN",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210118834",
+      "isSuperSystem": false
     },
     {
       "displayName": "Sheffield Hallam University",
@@ -662,7 +736,9 @@
       "ror": "https://ror.org/04vrxay34",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I31575130",
+      "isSuperSystem": false
     },
     {
       "displayName": "Southampton Solent",
@@ -678,7 +754,9 @@
       "ror": "https://ror.org/0067fqk38",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I216071944",
+      "isSuperSystem": false
     },
     {
       "displayName": "Swansea University",
@@ -694,7 +772,9 @@
       "ror": "https://ror.org/03z28gk75",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I874055015",
+      "isSuperSystem": false
     },
     {
       "displayName": "The London Business School",
@@ -728,35 +808,45 @@
       "ror": "https://ror.org/02x2mw849",
       "countryCode": "GB",
       "type": "facility",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I125680101",
+      "isSuperSystem": false
     },
     {
       "displayName": "UK Centre for Ecology & Hydrology",
       "ror": "https://ror.org/00pggkr55",
       "countryCode": "GB",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "other",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210092773",
+      "isSuperSystem": false
     },
     {
       "displayName": "UK Health Security Agency",
       "ror": "https://ror.org/018h10037",
       "countryCode": "GB",
       "type": "government",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4387153084",
+      "isSuperSystem": false
     },
     {
       "displayName": "Ulster University",
       "ror": "https://ror.org/03hab3x36",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4405260289",
+      "isSuperSystem": false
     },
     {
       "displayName": "University College London",
       "ror": "https://ror.org/02jx3x895",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I45129253",
+      "isSuperSystem": false
     },
     {
       "displayName": "University for the Creative Arts",
@@ -793,14 +883,18 @@
       "ror": "https://ror.org/0400avk24",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I147554453",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Birmingham",
       "ror": "https://ror.org/03angcq70",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I79619799",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Bolton",
@@ -852,14 +946,18 @@
       "ror": "https://ror.org/010jbqd54",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I185852735",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Chester",
       "ror": "https://ror.org/01drpwb22",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I137265193",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Chichester",
@@ -893,14 +991,18 @@
       "ror": "https://ror.org/03h2bxq36",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I177639307",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of East Anglia",
       "ror": "https://ror.org/026k5mg93",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I1118541",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of East London",
@@ -916,35 +1018,45 @@
       "ror": "https://ror.org/01nrxwf90",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I98677209",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Essex",
       "ror": "https://ror.org/02nkf1q06",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I110002522",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Exeter",
       "ror": "https://ror.org/03yghzc09",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I23923803",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Glasgow",
       "ror": "https://ror.org/00vtgdb53",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I7882870",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Gloucestershire",
       "ror": "https://ror.org/00wygct11",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I114203471",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Greenwich",
@@ -978,7 +1090,9 @@
       "ror": "https://ror.org/00xkeyj56",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I20581793",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Leeds",
@@ -994,14 +1108,18 @@
       "ror": "https://ror.org/04h699437",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I153648349",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Lincoln",
       "ror": "https://ror.org/03yeq9x20",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I51532219",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Liverpool",
@@ -1071,21 +1189,27 @@
       "ror": "https://ror.org/043071f54",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I877107187",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Saint Andrews",
       "ror": "https://ror.org/01m6ap410",
-      "countryCode": "MO",
+      "countryCode": "CN",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I4210108537",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Salford",
       "ror": "https://ror.org/01tmqtf75",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I54459138",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of South Wales",
@@ -1173,7 +1297,9 @@
       "ror": "https://ror.org/02s08xt61",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I5857645",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of the West of England Bristol",
@@ -1207,28 +1333,36 @@
       "ror": "https://ror.org/01a77tt86",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I39555362",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of West London",
       "ror": "https://ror.org/03e5mzp60",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I177463362",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Westminster",
       "ror": "https://ror.org/04ycpbx82",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I94951947",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Winchester",
       "ror": "https://ror.org/03fmjzx88",
       "countryCode": "GB",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I184461854",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of Wolverhampton",
@@ -1253,7 +1387,9 @@
       "ror": "https://ror.org/05cy4wa09",
       "countryCode": "GB",
       "type": "nonprofit",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I2802476451",
+      "isSuperSystem": false
     },
     {
       "displayName": "York Saint John University"
@@ -1262,8 +1398,10 @@
       "displayName": "The British Psychological Society (BPS)",
       "ror": "https://ror.org/0248jkv14",
       "countryCode": "GB",
-      "type": "funder",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "type": "other",
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I152113546",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of York",

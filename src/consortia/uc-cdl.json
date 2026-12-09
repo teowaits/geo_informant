@@ -37,28 +37,36 @@
       "ror": "https://ror.org/04gyf1771",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I204250578",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of California Los Angeles",
       "ror": "https://ror.org/046rm7j60",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I161318765",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of California Merced",
       "ror": "https://ror.org/00d9ah105",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I156087764",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of California Riverside",
       "ror": "https://ror.org/03nawhv43",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I103635307",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of California San Diego",
@@ -83,7 +91,9 @@
       "ror": "https://ror.org/02t274463",
       "countryCode": "US",
       "type": "education",
-      "notes": "ROR found; OpenAlex ID missing on Wikidata"
+      "notes": "ROR found; OpenAlex ID missing on Wikidata; openalex via ror filter",
+      "openalexId": "I154570441",
+      "isSuperSystem": false
     },
     {
       "displayName": "University of California Santa Cruz",
