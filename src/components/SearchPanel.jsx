@@ -1,5 +1,6 @@
 import React from 'react';
-import { COLORS, FONTS, TIME_WINDOWS, ghostBtn } from '../constants.js';
+import { COLORS, FONTS, TIME_RANGE_OPTIONS, ghostBtn } from '../constants.js';
+import { timeEndpointOrdinal } from '../utils.js';
 import ConsortiumPicker from './ConsortiumPicker.jsx';
 import InstitutionSearch from './InstitutionSearch.jsx';
 import TopicSearch from './TopicSearch.jsx';
@@ -23,6 +24,26 @@ export default function SearchPanel({
 }) {
   const isSearching = phase === 'preflight' || phase === 'running';
   const canSearch = institutions.length > 0 && !isSearching;
+
+  function setFrom(value) {
+    setTimeWindow((prev) => {
+      const next = { ...prev, from: value };
+      if (timeEndpointOrdinal(next.from) > timeEndpointOrdinal(next.to)) {
+        next.to = value;
+      }
+      return next;
+    });
+  }
+
+  function setTo(value) {
+    setTimeWindow((prev) => {
+      const next = { ...prev, to: value };
+      if (timeEndpointOrdinal(next.from) > timeEndpointOrdinal(next.to)) {
+        next.from = value;
+      }
+      return next;
+    });
+  }
 
   return (
     <section className="geo-panel">
@@ -50,16 +71,31 @@ export default function SearchPanel({
       <div className="geo-filters-row" style={{ marginBottom: 14 }}>
         <div className="geo-fg">
           <div className="geo-ctrl-label">Time window</div>
-          <select
-            className="geo-select"
-            value={timeWindow}
-            disabled={isSearching}
-            onChange={e => setTimeWindow(e.target.value)}
-          >
-            {TIME_WINDOWS.map(({ value, label }) => (
-              <option key={value} value={value}>{label}</option>
-            ))}
-          </select>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <select
+              className="geo-select"
+              value={timeWindow?.from || 'cytd'}
+              disabled={isSearching}
+              onChange={e => setFrom(e.target.value)}
+              aria-label="Time window start"
+            >
+              {TIME_RANGE_OPTIONS.map(({ value, label }) => (
+                <option key={`from-${value}`} value={value}>{label}</option>
+              ))}
+            </select>
+            <span style={{ color: COLORS.textMuted, fontFamily: FONTS.sans, fontSize: 13 }}>–</span>
+            <select
+              className="geo-select"
+              value={timeWindow?.to || 'cytd'}
+              disabled={isSearching}
+              onChange={e => setTo(e.target.value)}
+              aria-label="Time window end"
+            >
+              {TIME_RANGE_OPTIONS.map(({ value, label }) => (
+                <option key={`to-${value}`} value={value}>{label}</option>
+              ))}
+            </select>
+          </div>
         </div>
       </div>
 

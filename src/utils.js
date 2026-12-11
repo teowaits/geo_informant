@@ -1,4 +1,4 @@
-import { TIME_WINDOWS } from './constants.js';
+import { CURRENT_YEAR, DEFAULT_TIME_WINDOW } from './constants.js';
 
 // ─── ID helpers ───────────────────────────────────────────────────────────────
 
@@ -20,17 +20,62 @@ export function isSubfieldId(id) {
 
 // ─── Date windows ─────────────────────────────────────────────────────────────
 
+/** Ordinal for comparing range endpoints (cytd ≈ current year). */
+export function timeEndpointOrdinal(value) {
+  if (value === 'cytd') return CURRENT_YEAR;
+  const y = Number(value);
+  return Number.isFinite(y) ? y : CURRENT_YEAR;
+}
+
+function todayIso() {
+  const d = new Date();
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  return `${d.getFullYear()}-${mm}-${dd}`;
+}
+
 /**
- * @param {string} timeWindowValue  'ytd' | '2025' | …
+ * @param {{ from: string, to: string } | string} timeWindow
+ *   Range object `{ from, to }` with values `'cytd' | '2026' | …`.
+ *   Legacy string `'ytd' | '2025'` still accepted.
  * @returns {{ fromDate: string, toDate: string|null }}
  */
-export function getDateRange(timeWindowValue) {
-  const entry = TIME_WINDOWS.find(t => t.value === timeWindowValue) ?? TIME_WINDOWS[0];
-  const fromDate = `${entry.year}-01-01`;
-  if (entry.ytd) {
-    return { fromDate, toDate: null };
+export function getDateRange(timeWindow) {
+  let from = DEFAULT_TIME_WINDOW.from;
+  let to = DEFAULT_TIME_WINDOW.to;
+
+  if (timeWindow && typeof timeWindow === 'object') {
+    from = timeWindow.from || from;
+    to = timeWindow.to || to;
+  } else if (typeof timeWindow === 'string') {
+    if (timeWindow === 'ytd' || timeWindow === 'cytd') {
+      from = 'cytd';
+      to = 'cytd';
+    } else {
+      from = timeWindow;
+      to = timeWindow;
+    }
   }
-  return { fromDate, toDate: `${entry.year}-12-31` };
+
+  if (timeEndpointOrdinal(from) > timeEndpointOrdinal(to)) {
+    [from, to] = [to, from];
+  }
+
+  const fromYear = from === 'cytd' ? CURRENT_YEAR : Number(from);
+  const fromDate = `${fromYear}-01-01`;
+
+  if (to === 'cytd') {
+    return { fromDate, toDate: todayIso() };
+  }
+  return { fromDate, toDate: `${Number(to)}-12-31` };
+}
+
+/** Display label e.g. `CYTD–CYTD`, `2024–2025`. */
+export function formatTimeWindowLabel(timeWindow) {
+  const from = timeWindow?.from ?? DEFAULT_TIME_WINDOW.from;
+  const to = timeWindow?.to ?? DEFAULT_TIME_WINDOW.to;
+  const fmt = (v) => (v === 'cytd' ? 'CYTD' : String(v));
+  return `${fmt(from)}–${fmt(to)}`;
 }
 
 // ─── Abstract ─────────────────────────────────────────────────────────────────

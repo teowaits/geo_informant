@@ -42,19 +42,27 @@ export const API_DELAY_MS             = 60;
 export const PER_PAGE_PREFERRED       = 200;
 export const PER_PAGE_SAFE            = 100;
 
-// ─── Calendar year windows ────────────────────────────────────────────────────
-const CURRENT_YEAR = new Date().getFullYear();
+// ─── Calendar year range endpoints ────────────────────────────────────────────
+export const CURRENT_YEAR = new Date().getFullYear();
 
-/** @type {{ value: string, label: string, year: number, ytd: boolean }[]} */
-export const TIME_WINDOWS = [
-  { value: 'ytd', label: `${CURRENT_YEAR} YTD`, year: CURRENT_YEAR, ytd: true },
-  ...Array.from({ length: 7 }, (_, i) => {
-    const year = CURRENT_YEAR - 1 - i;
-    return { value: String(year), label: String(year), year, ytd: false };
+/** Years back from CURRENT_YEAR available as full calendar-year endpoints (inclusive). */
+export const TIME_YEAR_LOOKBACK = 7;
+
+/**
+ * Selectable range endpoints: CYTD (current year to date) + full years
+ * CURRENT_YEAR … CURRENT_YEAR - LOOKBACK (includes incomplete current calendar year).
+ * @type {{ value: string, label: string }[]}
+ */
+export const TIME_RANGE_OPTIONS = [
+  { value: 'cytd', label: 'CYTD' },
+  ...Array.from({ length: TIME_YEAR_LOOKBACK + 1 }, (_, i) => {
+    const year = CURRENT_YEAR - i;
+    return { value: String(year), label: String(year) };
   }),
 ];
 
-export const DEFAULT_TIME_WINDOW = 'ytd';
+/** @type {{ from: string, to: string }} */
+export const DEFAULT_TIME_WINDOW = { from: 'cytd', to: 'cytd' };
 
 // ─── Title phrase presets ─────────────────────────────────────────────────────
 export const PRESET_TITLE_PHRASES = [
