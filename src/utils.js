@@ -1,4 +1,10 @@
-import { CURRENT_YEAR, DEFAULT_TIME_WINDOW } from './constants.js';
+import {
+  CURRENT_YEAR,
+  DEFAULT_TIME_WINDOW,
+  MAX_TITLE_PHRASES,
+  MAX_TITLE_PHRASE_LENGTH,
+  MAX_AUTHOR_PAPERS_EXPORT,
+} from './constants.js';
 
 // ─── ID helpers ───────────────────────────────────────────────────────────────
 
@@ -16,6 +22,23 @@ export function shortRor(ror) {
 
 export function isSubfieldId(id) {
   return typeof id === 'string' && id.includes('/subfields/');
+}
+
+/**
+ * Strips characters that break OpenAlex filter-string parsing when embedded
+ * in a title.search phrase: comma, colon, pipe, parentheses, and straight quotes.
+ */
+export function sanitizeTitlePhrase(phrase) {
+  return String(phrase ?? '').replace(/[,:|()"]/g, '').trim();
+}
+
+/** Normalised DOI: lower case, no URL prefix. */
+export function normalizeDoi(doi) {
+  if (!doi) return '';
+  return String(doi)
+    .replace(/^https?:\/\/doi\.org\//i, '')
+    .trim()
+    .toLowerCase();
 }
 
 // ─── Date windows ─────────────────────────────────────────────────────────────
@@ -87,6 +110,11 @@ export function reconstructAbstract(abstractInvertedIndex) {
     for (const pos of positions) words[pos] = word;
   }
   return words.filter(w => w !== undefined).join(' ');
+}
+
+/** Plain-text abstract with internal line breaks collapsed to spaces. */
+export function abstractPlainText(abstractInvertedIndex) {
+  return reconstructAbstract(abstractInvertedIndex).replace(/\r\n|\r|\n/g, ' ').trim();
 }
 
 export function matchedTitlePhrases(title, phrases) {
@@ -187,6 +215,13 @@ export function aggregateAffiliatedAuthors(works, selectedInstitutions) {
         continue;
       }
 
+      const affiliations = (authorship.institutions ?? []).map(inst => ({
+        name: inst.display_name || '',
+        ror: shortRor(inst.ror) || '',
+        countryCode: inst.country_code || '',
+      }));
+      const authorPosition = authorship.author_position || '';
+
       entry.articles.push({
         id: work.id,
         title: work.display_name || null,
@@ -195,6 +230,8 @@ export function aggregateAffiliatedAuthors(works, selectedInstitutions) {
         year: work.publication_year || null,
         publicationDate: work.publication_date || null,
         isCorresponding,
+        authorPosition,
+        affiliations,
         matchedInstitutionIds: matchedIds,
       });
       entry.worksCount = entry.articles.length;
@@ -296,46 +333,162 @@ export function exportInstitutionsCsv(institutions) {
   ];
   const rows = institutions.map((inst, i) => [
     i + 1,
-    inst.displayName,
-    inst.id,
-    shortRor(inst.ror) || inst.ror || '',
-    inst.countryCode || '',
+    emptyCell(inst.displayName),
+    emptyCell(inst.id),
+    emptyCell(shortRor(inst.ror) || inst.ror),
+    emptyCell(inst.countryCode),
     inst.authors,
     inst.articles,
     inst.totalCitations,
-  ].map(escapeCsv));
-  return [headers.map(escapeCsv), ...rows].map(r => r.join(',')).join('\n');
+  ]);
+  return toCsv(headers, rows);
 }
 
-export function exportAuthorsAnalysisCsv(authors) {
-  const headers = [
-    'type', 'Rank', 'Name', 'Institution', 'Articles',
-    'Career Citations', 'ORCID', 'OpenAlex ID', 'most_recent_doi', 'notes',
-  ];
+/**
+ * Authors-tab export pack: authors.csv + author_papers.csv + papers.csv.
+ * @param {object[]} authors  sorted affiliated authors (enriched)
+ * @param {object[]} works    full OpenAlex works from the result set
+ * @returns {{ authorsCsv: string, authorPapersCsv: string, papersCsv: string }}
+ */
+export function exportAuthorsPack(authors, works = []) {
+  const worksById = new Map((works || []).map(w => [bareId(w.id), w]));
+  const authorRows = [];
+  const paperJoinRows = [];
+  const paperDois = new Map(); // doi → work
 
-  const rows = authors.map((author, i) => {
-    const mostRecent = author.articles.find(a => a.doi) || author.articles[0];
-    let doi = mostRecent?.doi || '';
-    if (doi && !doi.startsWith('http')) doi = `https://doi.org/${doi.replace(/^https?:\/\/doi\.org\//i, '')}`;
+  authors.forEach((author, i) => {
+    const rank = i + 1;
+    const lastKnown = author.enriched?.last_known_institutions?.[0];
+    const institutionName = lastKnown?.display_name
+      || [...(author.institutions || [])].join('; ')
+      || '';
+    const institutionRor = shortRor(lastKnown?.ror) || '';
+    const institutionCountry = (
+      lastKnown?.country_code
+      || author.articles?.[0]?.affiliations?.find(a => a.countryCode)?.countryCode
+      || ''
+    ).toUpperCase();
+    const authorKey = makeAuthorKey(institutionCountry, rank);
     const orcid = author.enriched?.orcid
       ? String(author.enriched.orcid).replace(/^https?:\/\/orcid\.org\//i, '')
       : '';
 
-    return [
+    authorRows.push([
+      authorKey,
       'author',
-      i + 1,
-      author.enriched?.display_name || author.displayName,
-      [...author.institutions].join('; '),
-      author.worksCount,
+      rank,
+      emptyCell(author.enriched?.display_name || author.displayName),
+      '', // Email — filled downstream
+      emptyCell(institutionName),
+      author.worksCount ?? '',
       author.enriched?.cited_by_count ?? '',
-      orcid,
-      bareId(author.id),
-      doi,
-      'geo-informant authors',
-    ].map(escapeCsv);
+      emptyCell(orcid),
+      emptyCell(bareId(author.id)),
+      '', // notes
+      emptyCell(institutionRor),
+      emptyCell(institutionCountry),
+      '', // target_call — optional, filled by editor
+    ]);
+
+    const candidatePapers = (author.articles || [])
+      .filter(a => normalizeDoi(a.doi))
+      .slice(0, MAX_AUTHOR_PAPERS_EXPORT);
+
+    for (const art of candidatePapers) {
+      const doi = normalizeDoi(art.doi);
+      const work = worksById.get(bareId(art.id));
+      if (work && !paperDois.has(doi)) paperDois.set(doi, work);
+
+      const affiliations = (art.affiliations || [])
+        .map(a => [a.name || '', a.ror || '', a.countryCode || ''].join('|'))
+        .join(';');
+
+      paperJoinRows.push([
+        authorKey,
+        doi,
+        emptyCell(art.authorPosition),
+        art.isCorresponding === true ? 'true' : 'false',
+        emptyCell(affiliations),
+      ]);
+    }
   });
 
-  return [headers.map(escapeCsv), ...rows].map(r => r.join(',')).join('\n');
+  const authorsCsv = toCsv(
+    [
+      'author_key', 'type', 'Rank', 'Name', 'Email', 'Institution', 'Articles',
+      'Career Citations', 'ORCID', 'OpenAlex ID', 'notes',
+      'institution_ror', 'institution_country', 'target_call',
+    ],
+    authorRows
+  );
+
+  const authorPapersCsv = toCsv(
+    ['author_key', 'doi', 'author_position', 'is_corresponding', 'affiliations_on_paper'],
+    paperJoinRows
+  );
+
+  const paperRows = [...paperDois.entries()].map(([doi, work]) => paperExportRow(doi, work));
+  const papersCsv = toCsv(
+    [
+      'doi', 'openalex_work_id', 'title', 'publication_date', 'year', 'type',
+      'journal', 'source_type', 'issn',
+      'primary_topic', 'primary_subfield', 'primary_field', 'primary_domain',
+      'other_topics', 'keywords', 'abstract', 'author_openalex_ids',
+    ],
+    paperRows
+  );
+
+  return { authorsCsv, authorPapersCsv, papersCsv };
+}
+
+function makeAuthorKey(countryCode, rank) {
+  const cc = (countryCode && /^[A-Za-z]{2}$/.test(countryCode))
+    ? countryCode.toUpperCase()
+    : 'XX';
+  return `${cc}-${String(rank).padStart(3, '0')}`;
+}
+
+function paperExportRow(doi, work) {
+  const source = work.primary_location?.source;
+  const primary = work.primary_topic;
+  const primaryId = bareId(primary?.id);
+  const otherTopics = (work.topics ?? [])
+    .filter(t => bareId(t.id) !== primaryId)
+    .slice(0, 3)
+    .map(t => [
+      t.display_name || '',
+      t.subfield?.display_name || '',
+      t.field?.display_name || '',
+    ].join('|'))
+    .join(';');
+  const keywords = (work.keywords ?? [])
+    .map(k => k.display_name)
+    .filter(Boolean)
+    .join(';');
+  const authorIds = (work.authorships ?? [])
+    .map(a => bareId(a.author?.id))
+    .filter(Boolean)
+    .join(';');
+
+  return [
+    doi,
+    emptyCell(bareId(work.id)),
+    emptyCell(work.display_name),
+    emptyCell(work.publication_date),
+    work.publication_year ?? '',
+    emptyCell(work.type),
+    emptyCell(source?.display_name),
+    emptyCell(source?.type),
+    emptyCell(source?.issn_l || (Array.isArray(source?.issn) ? source.issn[0] : source?.issn)),
+    emptyCell(primary?.display_name),
+    emptyCell(primary?.subfield?.display_name),
+    emptyCell(primary?.field?.display_name),
+    emptyCell(primary?.domain?.display_name),
+    emptyCell(otherTopics),
+    emptyCell(keywords),
+    emptyCell(abstractPlainText(work.abstract_inverted_index)),
+    emptyCell(authorIds),
+  ];
 }
 
 export function parsePastedNames(text) {
@@ -345,18 +498,147 @@ export function parsePastedNames(text) {
     .filter(Boolean);
 }
 
+// ─── Phrase-list parsing ──────────────────────────────────────────────────────
+
+/**
+ * Parses a title-phrase list from plain text or CSV.
+ * @param {string} text
+ * @param {string} [fileName='list.txt']
+ * @returns {{ phrases: string[], notices: string[] }}
+ */
+export function parsePhraseList(text, fileName = 'list.txt') {
+  const notices = [];
+  let raw = String(text ?? '');
+  if (raw.charCodeAt(0) === 0xfeff) raw = raw.slice(1);
+
+  const isCsv = /\.csv$/i.test(fileName);
+  const candidates = [];
+
+  if (isCsv) {
+    const lines = raw.split(/\r?\n/).filter(line => line.trim().length > 0);
+    if (lines.length === 0) return { phrases: [], notices };
+    let start = 0;
+    const firstCell = parseCsvLine(lines[0])[0]?.trim().toLowerCase() ?? '';
+    if (firstCell === 'phrase' || firstCell === 'phrases' || firstCell === 'title phrase') {
+      start = 1;
+    }
+    for (let i = start; i < lines.length; i++) {
+      candidates.push(parseCsvLine(lines[i])[0] ?? '');
+    }
+  } else {
+    for (const line of raw.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      candidates.push(trimmed);
+    }
+  }
+
+  let modifiedCount = 0;
+  let tooLongCount = 0;
+  const sanitized = [];
+  for (const rawPhrase of candidates) {
+    const cleaned = sanitizeTitlePhrase(rawPhrase);
+    if (!cleaned) continue;
+    if (cleaned.length > MAX_TITLE_PHRASE_LENGTH) {
+      tooLongCount++;
+      continue;
+    }
+    if (cleaned !== String(rawPhrase ?? '').trim()) modifiedCount++;
+    sanitized.push(cleaned);
+  }
+
+  if (modifiedCount > 0) {
+    notices.push(
+      `${modifiedCount} phrase${modifiedCount !== 1 ? 's were' : ' was'} modified ` +
+      `(removed commas, colons, pipes, parentheses, or quotes).`
+    );
+  }
+  if (tooLongCount > 0) {
+    notices.push(
+      `Skipped ${tooLongCount} phrase${tooLongCount !== 1 ? 's' : ''} longer than ` +
+      `${MAX_TITLE_PHRASE_LENGTH} characters.`
+    );
+  }
+
+  const seen = new Set();
+  const unique = [];
+  let dupCount = 0;
+  for (const p of sanitized) {
+    const key = p.toLowerCase();
+    if (seen.has(key)) {
+      dupCount++;
+      continue;
+    }
+    seen.add(key);
+    unique.push(p);
+  }
+  if (dupCount > 0) {
+    notices.push(
+      `Dropped ${dupCount} duplicate phrase${dupCount !== 1 ? 's' : ''} ` +
+      `(case-insensitive).`
+    );
+  }
+
+  if (unique.length > MAX_TITLE_PHRASES) {
+    notices.push(
+      `File has ${unique.length} phrases; loaded the first ${MAX_TITLE_PHRASES}.`
+    );
+    return { phrases: unique.slice(0, MAX_TITLE_PHRASES), notices };
+  }
+
+  return { phrases: unique, notices };
+}
+
+function parseCsvLine(line) {
+  const result = [];
+  let current = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        current += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (ch === ',' && !inQuotes) {
+      result.push(current);
+      current = '';
+    } else {
+      current += ch;
+    }
+  }
+  result.push(current);
+  return result;
+}
+
 // ─── CSV ──────────────────────────────────────────────────────────────────────
 
-function escapeCsv(value) {
-  const str = String(value ?? '');
-  if (str.includes(',') || str.includes('"') || str.includes('\n') || str.includes('\r')) {
-    return `"${str.replace(/"/g, '""')}"`;
-  }
+/** Empty / null / undefined → '' (never "null" or "NA"). */
+function emptyCell(value) {
+  if (value == null) return '';
+  const str = String(value);
+  if (str === 'null' || str === 'undefined' || str === 'NA') return '';
   return str;
 }
 
+/** RFC 4180: always quote; escape internal quotes by doubling. */
+function escapeCsv(value) {
+  const str = String(value ?? '');
+  return `"${str.replace(/"/g, '""')}"`;
+}
+
+function toCsv(headers, rows) {
+  return [
+    headers.map(escapeCsv).join(','),
+    ...rows.map(row => row.map(escapeCsv).join(',')),
+  ].join('\n');
+}
+
+/** UTF-8 with BOM for Excel / Power BI. */
 export function downloadCsv(filename, text) {
-  const blob = new Blob([text], { type: 'text/csv;charset=utf-8' });
+  const blob = new Blob([`\uFEFF${text}`], { type: 'text/csv;charset=utf-8' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
@@ -370,7 +652,7 @@ export function exportResultsCsv(works, selectedInstitutions = []) {
     'openalex_id', 'title', 'authors', 'first_author_institution',
     'journal', 'publication_date', 'primary_topic', 'subfield',
     'field', 'citation_count', 'doi', 'landing_page_url',
-    'matched_institutions', 'notes',
+    'matched_institutions', 'abstract', 'notes',
   ];
 
   const rows = works.map(work => {
@@ -384,46 +666,23 @@ export function exportResultsCsv(works, selectedInstitutions = []) {
       .join('; ');
 
     return [
-      bareId(work.id) ?? '',
-      work.display_name ?? '',
-      authorNames,
-      firstInst,
-      work.primary_location?.source?.display_name ?? '',
-      work.publication_date ?? '',
-      work.primary_topic?.display_name ?? '',
-      work.primary_topic?.subfield?.display_name ?? '',
-      work.primary_topic?.field?.display_name ?? '',
+      emptyCell(bareId(work.id)),
+      emptyCell(work.display_name),
+      emptyCell(authorNames),
+      emptyCell(firstInst),
+      emptyCell(work.primary_location?.source?.display_name),
+      emptyCell(work.publication_date),
+      emptyCell(work.primary_topic?.display_name),
+      emptyCell(work.primary_topic?.subfield?.display_name),
+      emptyCell(work.primary_topic?.field?.display_name),
       work.cited_by_count ?? '',
-      work.doi ?? '',
-      work.primary_location?.landing_page_url ?? '',
-      matched,
+      emptyCell(normalizeDoi(work.doi) || work.doi),
+      emptyCell(work.primary_location?.landing_page_url),
+      emptyCell(matched),
+      emptyCell(abstractPlainText(work.abstract_inverted_index)),
       '',
-    ].map(escapeCsv);
+    ];
   });
 
-  return [headers.map(escapeCsv), ...rows].map(r => r.join(',')).join('\n');
-}
-
-export function exportSharedSchemaCsv(works) {
-  const headers = ['type', 'openalex_id', 'display_name', 'notes', 'orcid'];
-  const seen = new Set();
-  const rows = [];
-
-  for (const work of works) {
-    const firstAuthor = work.authorships?.[0];
-    const authorId = firstAuthor?.author?.id;
-    if (!authorId || seen.has(authorId)) continue;
-    seen.add(authorId);
-    rows.push([
-      'author',
-      bareId(authorId),
-      firstAuthor.author?.display_name ?? '',
-      'geo-informant export',
-      firstAuthor.author?.orcid
-        ? String(firstAuthor.author.orcid).replace(/^https?:\/\/orcid\.org\//i, '')
-        : '',
-    ].map(escapeCsv));
-  }
-
-  return [headers.map(escapeCsv), ...rows].map(r => r.join(',')).join('\n');
+  return toCsv(headers, rows);
 }

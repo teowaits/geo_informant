@@ -37,10 +37,12 @@ export const ghostBtn = {
 export const RESULTS_CAP              = 250;
 export const PREFLIGHT_WARN_THRESHOLD = 250;
 export const MAX_TITLE_PHRASES        = 15;
+export const MAX_TITLE_PHRASE_LENGTH  = 150;  // per-phrase cap; long phrases blow the URL budget first
 export const MAX_INSTITUTION_OR       = 100; // OpenAlex OR pipe limit
 export const API_DELAY_MS             = 60;
 export const PER_PAGE_PREFERRED       = 200;
 export const PER_PAGE_SAFE            = 100;
+export const MAX_AUTHOR_PAPERS_EXPORT = 3;
 
 // ─── Calendar year range endpoints ────────────────────────────────────────────
 export const CURRENT_YEAR = new Date().getFullYear();
@@ -64,16 +66,6 @@ export const TIME_RANGE_OPTIONS = [
 /** @type {{ from: string, to: string }} */
 export const DEFAULT_TIME_WINDOW = { from: 'cytd', to: 'cytd' };
 
-// ─── Title phrase presets ─────────────────────────────────────────────────────
-export const PRESET_TITLE_PHRASES = [
-  'machine learning',
-  'deep learning',
-  'artificial intelligence',
-  'climate change',
-  'sustainability',
-  'open science',
-];
-
 // ─── API ──────────────────────────────────────────────────────────────────────
 export const OPENALEX_BASE = 'https://api.openalex.org';
 export const OPENALEX_API_KEY = (import.meta.env.VITE_OPENALEX_API_KEY ?? '').trim();
@@ -89,6 +81,7 @@ export const SELECTS = {
     'authorships',
     'primary_topic',
     'topics',
+    'keywords',
     'abstract_inverted_index',
     'cited_by_count',
     'doi',

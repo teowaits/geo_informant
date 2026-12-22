@@ -189,7 +189,7 @@ export async function checkApiKey(key, signal) {
 }
 
 function sanitizeTitlePhrase(phrase) {
-  return phrase.replace(/[,:|()]/g, '').trim();
+  return String(phrase ?? '').replace(/[,:|()"]/g, '').trim();
 }
 
 /**

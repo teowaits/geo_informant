@@ -5,7 +5,7 @@ import {
   filterCorrespondingAuthors,
   correspondingCoverage,
   downloadCsv,
-  exportAuthorsAnalysisCsv,
+  exportAuthorsPack,
 } from '../utils.js';
 import { enrichAuthors } from '../api.js';
 import AuthorRow from './AuthorRow.jsx';
@@ -115,7 +115,13 @@ export default function AuthorsView({
 
         <button
           type="button"
-          onClick={() => downloadCsv('geo-informant-authors-analysis.csv', exportAuthorsAnalysisCsv(sorted))}
+          onClick={() => {
+            const { authorsCsv, authorPapersCsv, papersCsv } = exportAuthorsPack(sorted, works);
+            downloadCsv('geo-informant-authors.csv', authorsCsv);
+            // Stagger to avoid browser multi-download blocking
+            setTimeout(() => downloadCsv('geo-informant-author_papers.csv', authorPapersCsv), 200);
+            setTimeout(() => downloadCsv('geo-informant-papers.csv', papersCsv), 400);
+          }}
           disabled={!sorted.length}
           style={{
             ...ghostBtn,

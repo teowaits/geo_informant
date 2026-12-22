@@ -3,7 +3,6 @@ import { COLORS, FONTS, RESULTS_CAP, ghostBtn } from '../constants.js';
 import {
   downloadCsv,
   exportResultsCsv,
-  exportSharedSchemaCsv,
   reconstructAbstract,
   matchedTitlePhrases,
   matchedSelectedInstitutions,
@@ -179,7 +178,6 @@ export default function ResultList({
     const selected = works.filter(w => selectedIds.has(w.id));
     if (!selected.length) return;
     downloadCsv('geo-informant-results.csv', exportResultsCsv(selected, selectedInstitutions));
-    downloadCsv('geo-informant-authors.csv', exportSharedSchemaCsv(selected));
   }
 
   if (phase === 'idle' && !works.length && !error) {

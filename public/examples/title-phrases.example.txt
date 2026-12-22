@@ -1,0 +1,11 @@
+# Geo Informant — title phrase list example
+# One phrase per line. Lines starting with # are comments.
+# Blank lines are ignored. Up to 15 phrases are loaded.
+# Characters , : | ( ) " are removed from each phrase.
+
+machine learning
+deep learning
+artificial intelligence
+climate change
+sustainability
+open science
